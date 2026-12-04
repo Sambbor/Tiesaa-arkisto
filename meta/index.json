@@ -1,5 +1,5 @@
 {
- "rows": 1175596,
+ "rows": 1176115,
  "days": [
   "2026-10-12",
   "2026-10-13",
@@ -57,15 +57,15 @@
   "2026-12-04"
  ],
  "first": "2026-10-12T11:40:45Z",
- "updated": "2026-12-04T02:11:17Z",
+ "updated": "2026-12-04T02:41:13Z",
  "v": "ta4",
  "stations": 529,
  "meta": 530,
  "paired": 481,
- "last_rows": 518,
- "last_dup": 1,
- "last_stale": 28,
- "last_sec": 3.6,
+ "last_rows": 519,
+ "last_dup": 0,
+ "last_stale": 33,
+ "last_sec": 3.2,
  "cols": [
   "t",
   "st",
@@ -342,7 +342,7 @@
   "rows": 528
  },
  "fmi_obs_last": {
-  "t": "2026-12-04T01:41:15Z",
+  "t": "2026-12-04T02:41:13Z",
   "rows": 191
  },
  "meps_fc_last": {
