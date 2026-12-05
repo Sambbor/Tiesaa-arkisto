@@ -1,6 +1,6 @@
 # Jälkitarkistus koko Suomen aineistolla
 
-Kelisivun liukkaussäännöt (v25) ajettuna jälkikäteen Tiesää-arkiston asemille. Päiviä 53 (2026-10-12 – 2026-12-03), laskentoja 580906. Päivitetty 2026-12-05T06:12:15Z.
+Kelisivun liukkaussäännöt (v25) ajettuna jälkikäteen Tiesää-arkiston asemille. Päiviä 53 (2026-10-12 – 2026-12-03), laskentoja 580906. Päivitetty 2026-12-05T13:42:14Z.
 
 Ennuste "liukas" = indeksi ≥ 50. Vertailukohta on **olosuhde** (rt9, 1.12.2026): hetkellä toteutui jokin seuraavista: kitkatotuuden liukas (alla), aseman kuurakertymä vähintään 4 °C·h, märkä tie pakkasella (ei suolaliuosta) tai lunta tai jäätä anturilla vähintään 0,05 mm tien ollessa enintään +1 °C. Ennakkosuolaus pitää kitkan hyvänä, joten pelkällä kitkalla arvioituna oikea ennuste näkyy turhana. Mukana kaikki asemat, joilla on tienpinta.
 
