@@ -25,6 +25,10 @@ jobs:
         run: pip install -q --disable-pip-version-check -r tm_requirements.txt
       - name: Opeta malli (+2/+4/+6/+12 h)
         run: python3 tm_varjo.py train
+      # ty1 (5.12.2026, Samuli: "aloita"): yön pitkä ennuste +15/+18 h varjona samaan välimuistiin (.tm_model/yo.pkl). Ei vaikuta kelisivuun.
+      - name: Opeta yön pitkä ennuste +15/+18 h (ty1, varjo)
+        continue-on-error: true
+        run: python3 tm_yo.py train
       # km1 (10.11.2026, kierros 2 kohta 3d): kuurapistemalli (kastepiste ja erotus tie − kastepiste) samaan välimuistiin
       - name: Opeta kuurapistemalli (km1)
         continue-on-error: true

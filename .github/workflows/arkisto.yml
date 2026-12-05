@@ -78,6 +78,11 @@ jobs:
       - name: Kuurapistemallin varjoennuste ja tarkistus (km1)
         continue-on-error: true
         run: python3 km_varjo.py predict
+      # ty1 (5.12.2026, Samuli: "aloita"): tienpintamallin yön pitkä ennuste +15/+18 h varjona (tm/yo/), tm:n historiasta.
+      # Kelisivu ei lue tm/yo/-kansiota; virhe ei kaada arkistoa.
+      - name: Tienpintamallin yöennuste +15/+18 h (ty1, varjo)
+        continue-on-error: true
+        run: python3 tm_yo.py predict
       # om2 (3.11.2026, Samuli: "Tee"): oppiva liukkausmalli varjona (+3 h, raja 1/9). Koodi yksityisestä säilöstä lukuavaimella,
       # malli samasta välimuistista (.tm_model/om.pkl). Tulokset om/. Ei vaikuta kelisivuun; virhe ei kaada arkistoa.
       - name: Hae oppivan mallin koodi (yksityinen säilö, CODE_TOKEN)
@@ -114,6 +119,7 @@ jobs:
             python3 suomi.py || echo "Koko Suomen yökooste epäonnistui, jatketaan"
             python3 tm_varjo.py predict || echo "Tienpintamallin varjo epäonnistui, jatketaan"
             python3 km_varjo.py predict || echo "Kuurapistemallin varjo epäonnistui, jatketaan"
+            python3 tm_yo.py predict || echo "Yöennusteen varjo (ty1) epäonnistui, jatketaan"
             [ -f .laskenta/om/om_varjo.py ] && { python3 .laskenta/om/om_varjo.py predict || echo "Oppivan mallin varjo epäonnistui, jatketaan"; }
           done
           exit 1
