@@ -1,7 +1,7 @@
 {
  "rv": "v25",
  "v": "rt9",
- "updated": "2026-12-04T06:11:41Z",
+ "updated": "2026-12-05T06:12:15Z",
  "days": [
   "2026-10-12",
   "2026-10-13",
@@ -54,167 +54,168 @@
   "2026-11-29",
   "2026-11-30",
   "2026-12-01",
-  "2026-12-02"
+  "2026-12-02",
+  "2026-12-03"
  ],
- "samples": 569396,
+ "samples": 580906,
  "lead": {
   "2": {
-   "hit": 45141,
-   "miss": 9832,
-   "fa": 69402,
-   "cn": 441756
+   "hit": 46379,
+   "miss": 9996,
+   "fa": 72239,
+   "cn": 449020
   },
   "6": {
-   "hit": 45040,
-   "miss": 10024,
-   "fa": 94254,
-   "cn": 416664
+   "hit": 46471,
+   "miss": 10241,
+   "fa": 99308,
+   "cn": 421456
   },
   "12": {
-   "hit": 46190,
-   "miss": 9074,
-   "fa": 112660,
-   "cn": 395666
+   "hit": 47779,
+   "miss": 9259,
+   "fa": 119531,
+   "cn": 398508
   }
  },
  "byProv": {
   "Uusimaa": {
-   "hit": 347,
-   "miss": 201,
-   "fa": 6344,
-   "cn": 67535
+   "hit": 366,
+   "miss": 208,
+   "fa": 6895,
+   "cn": 68451
   },
   "Kymenlaakso": {
-   "hit": 430,
+   "hit": 433,
    "miss": 195,
-   "fa": 2497,
-   "cn": 19953
+   "fa": 2706,
+   "cn": 20197
   },
   "Varsinais-Suomi": {
-   "hit": 1008,
-   "miss": 329,
-   "fa": 6067,
-   "cn": 43346
+   "hit": 1042,
+   "miss": 330,
+   "fa": 6523,
+   "cn": 43863
   },
   "Satakunta": {
-   "hit": 291,
+   "hit": 304,
    "miss": 106,
-   "fa": 1673,
-   "cn": 11309
+   "fa": 1786,
+   "cn": 11447
   },
   "Pirkanmaa": {
-   "hit": 880,
+   "hit": 904,
    "miss": 255,
-   "fa": 4483,
-   "cn": 23579
+   "fa": 4782,
+   "cn": 23856
   },
   "Ahvenanmaa": {
    "hit": 0,
    "miss": 9,
    "fa": 1,
-   "cn": 1207
+   "cn": 1231
   },
   "Etelä-Savo": {
-   "hit": 611,
+   "hit": 613,
    "miss": 200,
-   "fa": 3171,
-   "cn": 14490
+   "fa": 3360,
+   "cn": 14707
   },
   "Etelä-Karjala": {
    "hit": 253,
    "miss": 172,
-   "fa": 1577,
-   "cn": 10821
+   "fa": 1641,
+   "cn": 10997
   },
   "Päijät-Häme": {
-   "hit": 101,
+   "hit": 105,
    "miss": 30,
-   "fa": 1559,
-   "cn": 10475
+   "fa": 1664,
+   "cn": 10606
   },
   "Kanta-Häme": {
    "hit": 109,
    "miss": 20,
-   "fa": 1051,
-   "cn": 7333
+   "fa": 1123,
+   "cn": 7429
   },
   "Pohjois-Savo": {
    "hit": 2320,
    "miss": 751,
-   "fa": 5023,
-   "cn": 18662
+   "fa": 5283,
+   "cn": 18930
   },
   "Pohjois-Karjala": {
-   "hit": 1965,
-   "miss": 568,
-   "fa": 5400,
-   "cn": 19469
+   "hit": 1996,
+   "miss": 581,
+   "fa": 5632,
+   "cn": 19745
   },
   "Keski-Suomi": {
-   "hit": 2211,
-   "miss": 452,
-   "fa": 5470,
-   "cn": 21159
+   "hit": 2216,
+   "miss": 453,
+   "fa": 5803,
+   "cn": 21416
   },
   "Pohjanmaa": {
-   "hit": 655,
-   "miss": 140,
-   "fa": 3804,
-   "cn": 13221
+   "hit": 704,
+   "miss": 141,
+   "fa": 4048,
+   "cn": 13335
   },
   "Keski-Pohjanmaa": {
-   "hit": 1321,
+   "hit": 1347,
    "miss": 145,
-   "fa": 2489,
-   "cn": 5665
+   "fa": 2640,
+   "cn": 5680
   },
   "Etelä-Pohjanmaa": {
-   "hit": 1964,
-   "miss": 423,
-   "fa": 6581,
-   "cn": 20605
+   "hit": 2092,
+   "miss": 430,
+   "fa": 6999,
+   "cn": 20675
   },
   "Pohjois-Pohjanmaa": {
-   "hit": 7998,
-   "miss": 2212,
-   "fa": 12163,
-   "cn": 33359
+   "hit": 8373,
+   "miss": 2293,
+   "fa": 12687,
+   "cn": 33505
   },
   "Kainuu": {
-   "hit": 3172,
-   "miss": 723,
-   "fa": 4909,
-   "cn": 9808
+   "hit": 3240,
+   "miss": 734,
+   "fa": 5074,
+   "cn": 9948
   },
   "Lappi": {
-   "hit": 15996,
-   "miss": 1517,
-   "fa": 11449,
-   "cn": 19486
+   "hit": 16563,
+   "miss": 1543,
+   "fa": 11778,
+   "cn": 19548
   },
   "Finavia lentokentät": {
-   "hit": 3408,
-   "miss": 1576,
-   "fa": 8543,
-   "cn": 45182
+   "hit": 3491,
+   "miss": 1645,
+   "fa": 8883,
+   "cn": 45890
   }
  },
  "byWhy": {
   "kuura": {
-   "hit": 17455,
-   "fa": 50067
+   "hit": 18420,
+   "fa": 53769
   },
   "tiesääennuste (Digitraffic)": {
-   "hit": 14603,
-   "fa": 30633
+   "hit": 15008,
+   "fa": 31886
   },
   "märkä tie jäätyy": {
-   "hit": 6020,
-   "fa": 8921
+   "hit": 6066,
+   "fa": 9018
   },
   "lumisade": {
-   "hit": 6529,
-   "fa": 4278
+   "hit": 6544,
+   "fa": 4280
   },
   "jäätävä sade": {
    "hit": 433,
@@ -222,114 +223,114 @@
   }
  },
  "missObs": {
-  "keli jää": 6258,
-  "keli lumi": 1269,
-  "jäätä tiellä": 520,
-  "keli kuura": 95,
-  "kitka < 0,45": 1882
+  "keli jää": 6385,
+  "keli lumi": 1289,
+  "jäätä tiellä": 528,
+  "keli kuura": 116,
+  "kitka < 0,45": 1923
  },
  "frost": {
   "0–0,5": {
-   "n": 98195,
+   "n": 99355,
    "frost": 0,
    "warn": 0,
-   "slip": 10166,
-   "nK": 55060,
-   "slipK": 9803
+   "slip": 10290,
+   "nK": 55659,
+   "slipK": 9968
   },
   "0,5–2": {
-   "n": 18338,
+   "n": 18822,
    "frost": 0,
    "warn": 0,
-   "slip": 2373,
-   "nK": 9729,
-   "slipK": 2094
+   "slip": 2386,
+   "nK": 10000,
+   "slipK": 2101
   },
   "2–4": {
-   "n": 14258,
+   "n": 14637,
    "frost": 0,
    "warn": 0,
-   "slip": 1879,
-   "nK": 6909,
-   "slipK": 1685
+   "slip": 1908,
+   "nK": 7127,
+   "slipK": 1714
   },
   "4–8": {
-   "n": 16788,
+   "n": 17446,
    "frost": 5,
    "warn": 0,
-   "slip": 2005,
-   "nK": 7461,
-   "slipK": 1900
+   "slip": 2073,
+   "nK": 7758,
+   "slipK": 1974
   },
   "yli 8": {
-   "n": 27195,
-   "frost": 1675,
+   "n": 28993,
+   "frost": 1779,
    "warn": 0,
-   "slip": 3519,
-   "nK": 9341,
-   "slipK": 3474
+   "slip": 3893,
+   "nK": 10117,
+   "slipK": 3832
   }
  },
  "salt": {
   "ei suolaa": {
    "−2…+0,5": {
-    "n": 34793,
-    "slip": 12074,
-    "nK": 27309,
-    "slipK": 8279
+    "n": 35961,
+    "slip": 12327,
+    "nK": 28228,
+    "slipK": 8531
    },
    "−4…−2": {
-    "n": 12867,
-    "slip": 5014,
-    "nK": 10239,
-    "slipK": 3772
+    "n": 13309,
+    "slip": 5259,
+    "nK": 10621,
+    "slipK": 4034
    },
    "−6…−4": {
-    "n": 6248,
-    "slip": 2750,
-    "nK": 4986,
-    "slipK": 2149
+    "n": 6371,
+    "slip": 2838,
+    "nK": 5100,
+    "slipK": 2247
    },
    "alle −8": {
-    "n": 3637,
-    "slip": 2683,
-    "nK": 2950,
-    "slipK": 2203
+    "n": 3750,
+    "slip": 2781,
+    "nK": 3043,
+    "slipK": 2296
    },
    "−8…−6": {
-    "n": 3640,
-    "slip": 1853,
-    "nK": 2945,
-    "slipK": 1507
+    "n": 3708,
+    "slip": 1904,
+    "nK": 3005,
+    "slipK": 1556
    }
   },
   "suolaa": {
    "−4…−2": {
-    "n": 4313,
-    "slip": 826,
-    "nK": 3484,
-    "slipK": 698
+    "n": 4540,
+    "slip": 925,
+    "nK": 3629,
+    "slipK": 755
    },
    "−2…+0,5": {
-    "n": 19803,
-    "slip": 5520,
-    "nK": 17729,
-    "slipK": 4304
+    "n": 20139,
+    "slip": 5585,
+    "nK": 18016,
+    "slipK": 4345
    },
    "−6…−4": {
-    "n": 1016,
-    "slip": 183,
-    "nK": 765,
-    "slipK": 167
+    "n": 1095,
+    "slip": 218,
+    "nK": 779,
+    "slipK": 176
    },
    "−8…−6": {
-    "n": 287,
-    "slip": 61,
+    "n": 304,
+    "slip": 64,
     "nK": 145,
     "slipK": 58
    },
    "alle −8": {
-    "n": 102,
+    "n": 108,
     "slip": 32,
     "nK": 76,
     "slipK": 40
@@ -486,56 +487,56 @@
   },
   "2026-W49": {
    "lead6": {
-    "hit": 4419,
-    "miss": 541,
-    "fa": 6370,
-    "cn": 23148
+    "hit": 5850,
+    "miss": 758,
+    "fa": 11424,
+    "cn": 27940
    },
-   "days": 3,
+   "days": 4,
    "kitka6": {
-    "hit": 1364,
-    "miss": 171,
-    "fa": 3418,
-    "cn": 15823
+    "hit": 2258,
+    "miss": 228,
+    "fa": 6273,
+    "cn": 18830
    },
    "olo6": {
-    "hit": 7823,
-    "miss": 3116,
-    "fa": 2966,
-    "cn": 20573
+    "hit": 11797,
+    "miss": 3932,
+    "fa": 5477,
+    "cn": 24766
    }
   }
  },
  "toteu": {
-  "days": 21538,
-  "both": 6390,
-  "salt": 482,
-  "alarm": 7944,
-  "none": 6722,
+  "days": 22019,
+  "both": 6763,
+  "salt": 493,
+  "alarm": 8034,
+  "none": 6729,
   "slip": {
-   "both": 2471,
-   "salt": 23,
-   "alarm": 2823,
-   "none": 85
+   "both": 2553,
+   "salt": 25,
+   "alarm": 2875,
+   "none": 87
   },
-  "ep": 7950,
-  "epPred": 6850,
-  "leadSum": 51656.3,
-  "leadN": 6850,
+  "ep": 8458,
+  "epPred": 7328,
+  "leadSum": 55777.700000000004,
+  "leadN": 7328,
   "leadBins": {
-   "6–12 h": 4466,
-   "2–6 h": 1549,
-   "0–2 h": 835
+   "6–12 h": 4835,
+   "2–6 h": 1613,
+   "0–2 h": 880
   },
-  "epReactive": 2805,
-  "slipDays": 5402,
-  "slipSaltedBefore": 1328,
-  "slipSaltedAfter": 766
+  "epReactive": 2857,
+  "slipDays": 5540,
+  "slipSaltedBefore": 1386,
+  "slipSaltedAfter": 784
  },
  "toteuArea": {
   "Espoo": {
-   "days": 138,
-   "both": 41,
+   "days": 141,
+   "both": 44,
    "salt": 4,
    "alarm": 19,
    "none": 74,
@@ -545,12 +546,12 @@
     "alarm": 0,
     "none": 0
    },
-   "ep": 51,
-   "epPred": 35,
-   "leadSum": 208.3061111111111,
-   "leadN": 35,
+   "ep": 55,
+   "epPred": 39,
+   "leadSum": 244.80583333333334,
+   "leadN": 39,
    "leadBins": {
-    "6–12 h": 17,
+    "6–12 h": 21,
     "2–6 h": 9,
     "0–2 h": 9
    },
@@ -560,60 +561,60 @@
    "slipSaltedAfter": 2
   },
   "Espoo 19-24": {
-   "days": 625,
-   "both": 155,
-   "salt": 38,
+   "days": 639,
+   "both": 168,
+   "salt": 39,
    "alarm": 91,
    "none": 341,
    "slip": {
-    "both": 18,
+    "both": 19,
     "salt": 0,
     "alarm": 1,
     "none": 0
    },
-   "ep": 203,
-   "epPred": 142,
-   "leadSum": 914.8508333333332,
-   "leadN": 142,
+   "ep": 218,
+   "epPred": 156,
+   "leadSum": 1053.6027777777776,
+   "leadN": 156,
    "leadBins": {
-    "6–12 h": 71,
-    "2–6 h": 50,
+    "6–12 h": 84,
+    "2–6 h": 51,
     "0–2 h": 21
    },
-   "epReactive": 27,
-   "slipDays": 19,
+   "epReactive": 28,
+   "slipDays": 20,
    "slipSaltedBefore": 10,
-   "slipSaltedAfter": 8
+   "slipSaltedAfter": 9
   },
   "Nummi": {
-   "days": 414,
-   "both": 126,
+   "days": 423,
+   "both": 135,
    "salt": 9,
    "alarm": 97,
    "none": 182,
    "slip": {
-    "both": 28,
+    "both": 30,
     "salt": 1,
     "alarm": 14,
     "none": 3
    },
-   "ep": 141,
-   "epPred": 121,
-   "leadSum": 780.1477777777778,
-   "leadN": 121,
+   "ep": 151,
+   "epPred": 131,
+   "leadSum": 869.0877777777778,
+   "leadN": 131,
    "leadBins": {
-    "6–12 h": 65,
+    "6–12 h": 74,
     "2–6 h": 33,
-    "0–2 h": 23
+    "0–2 h": 24
    },
-   "epReactive": 19,
-   "slipDays": 46,
-   "slipSaltedBefore": 15,
-   "slipSaltedAfter": 7
+   "epReactive": 20,
+   "slipDays": 48,
+   "slipSaltedBefore": 16,
+   "slipSaltedAfter": 8
   },
   "Jyväskylä": {
-   "days": 322,
-   "both": 94,
+   "days": 329,
+   "both": 101,
    "salt": 33,
    "alarm": 34,
    "none": 161,
@@ -623,13 +624,13 @@
     "alarm": 0,
     "none": 0
    },
-   "ep": 122,
-   "epPred": 73,
-   "leadSum": 449.1483333333333,
-   "leadN": 73,
+   "ep": 129,
+   "epPred": 80,
+   "leadSum": 513.5505555555555,
+   "leadN": 80,
    "leadBins": {
-    "6–12 h": 37,
-    "2–6 h": 27,
+    "6–12 h": 42,
+    "2–6 h": 29,
     "0–2 h": 9
    },
    "epReactive": 5,
@@ -638,8 +639,8 @@
    "slipSaltedAfter": 2
   },
   "Porvoo": {
-   "days": 274,
-   "both": 60,
+   "days": 280,
+   "both": 66,
    "salt": 4,
    "alarm": 81,
    "none": 129,
@@ -649,12 +650,12 @@
     "alarm": 6,
     "none": 0
    },
-   "ep": 75,
-   "epPred": 61,
-   "leadSum": 362.4358333333334,
-   "leadN": 61,
+   "ep": 82,
+   "epPred": 67,
+   "leadSum": 423.3733333333334,
+   "leadN": 67,
    "leadBins": {
-    "6–12 h": 34,
+    "6–12 h": 40,
     "2–6 h": 16,
     "0–2 h": 11
    },
@@ -664,8 +665,8 @@
    "slipSaltedAfter": 9
   },
   "Mäntsälä": {
-   "days": 138,
-   "both": 32,
+   "days": 141,
+   "both": 35,
    "salt": 0,
    "alarm": 41,
    "none": 65,
@@ -675,12 +676,12 @@
     "alarm": 2,
     "none": 0
    },
-   "ep": 39,
-   "epPred": 30,
-   "leadSum": 220.54138888888886,
-   "leadN": 30,
+   "ep": 40,
+   "epPred": 31,
+   "leadSum": 231.4172222222222,
+   "leadN": 31,
    "leadBins": {
-    "6–12 h": 18,
+    "6–12 h": 19,
     "2–6 h": 9,
     "0–2 h": 3
    },
@@ -690,8 +691,8 @@
    "slipSaltedAfter": 5
   },
   "Raasepori": {
-   "days": 230,
-   "both": 52,
+   "days": 235,
+   "both": 57,
    "salt": 4,
    "alarm": 51,
    "none": 123,
@@ -701,14 +702,14 @@
     "alarm": 6,
     "none": 0
    },
-   "ep": 49,
-   "epPred": 40,
-   "leadSum": 233.8763888888889,
-   "leadN": 40,
+   "ep": 54,
+   "epPred": 45,
+   "leadSum": 277.5416666666667,
+   "leadN": 45,
    "leadBins": {
     "0–2 h": 6,
-    "2–6 h": 17,
-    "6–12 h": 17
+    "2–6 h": 18,
+    "6–12 h": 21
    },
    "epReactive": 4,
    "slipDays": 12,
@@ -716,8 +717,8 @@
    "slipSaltedAfter": 4
   },
   "Hyvinkää": {
-   "days": 322,
-   "both": 97,
+   "days": 329,
+   "both": 104,
    "salt": 9,
    "alarm": 80,
    "none": 136,
@@ -727,12 +728,12 @@
     "alarm": 0,
     "none": 0
    },
-   "ep": 112,
-   "epPred": 97,
-   "leadSum": 642.5994444444444,
-   "leadN": 97,
+   "ep": 119,
+   "epPred": 104,
+   "leadSum": 722.2619444444445,
+   "leadN": 104,
    "leadBins": {
-    "6–12 h": 52,
+    "6–12 h": 59,
     "2–6 h": 23,
     "0–2 h": 22
    },
@@ -742,8 +743,8 @@
    "slipSaltedAfter": 4
   },
   "Koskenkylä -Kotka": {
-   "days": 184,
-   "both": 44,
+   "days": 188,
+   "both": 48,
    "salt": 6,
    "alarm": 43,
    "none": 91,
@@ -753,13 +754,13 @@
     "alarm": 0,
     "none": 0
    },
-   "ep": 76,
-   "epPred": 53,
-   "leadSum": 322.4180555555556,
-   "leadN": 53,
+   "ep": 81,
+   "epPred": 58,
+   "leadSum": 376.14138888888897,
+   "leadN": 58,
    "leadBins": {
     "2–6 h": 15,
-    "6–12 h": 26,
+    "6–12 h": 31,
     "0–2 h": 12
    },
    "epReactive": 11,
@@ -768,10 +769,10 @@
    "slipSaltedAfter": 2
   },
   "Vantaa": {
-   "days": 90,
-   "both": 20,
+   "days": 93,
+   "both": 22,
    "salt": 11,
-   "alarm": 19,
+   "alarm": 20,
    "none": 40,
    "slip": {
     "both": 4,
@@ -779,12 +780,12 @@
     "alarm": 1,
     "none": 1
    },
-   "ep": 26,
-   "epPred": 14,
-   "leadSum": 96.93472222222222,
-   "leadN": 14,
+   "ep": 28,
+   "epPred": 15,
+   "leadSum": 107.74305555555556,
+   "leadN": 15,
    "leadBins": {
-    "6–12 h": 8,
+    "6–12 h": 9,
     "2–6 h": 4,
     "0–2 h": 2
    },
@@ -794,34 +795,34 @@
    "slipSaltedAfter": 2
   },
   "tuntematon": {
-   "days": 3955,
-   "both": 882,
-   "salt": 168,
-   "alarm": 1459,
-   "none": 1446,
+   "days": 4044,
+   "both": 926,
+   "salt": 178,
+   "alarm": 1488,
+   "none": 1452,
    "slip": {
-    "both": 289,
-    "salt": 15,
-    "alarm": 475,
-    "none": 34
+    "both": 302,
+    "salt": 17,
+    "alarm": 483,
+    "none": 36
    },
-   "ep": 1126,
-   "epPred": 860,
-   "leadSum": 6339.084166666666,
-   "leadN": 860,
+   "ep": 1204,
+   "epPred": 919,
+   "leadSum": 6787.057777777777,
+   "leadN": 919,
    "leadBins": {
-    "6–12 h": 551,
-    "2–6 h": 183,
-    "0–2 h": 126
+    "6–12 h": 592,
+    "2–6 h": 192,
+    "0–2 h": 135
    },
-   "epReactive": 285,
-   "slipDays": 813,
-   "slipSaltedBefore": 152,
-   "slipSaltedAfter": 98
+   "epReactive": 293,
+   "slipDays": 838,
+   "slipSaltedBefore": 161,
+   "slipSaltedAfter": 104
   },
   "Pori": {
-   "days": 276,
-   "both": 86,
+   "days": 282,
+   "both": 92,
    "salt": 4,
    "alarm": 59,
    "none": 127,
@@ -831,14 +832,14 @@
     "alarm": 3,
     "none": 0
    },
-   "ep": 122,
-   "epPred": 100,
-   "leadSum": 784.9180555555555,
-   "leadN": 100,
+   "ep": 135,
+   "epPred": 112,
+   "leadSum": 882.9433333333333,
+   "leadN": 112,
    "leadBins": {
-    "0–2 h": 12,
-    "6–12 h": 74,
-    "2–6 h": 14
+    "0–2 h": 13,
+    "6–12 h": 82,
+    "2–6 h": 17
    },
    "epReactive": 42,
    "slipDays": 32,
@@ -846,114 +847,114 @@
    "slipSaltedAfter": 10
   },
   "Salo": {
-   "days": 506,
-   "both": 141,
+   "days": 517,
+   "both": 152,
    "salt": 1,
    "alarm": 158,
    "none": 206,
    "slip": {
-    "both": 37,
+    "both": 40,
     "salt": 0,
     "alarm": 44,
     "none": 1
    },
-   "ep": 174,
-   "epPred": 154,
-   "leadSum": 1181.3636111111111,
-   "leadN": 154,
+   "ep": 186,
+   "epPred": 166,
+   "leadSum": 1299.09,
+   "leadN": 166,
    "leadBins": {
     "2–6 h": 29,
-    "6–12 h": 106,
+    "6–12 h": 118,
     "0–2 h": 19
    },
    "epReactive": 42,
-   "slipDays": 82,
-   "slipSaltedBefore": 28,
+   "slipDays": 85,
+   "slipSaltedBefore": 31,
    "slipSaltedAfter": 2
   },
   "Harjavalta": {
-   "days": 92,
-   "both": 20,
+   "days": 94,
+   "both": 22,
    "salt": 0,
    "alarm": 38,
    "none": 34,
    "slip": {
-    "both": 7,
+    "both": 8,
     "salt": 0,
     "alarm": 2,
     "none": 0
    },
-   "ep": 25,
-   "epPred": 23,
-   "leadSum": 197.49361111111114,
-   "leadN": 23,
+   "ep": 28,
+   "epPred": 26,
+   "leadSum": 214.1952777777778,
+   "leadN": 26,
    "leadBins": {
-    "6–12 h": 18,
-    "0–2 h": 2,
-    "2–6 h": 3
+    "6–12 h": 19,
+    "0–2 h": 3,
+    "2–6 h": 4
    },
    "epReactive": 7,
-   "slipDays": 9,
+   "slipDays": 10,
    "slipSaltedBefore": 6,
    "slipSaltedAfter": 1
   },
   "Parkano": {
-   "days": 92,
-   "both": 31,
+   "days": 94,
+   "both": 33,
    "salt": 0,
    "alarm": 29,
    "none": 32,
    "slip": {
-    "both": 17,
+    "both": 18,
     "salt": 0,
     "alarm": 6,
     "none": 1
    },
-   "ep": 38,
-   "epPred": 37,
-   "leadSum": 302.2680555555555,
-   "leadN": 37,
+   "ep": 42,
+   "epPred": 41,
+   "leadSum": 338.3333333333333,
+   "leadN": 41,
    "leadBins": {
-    "6–12 h": 27,
+    "6–12 h": 30,
     "0–2 h": 3,
-    "2–6 h": 7
+    "2–6 h": 8
    },
-   "epReactive": 24,
-   "slipDays": 24,
+   "epReactive": 25,
+   "slipDays": 25,
    "slipSaltedBefore": 9,
-   "slipSaltedAfter": 5
+   "slipSaltedAfter": 6
   },
   "Raisio": {
-   "days": 276,
-   "both": 96,
+   "days": 282,
+   "both": 102,
    "salt": 9,
    "alarm": 51,
    "none": 120,
    "slip": {
-    "both": 27,
+    "both": 28,
     "salt": 0,
     "alarm": 5,
     "none": 3
    },
-   "ep": 91,
-   "epPred": 71,
-   "leadSum": 461.6541666666667,
-   "leadN": 71,
+   "ep": 97,
+   "epPred": 77,
+   "leadSum": 502.27583333333337,
+   "leadN": 77,
    "leadBins": {
-    "6–12 h": 41,
-    "2–6 h": 12,
+    "6–12 h": 45,
+    "2–6 h": 14,
     "0–2 h": 18
    },
    "epReactive": 22,
-   "slipDays": 35,
-   "slipSaltedBefore": 14,
+   "slipDays": 36,
+   "slipSaltedBefore": 15,
    "slipSaltedAfter": 10
   },
   "Merikarvia": {
-   "days": 92,
-   "both": 26,
+   "days": 94,
+   "both": 27,
    "salt": 1,
-   "alarm": 22,
+   "alarm": 23,
    "none": 43,
    "slip": {
     "both": 8,
@@ -961,14 +962,14 @@
     "alarm": 1,
     "none": 0
    },
-   "ep": 38,
-   "epPred": 34,
-   "leadSum": 236.12638888888887,
-   "leadN": 34,
+   "ep": 41,
+   "epPred": 36,
+   "leadSum": 249.2522222222222,
+   "leadN": 36,
    "leadBins": {
-    "0–2 h": 4,
+    "0–2 h": 5,
     "2–6 h": 11,
-    "6–12 h": 19
+    "6–12 h": 20
    },
    "epReactive": 14,
    "slipDays": 9,
@@ -976,8 +977,8 @@
    "slipSaltedAfter": 3
   },
   "Loimaa": {
-   "days": 46,
-   "both": 9,
+   "days": 47,
+   "both": 10,
    "salt": 1,
    "alarm": 18,
    "none": 18,
@@ -987,13 +988,13 @@
     "alarm": 2,
     "none": 0
    },
-   "ep": 10,
-   "epPred": 9,
-   "leadSum": 66.37805555555553,
-   "leadN": 9,
+   "ep": 11,
+   "epPred": 10,
+   "leadSum": 75.80027777777775,
+   "leadN": 10,
    "leadBins": {
     "2–6 h": 2,
-    "6–12 h": 6,
+    "6–12 h": 7,
     "0–2 h": 1
    },
    "epReactive": 2,
@@ -1002,8 +1003,8 @@
    "slipSaltedAfter": 0
   },
   "Lieto": {
-   "days": 230,
-   "both": 76,
+   "days": 235,
+   "both": 81,
    "salt": 7,
    "alarm": 46,
    "none": 101,
@@ -1013,14 +1014,14 @@
     "alarm": 2,
     "none": 0
    },
-   "ep": 70,
-   "epPred": 59,
-   "leadSum": 330.12111111111113,
-   "leadN": 59,
+   "ep": 75,
+   "epPred": 64,
+   "leadSum": 375.18194444444447,
+   "leadN": 64,
    "leadBins": {
-    "2–6 h": 22,
+    "2–6 h": 23,
     "0–2 h": 12,
-    "6–12 h": 25
+    "6–12 h": 29
    },
    "epReactive": 6,
    "slipDays": 13,
@@ -1028,59 +1029,60 @@
    "slipSaltedAfter": 3
   },
   "Kankaanpää": {
-   "days": 46,
-   "both": 13,
+   "days": 47,
+   "both": 14,
    "salt": 1,
    "alarm": 19,
    "none": 13,
    "slip": {
-    "both": 4,
+    "both": 5,
     "salt": 0,
     "alarm": 0,
     "none": 0
    },
-   "ep": 16,
-   "epPred": 14,
-   "leadSum": 126.35916666666667,
-   "leadN": 14,
+   "ep": 18,
+   "epPred": 16,
+   "leadSum": 141.63111111111112,
+   "leadN": 16,
    "leadBins": {
-    "6–12 h": 13,
-    "0–2 h": 1
+    "6–12 h": 14,
+    "0–2 h": 1,
+    "2–6 h": 1
    },
    "epReactive": 6,
-   "slipDays": 4,
-   "slipSaltedBefore": 3,
+   "slipDays": 5,
+   "slipSaltedBefore": 4,
    "slipSaltedAfter": 1
   },
   "Huittinen": {
-   "days": 92,
-   "both": 23,
+   "days": 94,
+   "both": 25,
    "salt": 0,
    "alarm": 28,
    "none": 41,
    "slip": {
-    "both": 5,
+    "both": 6,
     "salt": 0,
     "alarm": 5,
     "none": 0
    },
-   "ep": 21,
-   "epPred": 21,
-   "leadSum": 162.43416666666667,
-   "leadN": 21,
+   "ep": 23,
+   "epPred": 23,
+   "leadSum": 181.8711111111111,
+   "leadN": 23,
    "leadBins": {
     "2–6 h": 5,
-    "6–12 h": 14,
+    "6–12 h": 16,
     "0–2 h": 2
    },
    "epReactive": 4,
-   "slipDays": 10,
-   "slipSaltedBefore": 3,
+   "slipDays": 11,
+   "slipSaltedBefore": 4,
    "slipSaltedAfter": 0
   },
   "Sastamala": {
-   "days": 46,
-   "both": 12,
+   "days": 47,
+   "both": 13,
    "salt": 0,
    "alarm": 18,
    "none": 16,
@@ -1090,12 +1092,12 @@
     "alarm": 0,
     "none": 0
    },
-   "ep": 14,
-   "epPred": 14,
-   "leadSum": 123.44222222222221,
-   "leadN": 14,
+   "ep": 15,
+   "epPred": 15,
+   "leadSum": 134.80833333333334,
+   "leadN": 15,
    "leadBins": {
-    "6–12 h": 12,
+    "6–12 h": 13,
     "0–2 h": 1,
     "2–6 h": 1
    },
@@ -1105,34 +1107,34 @@
    "slipSaltedAfter": 0
   },
   "Paimio": {
-   "days": 414,
-   "both": 106,
+   "days": 423,
+   "both": 113,
    "salt": 4,
-   "alarm": 97,
-   "none": 207,
+   "alarm": 98,
+   "none": 208,
    "slip": {
-    "both": 25,
+    "both": 26,
     "salt": 0,
     "alarm": 16,
     "none": 1
    },
-   "ep": 117,
-   "epPred": 101,
-   "leadSum": 663.7433333333333,
-   "leadN": 101,
+   "ep": 129,
+   "epPred": 113,
+   "leadSum": 773.9480555555556,
+   "leadN": 113,
    "leadBins": {
-    "2–6 h": 30,
+    "2–6 h": 32,
     "0–2 h": 17,
-    "6–12 h": 54
+    "6–12 h": 64
    },
    "epReactive": 19,
-   "slipDays": 42,
-   "slipSaltedBefore": 10,
+   "slipDays": 43,
+   "slipSaltedBefore": 11,
    "slipSaltedAfter": 7
   },
   "Kotka": {
-   "days": 460,
-   "both": 99,
+   "days": 470,
+   "both": 109,
    "salt": 7,
    "alarm": 164,
    "none": 190,
@@ -1142,12 +1144,12 @@
     "alarm": 20,
     "none": 0
    },
-   "ep": 141,
-   "epPred": 120,
-   "leadSum": 912.3713888888891,
-   "leadN": 120,
+   "ep": 153,
+   "epPred": 132,
+   "leadSum": 1048.7158333333336,
+   "leadN": 132,
    "leadBins": {
-    "6–12 h": 77,
+    "6–12 h": 89,
     "0–2 h": 15,
     "2–6 h": 28
    },
@@ -1157,10 +1159,10 @@
    "slipSaltedAfter": 9
   },
   "Juva": {
-   "days": 184,
-   "both": 48,
+   "days": 188,
+   "both": 51,
    "salt": 1,
-   "alarm": 75,
+   "alarm": 76,
    "none": 60,
    "slip": {
     "both": 16,
@@ -1168,12 +1170,12 @@
     "alarm": 8,
     "none": 0
    },
-   "ep": 64,
-   "epPred": 60,
-   "leadSum": 466.79444444444437,
-   "leadN": 60,
+   "ep": 67,
+   "epPred": 63,
+   "leadSum": 500.0827777777777,
+   "leadN": 63,
    "leadBins": {
-    "6–12 h": 39,
+    "6–12 h": 42,
     "0–2 h": 10,
     "2–6 h": 11
    },
@@ -1183,8 +1185,8 @@
    "slipSaltedAfter": 6
   },
   "Mikkeli": {
-   "days": 265,
-   "both": 84,
+   "days": 271,
+   "both": 90,
    "salt": 0,
    "alarm": 95,
    "none": 86,
@@ -1194,12 +1196,12 @@
     "alarm": 13,
     "none": 0
    },
-   "ep": 105,
-   "epPred": 103,
-   "leadSum": 826.3411111111112,
-   "leadN": 103,
+   "ep": 112,
+   "epPred": 110,
+   "leadSum": 906.2358333333334,
+   "leadN": 110,
    "leadBins": {
-    "6–12 h": 72,
+    "6–12 h": 79,
     "2–6 h": 21,
     "0–2 h": 10
    },
@@ -1209,8 +1211,8 @@
    "slipSaltedAfter": 15
   },
   "Savonlinna": {
-   "days": 128,
-   "both": 47,
+   "days": 132,
+   "both": 51,
    "salt": 2,
    "alarm": 39,
    "none": 40,
@@ -1220,14 +1222,14 @@
     "alarm": 4,
     "none": 0
    },
-   "ep": 66,
-   "epPred": 61,
-   "leadSum": 466.02166666666665,
-   "leadN": 61,
+   "ep": 70,
+   "epPred": 65,
+   "leadSum": 511.7983333333333,
+   "leadN": 65,
    "leadBins": {
     "0–2 h": 7,
     "2–6 h": 12,
-    "6–12 h": 42
+    "6–12 h": 46
    },
    "epReactive": 32,
    "slipDays": 25,
@@ -1235,10 +1237,10 @@
    "slipSaltedAfter": 4
   },
   "Kouvola": {
-   "days": 184,
-   "both": 49,
+   "days": 188,
+   "both": 52,
    "salt": 3,
-   "alarm": 60,
+   "alarm": 61,
    "none": 72,
    "slip": {
     "both": 10,
@@ -1246,12 +1248,12 @@
     "alarm": 2,
     "none": 0
    },
-   "ep": 68,
-   "epPred": 55,
-   "leadSum": 378.0669444444444,
-   "leadN": 55,
+   "ep": 71,
+   "epPred": 58,
+   "leadSum": 412.99527777777774,
+   "leadN": 58,
    "leadBins": {
-    "6–12 h": 33,
+    "6–12 h": 36,
     "2–6 h": 17,
     "0–2 h": 5
    },
@@ -1261,10 +1263,10 @@
    "slipSaltedAfter": 5
   },
   "Lappeenranta": {
-   "days": 276,
-   "both": 85,
+   "days": 282,
+   "both": 90,
    "salt": 5,
-   "alarm": 84,
+   "alarm": 85,
    "none": 102,
    "slip": {
     "both": 34,
@@ -1272,13 +1274,13 @@
     "alarm": 3,
     "none": 0
    },
-   "ep": 126,
-   "epPred": 117,
-   "leadSum": 897.218611111111,
-   "leadN": 117,
+   "ep": 130,
+   "epPred": 121,
+   "leadSum": 943.2766666666666,
+   "leadN": 121,
    "leadBins": {
     "2–6 h": 21,
-    "6–12 h": 81,
+    "6–12 h": 85,
     "0–2 h": 15
    },
    "epReactive": 44,
@@ -1287,8 +1289,8 @@
    "slipSaltedAfter": 3
   },
   "Hamina-Vaalimaa": {
-   "days": 138,
-   "both": 32,
+   "days": 141,
+   "both": 35,
    "salt": 1,
    "alarm": 49,
    "none": 56,
@@ -1298,13 +1300,13 @@
     "alarm": 13,
     "none": 0
    },
-   "ep": 49,
-   "epPred": 48,
-   "leadSum": 387.21888888888884,
-   "leadN": 48,
+   "ep": 55,
+   "epPred": 54,
+   "leadSum": 455.82916666666665,
+   "leadN": 54,
    "leadBins": {
     "2–6 h": 13,
-    "6–12 h": 33,
+    "6–12 h": 39,
     "0–2 h": 2
    },
    "epReactive": 20,
@@ -1313,8 +1315,8 @@
    "slipSaltedAfter": 3
   },
   "Imatra": {
-   "days": 138,
-   "both": 43,
+   "days": 141,
+   "both": 46,
    "salt": 0,
    "alarm": 43,
    "none": 52,
@@ -1324,13 +1326,13 @@
     "alarm": 5,
     "none": 0
    },
-   "ep": 51,
-   "epPred": 47,
-   "leadSum": 341.1161111111112,
-   "leadN": 47,
+   "ep": 54,
+   "epPred": 50,
+   "leadSum": 374.3411111111112,
+   "leadN": 50,
    "leadBins": {
     "2–6 h": 9,
-    "6–12 h": 30,
+    "6–12 h": 33,
     "0–2 h": 8
    },
    "epReactive": 22,
@@ -1339,8 +1341,8 @@
    "slipSaltedAfter": 6
   },
   "Lahti": {
-   "days": 276,
-   "both": 93,
+   "days": 282,
+   "both": 99,
    "salt": 6,
    "alarm": 70,
    "none": 107,
@@ -1350,12 +1352,12 @@
     "alarm": 7,
     "none": 0
    },
-   "ep": 115,
-   "epPred": 97,
-   "leadSum": 695.1919444444444,
-   "leadN": 97,
+   "ep": 121,
+   "epPred": 103,
+   "leadSum": 763.4033333333333,
+   "leadN": 103,
    "leadBins": {
-    "6–12 h": 58,
+    "6–12 h": 64,
     "0–2 h": 21,
     "2–6 h": 18
    },
@@ -1365,8 +1367,8 @@
    "slipSaltedAfter": 3
   },
   "Hämeenlinna": {
-   "days": 92,
-   "both": 23,
+   "days": 94,
+   "both": 25,
    "salt": 4,
    "alarm": 23,
    "none": 42,
@@ -1376,13 +1378,13 @@
     "alarm": 0,
     "none": 0
    },
-   "ep": 29,
-   "epPred": 23,
-   "leadSum": 151.55277777777775,
-   "leadN": 23,
+   "ep": 31,
+   "epPred": 25,
+   "leadSum": 171.82499999999996,
+   "leadN": 25,
    "leadBins": {
     "0–2 h": 5,
-    "6–12 h": 12,
+    "6–12 h": 14,
     "2–6 h": 6
    },
    "epReactive": 5,
@@ -1391,34 +1393,34 @@
    "slipSaltedAfter": 0
   },
   "Tampere": {
-   "days": 424,
-   "both": 103,
+   "days": 434,
+   "both": 113,
    "salt": 15,
    "alarm": 131,
    "none": 175,
    "slip": {
-    "both": 36,
+    "both": 38,
     "salt": 0,
     "alarm": 15,
     "none": 2
    },
-   "ep": 163,
-   "epPred": 133,
-   "leadSum": 1061.091111111111,
-   "leadN": 133,
+   "ep": 176,
+   "epPred": 146,
+   "leadSum": 1181.5108333333333,
+   "leadN": 146,
    "leadBins": {
     "0–2 h": 9,
-    "6–12 h": 97,
+    "6–12 h": 110,
     "2–6 h": 27
    },
    "epReactive": 44,
-   "slipDays": 53,
-   "slipSaltedBefore": 23,
+   "slipDays": 55,
+   "slipSaltedBefore": 25,
    "slipSaltedAfter": 11
   },
   "Kangasala": {
-   "days": 92,
-   "both": 28,
+   "days": 94,
+   "both": 30,
    "salt": 7,
    "alarm": 17,
    "none": 40,
@@ -1428,12 +1430,12 @@
     "alarm": 1,
     "none": 0
    },
-   "ep": 50,
-   "epPred": 38,
-   "leadSum": 251.75861111111107,
-   "leadN": 38,
+   "ep": 53,
+   "epPred": 41,
+   "leadSum": 280.8916666666666,
+   "leadN": 41,
    "leadBins": {
-    "6–12 h": 22,
+    "6–12 h": 25,
     "0–2 h": 5,
     "2–6 h": 11
    },
@@ -1443,60 +1445,60 @@
    "slipSaltedAfter": 2
   },
   "Orivesi": {
-   "days": 267,
-   "both": 100,
+   "days": 273,
+   "both": 106,
    "salt": 1,
    "alarm": 66,
    "none": 100,
    "slip": {
-    "both": 44,
+    "both": 45,
     "salt": 0,
     "alarm": 15,
     "none": 0
    },
-   "ep": 140,
-   "epPred": 128,
-   "leadSum": 1014.744722222222,
-   "leadN": 128,
+   "ep": 144,
+   "epPred": 132,
+   "leadSum": 1060.928333333333,
+   "leadN": 132,
    "leadBins": {
     "0–2 h": 15,
-    "6–12 h": 86,
+    "6–12 h": 90,
     "2–6 h": 27
    },
    "epReactive": 52,
-   "slipDays": 59,
-   "slipSaltedBefore": 27,
+   "slipDays": 60,
+   "slipSaltedBefore": 28,
    "slipSaltedAfter": 9
   },
   "Virrat": {
-   "days": 138,
-   "both": 50,
+   "days": 141,
+   "both": 53,
    "salt": 1,
    "alarm": 49,
    "none": 38,
    "slip": {
-    "both": 23,
+    "both": 25,
     "salt": 0,
     "alarm": 18,
     "none": 0
    },
-   "ep": 56,
-   "epPred": 49,
-   "leadSum": 370.71361111111105,
-   "leadN": 49,
+   "ep": 59,
+   "epPred": 52,
+   "leadSum": 387.5819444444444,
+   "leadN": 52,
    "leadBins": {
-    "6–12 h": 31,
-    "2–6 h": 15,
+    "6–12 h": 32,
+    "2–6 h": 17,
     "0–2 h": 3
    },
    "epReactive": 17,
-   "slipDays": 41,
+   "slipDays": 43,
    "slipSaltedBefore": 11,
-   "slipSaltedAfter": 6
+   "slipSaltedAfter": 7
   },
   "Heinola": {
-   "days": 92,
-   "both": 25,
+   "days": 94,
+   "both": 27,
    "salt": 2,
    "alarm": 33,
    "none": 32,
@@ -1506,12 +1508,12 @@
     "alarm": 1,
     "none": 0
    },
-   "ep": 31,
-   "epPred": 29,
-   "leadSum": 236.42138888888888,
-   "leadN": 29,
+   "ep": 33,
+   "epPred": 31,
+   "leadSum": 259.44166666666666,
+   "leadN": 31,
    "leadBins": {
-    "6–12 h": 22,
+    "6–12 h": 24,
     "2–6 h": 5,
     "0–2 h": 2
    },
@@ -1521,36 +1523,36 @@
    "slipSaltedAfter": 4
   },
   "Viinijärvi": {
-   "days": 184,
-   "both": 57,
+   "days": 188,
+   "both": 61,
    "salt": 0,
    "alarm": 83,
    "none": 44,
    "slip": {
-    "both": 31,
+    "both": 32,
     "salt": 0,
     "alarm": 37,
     "none": 2
    },
-   "ep": 66,
-   "epPred": 60,
-   "leadSum": 475.68222222222226,
-   "leadN": 60,
+   "ep": 71,
+   "epPred": 65,
+   "leadSum": 530.3236111111112,
+   "leadN": 65,
    "leadBins": {
-    "6–12 h": 40,
+    "6–12 h": 45,
     "2–6 h": 13,
     "0–2 h": 7
    },
    "epReactive": 38,
-   "slipDays": 70,
-   "slipSaltedBefore": 20,
+   "slipDays": 71,
+   "slipSaltedBefore": 21,
    "slipSaltedAfter": 10
   },
   "Pieksämäki": {
-   "days": 138,
+   "days": 141,
    "both": 42,
    "salt": 0,
-   "alarm": 59,
+   "alarm": 62,
    "none": 37,
    "slip": {
     "both": 22,
@@ -1573,8 +1575,8 @@
    "slipSaltedAfter": 5
   },
   "Kuopio": {
-   "days": 506,
-   "both": 235,
+   "days": 517,
+   "both": 246,
    "salt": 13,
    "alarm": 129,
    "none": 129,
@@ -1584,13 +1586,13 @@
     "alarm": 32,
     "none": 3
    },
-   "ep": 349,
-   "epPred": 301,
-   "leadSum": 2432.993888888889,
-   "leadN": 301,
+   "ep": 363,
+   "epPred": 315,
+   "leadSum": 2589.235277777778,
+   "leadN": 315,
    "leadBins": {
-    "6–12 h": 222,
-    "2–6 h": 60,
+    "6–12 h": 235,
+    "2–6 h": 61,
     "0–2 h": 19
    },
    "epReactive": 151,
@@ -1599,10 +1601,10 @@
    "slipSaltedAfter": 19
   },
   "Joensuu": {
-   "days": 320,
-   "both": 114,
+   "days": 327,
+   "both": 118,
    "salt": 9,
-   "alarm": 111,
+   "alarm": 114,
    "none": 86,
    "slip": {
     "both": 53,
@@ -1610,12 +1612,12 @@
     "alarm": 13,
     "none": 2
    },
-   "ep": 145,
-   "epPred": 120,
-   "leadSum": 911.1680555555555,
-   "leadN": 120,
+   "ep": 150,
+   "epPred": 125,
+   "leadSum": 965.2063888888888,
+   "leadN": 125,
    "leadBins": {
-    "6–12 h": 81,
+    "6–12 h": 86,
     "0–2 h": 17,
     "2–6 h": 22
    },
@@ -1625,86 +1627,86 @@
    "slipSaltedAfter": 27
   },
   "Kitee": {
-   "days": 219,
-   "both": 96,
+   "days": 224,
+   "both": 101,
    "salt": 8,
    "alarm": 56,
    "none": 59,
    "slip": {
-    "both": 45,
+    "both": 47,
     "salt": 0,
     "alarm": 11,
     "none": 0
    },
-   "ep": 99,
-   "epPred": 80,
-   "leadSum": 572.6100000000001,
-   "leadN": 80,
+   "ep": 104,
+   "epPred": 85,
+   "leadSum": 630.4019444444446,
+   "leadN": 85,
    "leadBins": {
     "2–6 h": 27,
-    "6–12 h": 46,
+    "6–12 h": 51,
     "0–2 h": 7
    },
-   "epReactive": 39,
-   "slipDays": 56,
-   "slipSaltedBefore": 16,
+   "epReactive": 40,
+   "slipDays": 58,
+   "slipSaltedBefore": 17,
    "slipSaltedAfter": 20
   },
   "Nurmes": {
-   "days": 230,
-   "both": 87,
+   "days": 235,
+   "both": 91,
    "salt": 0,
-   "alarm": 109,
+   "alarm": 110,
    "none": 34,
    "slip": {
-    "both": 47,
+    "both": 48,
     "salt": 0,
-    "alarm": 42,
+    "alarm": 43,
     "none": 0
    },
-   "ep": 78,
-   "epPred": 75,
-   "leadSum": 501.9769444444445,
-   "leadN": 75,
+   "ep": 82,
+   "epPred": 79,
+   "leadSum": 544.0019444444445,
+   "leadN": 79,
    "leadBins": {
-    "6–12 h": 40,
+    "6–12 h": 44,
     "0–2 h": 15,
     "2–6 h": 20
    },
    "epReactive": 46,
-   "slipDays": 89,
-   "slipSaltedBefore": 10,
+   "slipDays": 91,
+   "slipSaltedBefore": 11,
    "slipSaltedAfter": 17
   },
   "Ilomantsi": {
-   "days": 92,
-   "both": 17,
+   "days": 94,
+   "both": 18,
    "salt": 0,
-   "alarm": 60,
+   "alarm": 61,
    "none": 15,
    "slip": {
     "both": 1,
     "salt": 0,
-    "alarm": 23,
+    "alarm": 24,
     "none": 0
    },
-   "ep": 17,
-   "epPred": 17,
-   "leadSum": 110.5988888888889,
-   "leadN": 17,
+   "ep": 18,
+   "epPred": 18,
+   "leadSum": 122.55416666666667,
+   "leadN": 18,
    "leadBins": {
-    "6–12 h": 10,
+    "6–12 h": 11,
     "0–2 h": 4,
     "2–6 h": 3
    },
    "epReactive": 1,
-   "slipDays": 24,
+   "slipDays": 25,
    "slipSaltedBefore": 0,
    "slipSaltedAfter": 0
   },
   "Iisalmi": {
-   "days": 92,
-   "both": 42,
+   "days": 94,
+   "both": 44,
    "salt": 1,
    "alarm": 30,
    "none": 19,
@@ -1714,13 +1716,13 @@
     "alarm": 17,
     "none": 0
    },
-   "ep": 41,
-   "epPred": 40,
-   "leadSum": 329.71500000000003,
-   "leadN": 40,
+   "ep": 43,
+   "epPred": 42,
+   "leadSum": 348.0038888888889,
+   "leadN": 42,
    "leadBins": {
     "2–6 h": 7,
-    "6–12 h": 30,
+    "6–12 h": 32,
     "0–2 h": 3
    },
    "epReactive": 24,
@@ -1729,8 +1731,8 @@
    "slipSaltedAfter": 8
   },
   "Pielavesi": {
-   "days": 46,
-   "both": 15,
+   "days": 47,
+   "both": 16,
    "salt": 0,
    "alarm": 24,
    "none": 7,
@@ -1740,12 +1742,12 @@
     "alarm": 5,
     "none": 0
    },
-   "ep": 20,
-   "epPred": 20,
-   "leadSum": 167.48361111111112,
-   "leadN": 20,
+   "ep": 21,
+   "epPred": 21,
+   "leadSum": 178.50861111111112,
+   "leadN": 21,
    "leadBins": {
-    "6–12 h": 14,
+    "6–12 h": 15,
     "0–2 h": 1,
     "2–6 h": 5
    },
@@ -1755,8 +1757,8 @@
    "slipSaltedAfter": 6
   },
   "Nilsiä": {
-   "days": 92,
-   "both": 36,
+   "days": 94,
+   "both": 38,
    "salt": 0,
    "alarm": 39,
    "none": 17,
@@ -1766,13 +1768,13 @@
     "alarm": 23,
     "none": 0
    },
-   "ep": 42,
-   "epPred": 40,
-   "leadSum": 342.4847222222221,
-   "leadN": 40,
+   "ep": 45,
+   "epPred": 43,
+   "leadSum": 376.61027777777764,
+   "leadN": 43,
    "leadBins": {
     "2–6 h": 8,
-    "6–12 h": 29,
+    "6–12 h": 32,
     "0–2 h": 3
    },
    "epReactive": 28,
@@ -1781,8 +1783,8 @@
    "slipSaltedAfter": 7
   },
   "Suonenjoki": {
-   "days": 184,
-   "both": 69,
+   "days": 188,
+   "both": 73,
    "salt": 1,
    "alarm": 78,
    "none": 36,
@@ -1792,12 +1794,12 @@
     "alarm": 25,
     "none": 0
    },
-   "ep": 92,
-   "epPred": 87,
-   "leadSum": 618.0805555555557,
-   "leadN": 87,
+   "ep": 97,
+   "epPred": 92,
+   "leadSum": 669.2322222222224,
+   "leadN": 92,
    "leadBins": {
-    "6–12 h": 52,
+    "6–12 h": 57,
     "2–6 h": 25,
     "0–2 h": 10
    },
@@ -1807,8 +1809,8 @@
    "slipSaltedAfter": 18
   },
   "Kiuruvesi": {
-   "days": 46,
-   "both": 15,
+   "days": 47,
+   "both": 16,
    "salt": 0,
    "alarm": 22,
    "none": 9,
@@ -1818,12 +1820,12 @@
     "alarm": 14,
     "none": 0
    },
-   "ep": 12,
-   "epPred": 11,
-   "leadSum": 81.99777777777778,
-   "leadN": 11,
+   "ep": 13,
+   "epPred": 12,
+   "leadSum": 89.9038888888889,
+   "leadN": 12,
    "leadBins": {
-    "6–12 h": 7,
+    "6–12 h": 8,
     "0–2 h": 3,
     "2–6 h": 1
    },
@@ -1833,8 +1835,8 @@
    "slipSaltedAfter": 3
   },
   "Jämsä": {
-   "days": 184,
-   "both": 44,
+   "days": 188,
+   "both": 48,
    "salt": 0,
    "alarm": 71,
    "none": 69,
@@ -1844,12 +1846,12 @@
     "alarm": 12,
     "none": 0
    },
-   "ep": 46,
-   "epPred": 44,
-   "leadSum": 382.9674999999999,
-   "leadN": 44,
+   "ep": 50,
+   "epPred": 48,
+   "leadSum": 425.53861111111104,
+   "leadN": 48,
    "leadBins": {
-    "6–12 h": 34,
+    "6–12 h": 38,
     "2–6 h": 9,
     "0–2 h": 1
    },
@@ -1859,8 +1861,8 @@
    "slipSaltedAfter": 6
   },
   "Pihtipudas": {
-   "days": 138,
-   "both": 57,
+   "days": 141,
+   "both": 60,
    "salt": 0,
    "alarm": 49,
    "none": 32,
@@ -1870,13 +1872,13 @@
     "alarm": 14,
     "none": 0
    },
-   "ep": 72,
-   "epPred": 69,
-   "leadSum": 469.3622222222223,
-   "leadN": 69,
+   "ep": 75,
+   "epPred": 72,
+   "leadSum": 487.93472222222226,
+   "leadN": 72,
    "leadBins": {
-    "6–12 h": 39,
-    "0–2 h": 12,
+    "6–12 h": 41,
+    "0–2 h": 13,
     "2–6 h": 18
    },
    "epReactive": 41,
@@ -1885,34 +1887,34 @@
    "slipSaltedAfter": 13
   },
   "Äänekoski": {
-   "days": 239,
-   "both": 92,
+   "days": 245,
+   "both": 97,
    "salt": 1,
-   "alarm": 84,
+   "alarm": 85,
    "none": 62,
    "slip": {
-    "both": 61,
+    "both": 62,
     "salt": 0,
     "alarm": 32,
     "none": 0
    },
-   "ep": 115,
-   "epPred": 107,
-   "leadSum": 784.8988888888889,
-   "leadN": 107,
+   "ep": 120,
+   "epPred": 112,
+   "leadSum": 814.5211111111112,
+   "leadN": 112,
    "leadBins": {
-    "6–12 h": 68,
-    "2–6 h": 26,
+    "6–12 h": 70,
+    "2–6 h": 29,
     "0–2 h": 13
    },
    "epReactive": 74,
-   "slipDays": 93,
-   "slipSaltedBefore": 23,
+   "slipDays": 94,
+   "slipSaltedBefore": 24,
    "slipSaltedAfter": 32
   },
   "Karstula": {
-   "days": 92,
-   "both": 42,
+   "days": 94,
+   "both": 44,
    "salt": 0,
    "alarm": 30,
    "none": 20,
@@ -1922,13 +1924,13 @@
     "alarm": 13,
     "none": 0
    },
-   "ep": 60,
-   "epPred": 58,
-   "leadSum": 501.99805555555565,
-   "leadN": 58,
+   "ep": 63,
+   "epPred": 61,
+   "leadSum": 518.0072222222224,
+   "leadN": 61,
    "leadBins": {
-    "6–12 h": 42,
-    "2–6 h": 9,
+    "6–12 h": 43,
+    "2–6 h": 11,
     "0–2 h": 7
    },
    "epReactive": 42,
@@ -1937,8 +1939,8 @@
    "slipSaltedAfter": 7
   },
   "Keuruu": {
-   "days": 89,
-   "both": 34,
+   "days": 91,
+   "both": 36,
    "salt": 1,
    "alarm": 33,
    "none": 21,
@@ -1948,14 +1950,14 @@
     "alarm": 15,
     "none": 0
    },
-   "ep": 35,
-   "epPred": 31,
-   "leadSum": 242.89027777777778,
-   "leadN": 31,
+   "ep": 39,
+   "epPred": 35,
+   "leadSum": 277.89416666666665,
+   "leadN": 35,
    "leadBins": {
-    "6–12 h": 20,
+    "6–12 h": 23,
     "0–2 h": 3,
-    "2–6 h": 8
+    "2–6 h": 9
    },
    "epReactive": 18,
    "slipDays": 34,
@@ -1963,398 +1965,398 @@
    "slipSaltedAfter": 7
   },
   "Kristiinankaupunki": {
-   "days": 322,
-   "both": 118,
+   "days": 329,
+   "both": 124,
    "salt": 3,
-   "alarm": 100,
+   "alarm": 101,
    "none": 101,
    "slip": {
-    "both": 33,
+    "both": 35,
     "salt": 1,
     "alarm": 13,
     "none": 0
    },
-   "ep": 126,
-   "epPred": 111,
-   "leadSum": 869.7602777777778,
-   "leadN": 111,
+   "ep": 140,
+   "epPred": 125,
+   "leadSum": 977.1013888888889,
+   "leadN": 125,
    "leadBins": {
     "0–2 h": 12,
-    "6–12 h": 73,
-    "2–6 h": 26
+    "6–12 h": 81,
+    "2–6 h": 32
    },
-   "epReactive": 37,
-   "slipDays": 47,
-   "slipSaltedBefore": 18,
+   "epReactive": 38,
+   "slipDays": 49,
+   "slipSaltedBefore": 20,
    "slipSaltedAfter": 11
   },
   "Kokkola": {
-   "days": 138,
-   "both": 63,
+   "days": 141,
+   "both": 66,
    "salt": 0,
    "alarm": 49,
    "none": 26,
    "slip": {
-    "both": 33,
+    "both": 34,
     "salt": 0,
     "alarm": 7,
     "none": 0
    },
-   "ep": 65,
-   "epPred": 63,
-   "leadSum": 430.53777777777776,
-   "leadN": 63,
+   "ep": 73,
+   "epPred": 71,
+   "leadSum": 475.84444444444443,
+   "leadN": 71,
    "leadBins": {
-    "2–6 h": 18,
-    "6–12 h": 36,
-    "0–2 h": 9
+    "2–6 h": 19,
+    "6–12 h": 40,
+    "0–2 h": 12
    },
-   "epReactive": 42,
-   "slipDays": 40,
+   "epReactive": 43,
+   "slipDays": 41,
    "slipSaltedBefore": 11,
-   "slipSaltedAfter": 15
+   "slipSaltedAfter": 16
   },
   "Seinäjoki": {
-   "days": 352,
-   "both": 135,
+   "days": 360,
+   "both": 143,
    "salt": 3,
    "alarm": 124,
    "none": 90,
    "slip": {
-    "both": 51,
+    "both": 54,
     "salt": 0,
     "alarm": 23,
     "none": 1
    },
-   "ep": 170,
-   "epPred": 163,
-   "leadSum": 1384.8772222222224,
-   "leadN": 163,
+   "ep": 189,
+   "epPred": 181,
+   "leadSum": 1526.3622222222223,
+   "leadN": 181,
    "leadBins": {
-    "2–6 h": 26,
-    "6–12 h": 128,
-    "0–2 h": 9
+    "2–6 h": 31,
+    "6–12 h": 139,
+    "0–2 h": 11
    },
-   "epReactive": 73,
-   "slipDays": 75,
-   "slipSaltedBefore": 33,
-   "slipSaltedAfter": 13
+   "epReactive": 78,
+   "slipDays": 78,
+   "slipSaltedBefore": 35,
+   "slipSaltedAfter": 14
   },
   "Alavus": {
-   "days": 137,
-   "both": 64,
+   "days": 141,
+   "both": 68,
    "salt": 1,
    "alarm": 53,
    "none": 19,
    "slip": {
-    "both": 18,
+    "both": 19,
     "salt": 0,
     "alarm": 10,
     "none": 0
    },
-   "ep": 67,
-   "epPred": 64,
-   "leadSum": 374.80750000000006,
-   "leadN": 64,
+   "ep": 72,
+   "epPred": 69,
+   "leadSum": 406.47861111111115,
+   "leadN": 69,
    "leadBins": {
-    "2–6 h": 16,
+    "2–6 h": 18,
     "0–2 h": 19,
-    "6–12 h": 29
+    "6–12 h": 32
    },
    "epReactive": 23,
-   "slipDays": 28,
+   "slipDays": 29,
    "slipSaltedBefore": 11,
-   "slipSaltedAfter": 6
+   "slipSaltedAfter": 7
   },
   "Lapua": {
-   "days": 414,
-   "both": 174,
+   "days": 423,
+   "both": 183,
    "salt": 16,
    "alarm": 140,
    "none": 84,
    "slip": {
-    "both": 85,
+    "both": 92,
     "salt": 0,
     "alarm": 56,
     "none": 0
    },
-   "ep": 199,
-   "epPred": 169,
-   "leadSum": 1272.9613888888891,
-   "leadN": 169,
+   "ep": 216,
+   "epPred": 186,
+   "leadSum": 1389.5755555555559,
+   "leadN": 186,
    "leadBins": {
-    "6–12 h": 108,
-    "0–2 h": 27,
-    "2–6 h": 34
+    "6–12 h": 117,
+    "0–2 h": 32,
+    "2–6 h": 37
    },
-   "epReactive": 89,
-   "slipDays": 141,
-   "slipSaltedBefore": 43,
-   "slipSaltedAfter": 22
+   "epReactive": 92,
+   "slipDays": 148,
+   "slipSaltedBefore": 49,
+   "slipSaltedAfter": 23
   },
   "Vaasa": {
-   "days": 191,
-   "both": 66,
+   "days": 196,
+   "both": 71,
    "salt": 5,
    "alarm": 68,
    "none": 52,
    "slip": {
-    "both": 18,
+    "both": 20,
     "salt": 0,
     "alarm": 26,
     "none": 0
    },
-   "ep": 95,
-   "epPred": 78,
-   "leadSum": 600.3533333333335,
-   "leadN": 78,
+   "ep": 108,
+   "epPred": 90,
+   "leadSum": 685.8583333333335,
+   "leadN": 90,
    "leadBins": {
-    "6–12 h": 54,
-    "0–2 h": 8,
-    "2–6 h": 16
+    "6–12 h": 60,
+    "0–2 h": 12,
+    "2–6 h": 18
    },
-   "epReactive": 25,
-   "slipDays": 44,
-   "slipSaltedBefore": 13,
-   "slipSaltedAfter": 2
+   "epReactive": 29,
+   "slipDays": 46,
+   "slipSaltedBefore": 14,
+   "slipSaltedAfter": 3
   },
   "Kauhajoki": {
-   "days": 138,
-   "both": 50,
+   "days": 141,
+   "both": 53,
    "salt": 1,
    "alarm": 53,
    "none": 34,
    "slip": {
-    "both": 21,
+    "both": 23,
     "salt": 0,
     "alarm": 8,
     "none": 0
    },
-   "ep": 68,
-   "epPred": 68,
-   "leadSum": 552.4197222222223,
-   "leadN": 68,
+   "ep": 74,
+   "epPred": 74,
+   "leadSum": 594.0658333333333,
+   "leadN": 74,
    "leadBins": {
-    "2–6 h": 19,
-    "6–12 h": 45,
-    "0–2 h": 4
+    "2–6 h": 21,
+    "6–12 h": 48,
+    "0–2 h": 5
    },
-   "epReactive": 32,
-   "slipDays": 29,
-   "slipSaltedBefore": 13,
-   "slipSaltedAfter": 6
+   "epReactive": 34,
+   "slipDays": 31,
+   "slipSaltedBefore": 14,
+   "slipSaltedAfter": 7
   },
   "Raahe/Ylivieska": {
-   "days": 405,
-   "both": 192,
+   "days": 414,
+   "both": 200,
    "salt": 7,
-   "alarm": 128,
+   "alarm": 129,
    "none": 78,
    "slip": {
-    "both": 96,
+    "both": 102,
     "salt": 0,
-    "alarm": 46,
+    "alarm": 47,
     "none": 0
    },
-   "ep": 245,
-   "epPred": 230,
-   "leadSum": 1759.3730555555558,
-   "leadN": 230,
+   "ep": 255,
+   "epPred": 239,
+   "leadSum": 1849.3894444444447,
+   "leadN": 239,
    "leadBins": {
-    "6–12 h": 160,
+    "6–12 h": 168,
     "2–6 h": 52,
-    "0–2 h": 18
+    "0–2 h": 19
    },
-   "epReactive": 136,
-   "slipDays": 142,
-   "slipSaltedBefore": 52,
-   "slipSaltedAfter": 33
+   "epReactive": 141,
+   "slipDays": 149,
+   "slipSaltedBefore": 57,
+   "slipSaltedAfter": 34
   },
   "Veteli": {
-   "days": 230,
-   "both": 88,
+   "days": 235,
+   "both": 92,
    "salt": 1,
-   "alarm": 95,
+   "alarm": 96,
    "none": 46,
    "slip": {
-    "both": 54,
+    "both": 55,
     "salt": 0,
-    "alarm": 46,
+    "alarm": 47,
     "none": 0
    },
-   "ep": 105,
-   "epPred": 100,
-   "leadSum": 790.5875,
-   "leadN": 100,
+   "ep": 110,
+   "epPred": 105,
+   "leadSum": 798.7580555555555,
+   "leadN": 105,
    "leadBins": {
-    "2–6 h": 24,
+    "2–6 h": 25,
     "6–12 h": 66,
-    "0–2 h": 10
+    "0–2 h": 14
    },
    "epReactive": 61,
-   "slipDays": 100,
-   "slipSaltedBefore": 25,
+   "slipDays": 102,
+   "slipSaltedBefore": 26,
    "slipSaltedAfter": 15
   },
   "Pyhäjärvi": {
-   "days": 138,
-   "both": 70,
+   "days": 141,
+   "both": 73,
    "salt": 1,
    "alarm": 42,
    "none": 25,
    "slip": {
-    "both": 30,
+    "both": 31,
     "salt": 0,
     "alarm": 14,
     "none": 0
    },
-   "ep": 102,
-   "epPred": 94,
-   "leadSum": 801.0522222222221,
-   "leadN": 94,
+   "ep": 106,
+   "epPred": 98,
+   "leadSum": 808.3752777777777,
+   "leadN": 98,
    "leadBins": {
-    "0–2 h": 9,
-    "2–6 h": 15,
+    "0–2 h": 12,
+    "2–6 h": 16,
     "6–12 h": 70
    },
    "epReactive": 51,
-   "slipDays": 44,
+   "slipDays": 45,
    "slipSaltedBefore": 20,
    "slipSaltedAfter": 7
   },
   "Oulu": {
-   "days": 644,
-   "both": 296,
+   "days": 658,
+   "both": 305,
    "salt": 29,
-   "alarm": 223,
+   "alarm": 228,
    "none": 96,
    "slip": {
-    "both": 138,
+    "both": 145,
     "salt": 0,
-    "alarm": 111,
+    "alarm": 116,
     "none": 4
    },
-   "ep": 341,
-   "epPred": 274,
-   "leadSum": 1739.915833333333,
-   "leadN": 274,
+   "ep": 352,
+   "epPred": 283,
+   "leadSum": 1791.212222222222,
+   "leadN": 283,
    "leadBins": {
-    "2–6 h": 85,
-    "6–12 h": 136,
-    "0–2 h": 53
+    "2–6 h": 88,
+    "6–12 h": 140,
+    "0–2 h": 55
    },
-   "epReactive": 142,
-   "slipDays": 253,
-   "slipSaltedBefore": 50,
+   "epReactive": 146,
+   "slipDays": 265,
+   "slipSaltedBefore": 55,
    "slipSaltedAfter": 58
   },
   "Ii": {
-   "days": 138,
-   "both": 42,
+   "days": 141,
+   "both": 45,
    "salt": 2,
    "alarm": 75,
    "none": 19,
    "slip": {
-    "both": 26,
+    "both": 29,
     "salt": 1,
     "alarm": 20,
     "none": 0
    },
-   "ep": 49,
-   "epPred": 45,
-   "leadSum": 364.11722222222227,
-   "leadN": 45,
+   "ep": 55,
+   "epPred": 51,
+   "leadSum": 422.3086111111112,
+   "leadN": 51,
    "leadBins": {
     "0–2 h": 5,
-    "6–12 h": 33,
+    "6–12 h": 39,
     "2–6 h": 7
    },
-   "epReactive": 30,
-   "slipDays": 47,
-   "slipSaltedBefore": 11,
+   "epReactive": 35,
+   "slipDays": 50,
+   "slipSaltedBefore": 14,
    "slipSaltedAfter": 11
   },
   "Pudasjärvi-Taivalkoski": {
-   "days": 230,
-   "both": 84,
+   "days": 235,
+   "both": 88,
    "salt": 1,
-   "alarm": 131,
+   "alarm": 132,
    "none": 14,
    "slip": {
-    "both": 43,
+    "both": 46,
     "salt": 0,
-    "alarm": 89,
+    "alarm": 90,
     "none": 0
    },
-   "ep": 105,
-   "epPred": 100,
-   "leadSum": 880.7347222222223,
-   "leadN": 100,
+   "ep": 110,
+   "epPred": 105,
+   "leadSum": 899.0550000000001,
+   "leadN": 105,
    "leadBins": {
-    "6–12 h": 80,
-    "0–2 h": 6,
-    "2–6 h": 14
+    "6–12 h": 81,
+    "0–2 h": 9,
+    "2–6 h": 15
    },
-   "epReactive": 43,
-   "slipDays": 132,
+   "epReactive": 44,
+   "slipDays": 136,
    "slipSaltedBefore": 21,
    "slipSaltedAfter": 12
   },
   "Kuusamo": {
-   "days": 230,
-   "both": 40,
+   "days": 235,
+   "both": 41,
    "salt": 1,
-   "alarm": 164,
+   "alarm": 168,
    "none": 25,
    "slip": {
-    "both": 32,
+    "both": 33,
     "salt": 1,
-    "alarm": 144,
+    "alarm": 147,
     "none": 7
    },
-   "ep": 46,
-   "epPred": 45,
-   "leadSum": 416.2008333333333,
-   "leadN": 45,
+   "ep": 47,
+   "epPred": 46,
+   "leadSum": 416.9158333333333,
+   "leadN": 46,
    "leadBins": {
     "2–6 h": 7,
     "6–12 h": 35,
-    "0–2 h": 3
+    "0–2 h": 4
    },
-   "epReactive": 40,
-   "slipDays": 184,
-   "slipSaltedBefore": 15,
+   "epReactive": 41,
+   "slipDays": 188,
+   "slipSaltedBefore": 16,
    "slipSaltedAfter": 6
   },
   "Siikalatva": {
-   "days": 107,
-   "both": 60,
+   "days": 110,
+   "both": 63,
    "salt": 1,
    "alarm": 32,
    "none": 14,
    "slip": {
-    "both": 31,
+    "both": 32,
     "salt": 0,
     "alarm": 19,
     "none": 0
    },
-   "ep": 78,
-   "epPred": 71,
-   "leadSum": 608.6380555555555,
-   "leadN": 71,
+   "ep": 84,
+   "epPred": 77,
+   "leadSum": 658.2955555555556,
+   "leadN": 77,
    "leadBins": {
-    "2–6 h": 15,
-    "0–2 h": 2,
-    "6–12 h": 54
+    "2–6 h": 16,
+    "0–2 h": 3,
+    "6–12 h": 58
    },
    "epReactive": 50,
-   "slipDays": 50,
-   "slipSaltedBefore": 19,
+   "slipDays": 51,
+   "slipSaltedBefore": 20,
    "slipSaltedAfter": 9
   },
   "Kajaani": {
-   "days": 368,
-   "both": 195,
+   "days": 376,
+   "both": 203,
    "salt": 1,
    "alarm": 110,
    "none": 62,
@@ -2364,12 +2366,12 @@
     "alarm": 45,
     "none": 1
    },
-   "ep": 254,
-   "epPred": 243,
-   "leadSum": 2011.1391666666668,
-   "leadN": 243,
+   "ep": 263,
+   "epPred": 252,
+   "leadSum": 2093.014166666667,
+   "leadN": 252,
    "leadBins": {
-    "6–12 h": 171,
+    "6–12 h": 180,
     "2–6 h": 58,
     "0–2 h": 14
    },
@@ -2379,15 +2381,15 @@
    "slipSaltedAfter": 26
   },
   "Ivalo": {
-   "days": 276,
+   "days": 282,
    "both": 1,
    "salt": 0,
-   "alarm": 264,
+   "alarm": 270,
    "none": 11,
    "slip": {
     "both": 0,
     "salt": 0,
-    "alarm": 194,
+    "alarm": 199,
     "none": 0
    },
    "ep": 1,
@@ -2398,124 +2400,124 @@
     "6–12 h": 1
    },
    "epReactive": 0,
-   "slipDays": 194,
+   "slipDays": 199,
    "slipSaltedBefore": 0,
    "slipSaltedAfter": 0
   },
   "Puolanka": {
-   "days": 138,
-   "both": 19,
+   "days": 141,
+   "both": 21,
    "salt": 0,
-   "alarm": 92,
+   "alarm": 93,
    "none": 27,
    "slip": {
     "both": 13,
     "salt": 0,
-    "alarm": 50,
+    "alarm": 51,
     "none": 7
    },
-   "ep": 17,
-   "epPred": 17,
-   "leadSum": 143.1025,
-   "leadN": 17,
+   "ep": 19,
+   "epPred": 19,
+   "leadSum": 151.62972222222223,
+   "leadN": 19,
    "leadBins": {
-    "6–12 h": 14,
+    "6–12 h": 15,
     "2–6 h": 1,
-    "0–2 h": 2
+    "0–2 h": 3
    },
    "epReactive": 9,
-   "slipDays": 70,
+   "slipDays": 71,
    "slipSaltedBefore": 3,
    "slipSaltedAfter": 2
   },
   "Kuhmo": {
-   "days": 92,
-   "both": 17,
+   "days": 94,
+   "both": 18,
    "salt": 0,
-   "alarm": 61,
+   "alarm": 62,
    "none": 14,
    "slip": {
     "both": 10,
     "salt": 0,
-    "alarm": 35,
+    "alarm": 36,
     "none": 1
    },
-   "ep": 18,
-   "epPred": 18,
-   "leadSum": 120.75444444444445,
-   "leadN": 18,
+   "ep": 19,
+   "epPred": 19,
+   "leadSum": 126.51194444444445,
+   "leadN": 19,
    "leadBins": {
-    "2–6 h": 6,
+    "2–6 h": 7,
     "6–12 h": 10,
     "0–2 h": 2
    },
    "epReactive": 12,
-   "slipDays": 46,
+   "slipDays": 47,
    "slipSaltedBefore": 1,
    "slipSaltedAfter": 4
   },
   "Suomussalmi": {
-   "days": 154,
-   "both": 26,
+   "days": 158,
+   "both": 27,
    "salt": 0,
-   "alarm": 117,
+   "alarm": 120,
    "none": 11,
    "slip": {
     "both": 18,
     "salt": 0,
-    "alarm": 82,
+    "alarm": 85,
     "none": 0
    },
-   "ep": 28,
-   "epPred": 26,
-   "leadSum": 209.3897222222222,
-   "leadN": 26,
+   "ep": 29,
+   "epPred": 27,
+   "leadSum": 216.6111111111111,
+   "leadN": 27,
    "leadBins": {
-    "6–12 h": 19,
+    "6–12 h": 20,
     "2–6 h": 6,
     "0–2 h": 1
    },
    "epReactive": 15,
-   "slipDays": 100,
+   "slipDays": 103,
    "slipSaltedBefore": 5,
    "slipSaltedAfter": 1
   },
   "Kemi": {
-   "days": 362,
-   "both": 131,
+   "days": 370,
+   "both": 138,
    "salt": 2,
-   "alarm": 181,
+   "alarm": 182,
    "none": 48,
    "slip": {
-    "both": 70,
+    "both": 75,
     "salt": 0,
-    "alarm": 82,
+    "alarm": 83,
     "none": 1
    },
-   "ep": 165,
-   "epPred": 160,
-   "leadSum": 1478.425,
-   "leadN": 160,
+   "ep": 174,
+   "epPred": 169,
+   "leadSum": 1560.0702777777778,
+   "leadN": 169,
    "leadBins": {
-    "6–12 h": 136,
+    "6–12 h": 145,
     "0–2 h": 6,
     "2–6 h": 18
    },
-   "epReactive": 82,
-   "slipDays": 153,
-   "slipSaltedBefore": 39,
-   "slipSaltedAfter": 19
+   "epReactive": 88,
+   "slipDays": 159,
+   "slipSaltedBefore": 43,
+   "slipSaltedAfter": 20
   },
   "Sodankylä": {
-   "days": 184,
+   "days": 188,
    "both": 0,
    "salt": 0,
-   "alarm": 177,
+   "alarm": 181,
    "none": 7,
    "slip": {
     "both": 0,
     "salt": 0,
-    "alarm": 126,
+    "alarm": 130,
     "none": 0
    },
    "ep": 0,
@@ -2524,45 +2526,45 @@
    "leadN": 0,
    "leadBins": {},
    "epReactive": 0,
-   "slipDays": 126,
+   "slipDays": 130,
    "slipSaltedBefore": 0,
    "slipSaltedAfter": 0
   },
   "Pello": {
-   "days": 85,
-   "both": 23,
+   "days": 87,
+   "both": 24,
    "salt": 0,
-   "alarm": 59,
+   "alarm": 60,
    "none": 3,
    "slip": {
-    "both": 16,
+    "both": 17,
     "salt": 0,
-    "alarm": 24,
+    "alarm": 25,
     "none": 0
    },
-   "ep": 28,
-   "epPred": 28,
-   "leadSum": 260.3205555555556,
-   "leadN": 28,
+   "ep": 29,
+   "epPred": 29,
+   "leadSum": 267.85111111111115,
+   "leadN": 29,
    "leadBins": {
-    "6–12 h": 23,
+    "6–12 h": 24,
     "2–6 h": 5
    },
-   "epReactive": 19,
-   "slipDays": 40,
-   "slipSaltedBefore": 7,
+   "epReactive": 20,
+   "slipDays": 42,
+   "slipSaltedBefore": 9,
    "slipSaltedAfter": 4
   },
   "Kemijärvi-Posio": {
-   "days": 208,
+   "days": 213,
    "both": 17,
    "salt": 0,
-   "alarm": 179,
+   "alarm": 184,
    "none": 12,
    "slip": {
     "both": 9,
     "salt": 0,
-    "alarm": 136,
+    "alarm": 140,
     "none": 0
    },
    "ep": 19,
@@ -2574,20 +2576,20 @@
     "2–6 h": 4
    },
    "epReactive": 9,
-   "slipDays": 145,
+   "slipDays": 149,
    "slipSaltedBefore": 4,
    "slipSaltedAfter": 2
   },
   "Rovaniemi 17-22": {
-   "days": 92,
+   "days": 94,
    "both": 26,
    "salt": 1,
-   "alarm": 59,
+   "alarm": 61,
    "none": 6,
    "slip": {
     "both": 12,
     "salt": 0,
-    "alarm": 36,
+    "alarm": 38,
     "none": 1
    },
    "ep": 31,
@@ -2599,20 +2601,20 @@
     "2–6 h": 3
    },
    "epReactive": 13,
-   "slipDays": 49,
+   "slipDays": 51,
    "slipSaltedBefore": 9,
    "slipSaltedAfter": 2
   },
   "Kittilä": {
-   "days": 360,
+   "days": 368,
    "both": 0,
    "salt": 0,
-   "alarm": 331,
+   "alarm": 339,
    "none": 29,
    "slip": {
     "both": 0,
     "salt": 0,
-    "alarm": 264,
+    "alarm": 272,
     "none": 8
    },
    "ep": 0,
@@ -2621,39 +2623,39 @@
    "leadN": 0,
    "leadBins": {},
    "epReactive": 0,
-   "slipDays": 272,
+   "slipDays": 280,
    "slipSaltedBefore": 0,
    "slipSaltedAfter": 0
   },
   "Rovaniemi": {
-   "days": 138,
-   "both": 47,
+   "days": 141,
+   "both": 49,
    "salt": 1,
-   "alarm": 78,
+   "alarm": 79,
    "none": 12,
    "slip": {
     "both": 16,
     "salt": 0,
-    "alarm": 38,
+    "alarm": 39,
     "none": 0
    },
-   "ep": 76,
-   "epPred": 68,
-   "leadSum": 537.5677777777777,
-   "leadN": 68,
+   "ep": 79,
+   "epPred": 71,
+   "leadSum": 549.5019444444443,
+   "leadN": 71,
    "leadBins": {
-    "2–6 h": 18,
+    "2–6 h": 20,
     "0–2 h": 6,
-    "6–12 h": 44
+    "6–12 h": 45
    },
    "epReactive": 24,
-   "slipDays": 54,
+   "slipDays": 55,
    "slipSaltedBefore": 5,
    "slipSaltedAfter": 4
   },
   "Ranua": {
-   "days": 46,
-   "both": 13,
+   "days": 47,
+   "both": 14,
    "salt": 0,
    "alarm": 29,
    "none": 4,
@@ -2663,21 +2665,21 @@
     "alarm": 13,
     "none": 0
    },
-   "ep": 11,
+   "ep": 12,
    "epPred": 10,
    "leadSum": 110.51527777777778,
    "leadN": 10,
    "leadBins": {
     "6–12 h": 10
    },
-   "epReactive": 4,
+   "epReactive": 5,
    "slipDays": 21,
    "slipSaltedBefore": 4,
    "slipSaltedAfter": 0
   },
   "E18 Muurla-Lohja": {
-   "days": 276,
-   "both": 88,
+   "days": 282,
+   "both": 94,
    "salt": 2,
    "alarm": 67,
    "none": 119,
@@ -2687,14 +2689,14 @@
     "alarm": 3,
     "none": 1
    },
-   "ep": 100,
-   "epPred": 82,
-   "leadSum": 558.2766666666666,
-   "leadN": 82,
+   "ep": 106,
+   "epPred": 88,
+   "leadSum": 609.483611111111,
+   "leadN": 88,
    "leadBins": {
     "0–2 h": 16,
     "2–6 h": 18,
-    "6–12 h": 48
+    "6–12 h": 54
    },
    "epReactive": 2,
    "slipDays": 13,
@@ -2748,155 +2750,156 @@
   "2026-11-29",
   "2026-11-30",
   "2026-12-01",
-  "2026-12-02"
+  "2026-12-02",
+  "2026-12-03"
  ],
  "kitka": {
-  "st": 14708,
+  "st": 14995,
   "lead": {
    "2": {
-    "hit": 20789,
-    "miss": 1679,
-    "fa": 34321,
-    "cn": 285829
+    "hit": 21533,
+    "miss": 1724,
+    "fa": 35560,
+    "cn": 290619
    },
    "6": {
-    "hit": 19390,
-    "miss": 3138,
-    "fa": 51012,
-    "cn": 269175
+    "hit": 20284,
+    "miss": 3195,
+    "fa": 53867,
+    "cn": 272182
    },
    "12": {
-    "hit": 19562,
-    "miss": 3069,
-    "fa": 63242,
-    "cn": 255336
+    "hit": 20509,
+    "miss": 3138,
+    "fa": 67447,
+    "cn": 256937
    }
   },
   "byProv": {
    "Uusimaa": {
-    "hit": 222,
-    "miss": 53,
-    "fa": 5073,
-    "cn": 55589
+    "hit": 225,
+    "miss": 60,
+    "fa": 5483,
+    "cn": 56274
    },
    "Kymenlaakso": {
-    "hit": 311,
+    "hit": 314,
     "miss": 95,
-    "fa": 2443,
-    "cn": 18992
+    "fa": 2639,
+    "cn": 19225
    },
    "Varsinais-Suomi": {
-    "hit": 327,
+    "hit": 329,
     "miss": 57,
-    "fa": 3772,
-    "cn": 27023
+    "fa": 4062,
+    "cn": 27355
    },
    "Satakunta": {
-    "hit": 202,
+    "hit": 217,
     "miss": 35,
-    "fa": 1753,
-    "cn": 11271
+    "fa": 1864,
+    "cn": 11409
    },
    "Pirkanmaa": {
-    "hit": 692,
+    "hit": 718,
     "miss": 187,
-    "fa": 3366,
-    "cn": 18472
+    "fa": 3594,
+    "cn": 18698
    },
    "Etelä-Savo": {
     "hit": 355,
     "miss": 91,
-    "fa": 1656,
-    "cn": 7511
+    "fa": 1735,
+    "cn": 7624
    },
    "Etelä-Karjala": {
     "hit": 174,
     "miss": 57,
-    "fa": 1411,
-    "cn": 9403
+    "fa": 1463,
+    "cn": 9567
    },
    "Päijät-Häme": {
     "hit": 81,
     "miss": 28,
-    "fa": 1392,
-    "cn": 9445
+    "fa": 1490,
+    "cn": 9563
    },
    "Kanta-Häme": {
     "hit": 110,
     "miss": 14,
-    "fa": 1050,
-    "cn": 7339
+    "fa": 1122,
+    "cn": 7435
    },
    "Pohjois-Savo": {
     "hit": 1346,
     "miss": 281,
-    "fa": 3457,
-    "cn": 14723
+    "fa": 3627,
+    "cn": 14961
    },
    "Pohjois-Karjala": {
     "hit": 470,
     "miss": 147,
-    "fa": 1875,
-    "cn": 10689
+    "fa": 1965,
+    "cn": 10863
    },
    "Keski-Suomi": {
-    "hit": 2063,
+    "hit": 2069,
     "miss": 436,
-    "fa": 4838,
-    "cn": 18906
+    "fa": 5140,
+    "cn": 19146
    },
    "Pohjanmaa": {
-    "hit": 536,
-    "miss": 124,
-    "fa": 2860,
-    "cn": 10250
+    "hit": 613,
+    "miss": 128,
+    "fa": 3010,
+    "cn": 10331
    },
    "Keski-Pohjanmaa": {
-    "hit": 857,
+    "hit": 885,
     "miss": 129,
-    "fa": 1374,
-    "cn": 3712
+    "fa": 1451,
+    "cn": 3727
    },
    "Etelä-Pohjanmaa": {
-    "hit": 1248,
-    "miss": 248,
-    "fa": 3660,
-    "cn": 13589
+    "hit": 1364,
+    "miss": 252,
+    "fa": 3880,
+    "cn": 13616
    },
    "Pohjois-Pohjanmaa": {
-    "hit": 4790,
-    "miss": 919,
-    "fa": 6468,
-    "cn": 22320
+    "hit": 5154,
+    "miss": 957,
+    "fa": 6681,
+    "cn": 22409
    },
    "Kainuu": {
     "hit": 263,
     "miss": 18,
-    "fa": 587,
-    "cn": 1561
+    "fa": 613,
+    "cn": 1583
    },
    "Lappi": {
-    "hit": 5343,
-    "miss": 219,
-    "fa": 3977,
-    "cn": 8380
+    "hit": 5597,
+    "miss": 223,
+    "fa": 4048,
+    "cn": 8396
    }
   },
   "byWhy": {
    "kuura": {
-    "hit": 5519,
-    "fa": 28027
+    "hit": 6176,
+    "fa": 30159
    },
    "tiesääennuste (Digitraffic)": {
-    "hit": 5894,
-    "fa": 15623
+    "hit": 6081,
+    "fa": 16295
    },
    "märkä tie jäätyy": {
-    "hit": 4700,
-    "fa": 5187
+    "hit": 4742,
+    "fa": 5238
    },
    "lumisade": {
-    "hit": 3128,
+    "hit": 3136,
     "fa": 2040
    },
    "jäätävä sade": {
@@ -2905,171 +2908,171 @@
    }
   },
   "miss": {
-   "tie alle −4 °C": 719,
-   "tie −4…−1 °C": 1690,
+   "tie alle −4 °C": 736,
+   "tie −4…−1 °C": 1730,
    "tie −1…+1 °C": 729
   }
  },
  "olo": {
-  "st": 24288,
+  "st": 24769,
   "lead": {
    "2": {
-    "hit": 72814,
-    "miss": 26477,
-    "fa": 41725,
-    "cn": 425102
+    "hit": 75928,
+    "miss": 27553,
+    "fa": 42686,
+    "cn": 431454
    },
    "6": {
-    "hit": 72940,
-    "miss": 26762,
-    "fa": 66349,
-    "cn": 399896
+    "hit": 76914,
+    "miss": 27578,
+    "fa": 68860,
+    "cn": 404089
    },
    "12": {
-    "hit": 75475,
-    "miss": 25110,
-    "fa": 83372,
-    "cn": 379585
+    "hit": 79816,
+    "miss": 25636,
+    "fa": 87491,
+    "cn": 382086
    }
   },
   "byProv": {
    "Uusimaa": {
-    "hit": 2269,
-    "miss": 1409,
-    "fa": 4422,
-    "cn": 66310
+    "hit": 2572,
+    "miss": 1458,
+    "fa": 4689,
+    "cn": 67184
    },
    "Kymenlaakso": {
-    "hit": 1322,
-    "miss": 786,
-    "fa": 1605,
-    "cn": 19362
+    "hit": 1355,
+    "miss": 793,
+    "fa": 1784,
+    "cn": 19599
    },
    "Varsinais-Suomi": {
-    "hit": 3154,
-    "miss": 1208,
-    "fa": 3921,
-    "cn": 42463
+    "hit": 3557,
+    "miss": 1248,
+    "fa": 4008,
+    "cn": 42941
    },
    "Satakunta": {
-    "hit": 1002,
-    "miss": 562,
-    "fa": 962,
-    "cn": 10853
+    "hit": 1117,
+    "miss": 617,
+    "fa": 973,
+    "cn": 10936
    },
    "Pirkanmaa": {
-    "hit": 2557,
-    "miss": 1012,
-    "fa": 2806,
-    "cn": 22822
+    "hit": 2749,
+    "miss": 1043,
+    "fa": 2937,
+    "cn": 23068
    },
    "Ahvenanmaa": {
     "hit": 0,
-    "miss": 28,
+    "miss": 38,
     "fa": 1,
-    "cn": 1188
+    "cn": 1202
    },
    "Etelä-Savo": {
-    "hit": 1870,
-    "miss": 858,
-    "fa": 1912,
-    "cn": 13832
+    "hit": 1884,
+    "miss": 860,
+    "fa": 2089,
+    "cn": 14047
    },
    "Etelä-Karjala": {
-    "hit": 1012,
-    "miss": 550,
-    "fa": 818,
-    "cn": 10437
+    "hit": 1019,
+    "miss": 554,
+    "fa": 875,
+    "cn": 10609
    },
    "Päijät-Häme": {
-    "hit": 611,
-    "miss": 341,
-    "fa": 1049,
-    "cn": 10164
+    "hit": 639,
+    "miss": 342,
+    "fa": 1130,
+    "cn": 10294
    },
    "Kanta-Häme": {
-    "hit": 466,
-    "miss": 262,
-    "fa": 694,
-    "cn": 7091
+    "hit": 511,
+    "miss": 273,
+    "fa": 721,
+    "cn": 7176
    },
    "Pohjois-Savo": {
-    "hit": 4173,
-    "miss": 1859,
-    "fa": 3170,
-    "cn": 17554
+    "hit": 4202,
+    "miss": 1876,
+    "fa": 3401,
+    "cn": 17805
    },
    "Pohjois-Karjala": {
-    "hit": 3096,
-    "miss": 1458,
-    "fa": 4269,
-    "cn": 18579
+    "hit": 3192,
+    "miss": 1487,
+    "fa": 4436,
+    "cn": 18839
    },
    "Keski-Suomi": {
-    "hit": 4894,
-    "miss": 1839,
-    "fa": 2787,
-    "cn": 19772
+    "hit": 4947,
+    "miss": 1842,
+    "fa": 3072,
+    "cn": 20027
    },
    "Pohjanmaa": {
-    "hit": 2352,
-    "miss": 793,
-    "fa": 2107,
-    "cn": 12568
+    "hit": 2633,
+    "miss": 878,
+    "fa": 2119,
+    "cn": 12598
    },
    "Keski-Pohjanmaa": {
-    "hit": 2508,
-    "miss": 586,
-    "fa": 1302,
-    "cn": 5224
+    "hit": 2676,
+    "miss": 600,
+    "fa": 1311,
+    "cn": 5225
    },
    "Etelä-Pohjanmaa": {
-    "hit": 4472,
-    "miss": 1646,
-    "fa": 4073,
-    "cn": 19382
+    "hit": 4987,
+    "miss": 1718,
+    "fa": 4104,
+    "cn": 19387
    },
    "Pohjois-Pohjanmaa": {
-    "hit": 11427,
-    "miss": 4177,
-    "fa": 8734,
-    "cn": 31394
+    "hit": 12139,
+    "miss": 4313,
+    "fa": 8921,
+    "cn": 31485
    },
    "Kainuu": {
-    "hit": 3089,
-    "miss": 1043,
-    "fa": 4992,
-    "cn": 9488
+    "hit": 3206,
+    "miss": 1066,
+    "fa": 5108,
+    "cn": 9616
    },
    "Lappi": {
-    "hit": 16327,
-    "miss": 2363,
-    "fa": 11115,
-    "cn": 18640
+    "hit": 16865,
+    "miss": 2379,
+    "fa": 11473,
+    "cn": 18712
    },
    "Finavia lentokentät": {
-    "hit": 6339,
-    "miss": 3982,
-    "fa": 5610,
-    "cn": 42773
+    "hit": 6664,
+    "miss": 4193,
+    "fa": 5708,
+    "cn": 43339
    }
   },
   "byWhy": {
    "kuura": {
-    "hit": 39218,
-    "fa": 28302
+    "hit": 42609,
+    "fa": 29578
    },
    "tiesääennuste (Digitraffic)": {
-    "hit": 17698,
-    "fa": 27536
+    "hit": 18202,
+    "fa": 28690
    },
    "märkä tie jäätyy": {
-    "hit": 8713,
-    "fa": 6227
+    "hit": 8782,
+    "fa": 6301
    },
    "lumisade": {
-    "hit": 6796,
-    "fa": 4011
+    "hit": 6806,
+    "fa": 4018
    },
    "jäätävä sade": {
     "hit": 515,
@@ -3077,9 +3080,9 @@
    }
   },
   "miss": {
-   "tie −1…+1 °C": 14585,
-   "tie −4…−1 °C": 9934,
-   "tie alle −4 °C": 2243
+   "tie −1…+1 °C": 14926,
+   "tie −4…−1 °C": 10347,
+   "tie alle −4 °C": 2305
   }
  }
 }
