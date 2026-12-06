@@ -464,7 +464,6 @@ def ennuste(U):
                     k = 'hit' if a and hav else 'miss' if hav else 'fa' if a else 'cn'
                     S[sl][rule][k] += 1
                     if k == 'hit' and ha:
-                        alku = min(ts(x['alku']) for x in al)
                         S[sl][rule]['ennakko'].append(round((ha - dec[sl]).total_seconds() / 3600, 1))
                     if sl == '22' and rule == 'toimenpide':   # su8: erittelyt kelikeskuksen toimenpidetasolla (aiemmin raaka indeksi)
                         al = alT

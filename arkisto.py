@@ -344,7 +344,7 @@ def collect_fmi_fc(coords, now, query='fmi::forecast::edited::weather::scandinav
             + '&parameters=' + (params or ','.join(p for p, _ in FC_PARAMS)) + '&timestep=60&starttime=' + iso(h0) + '&endtime=' + iso(h0 + 24 * 3600)
         try:
             _, rows = parse_mpc(fmi_get(q))
-        except Exception as e:
+        except Exception:
             # yksikin piste, jolle ei ole dataa, kaataa koko kyselyn → puolitetaan ja pudotetaan ongelmapiste
             if len(chunk) > 1:
                 time.sleep(1)

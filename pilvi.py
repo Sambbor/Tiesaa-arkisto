@@ -41,7 +41,7 @@ def fetch(params, timeout=30):
         try:
             with urllib.request.urlopen(req, timeout=timeout) as r:
                 return r.read(), r.headers.get('Content-Type', '')
-        except Exception as e:
+        except Exception:
             if i == 2:
                 raise
             time.sleep(3 * (i + 1))

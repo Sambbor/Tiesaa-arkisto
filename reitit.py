@@ -63,7 +63,7 @@ def fetch(box, frm, to):
                 for f in json.loads(b).get('features', []):
                     out[f['properties']['id']] = f
                 break
-            except Exception as e:
+            except Exception:
                 if k == 3: raise
                 time.sleep(5 * (k + 1))
         t = z

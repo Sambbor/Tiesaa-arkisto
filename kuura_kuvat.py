@@ -202,7 +202,7 @@ def main():
         c, o, ph, sun = job
         try:
             b, h = get(c['url'], timeout=30, raw=True)
-        except Exception as e:
+        except Exception:
             return None
         lm = h.get('Last-Modified')
         try:
