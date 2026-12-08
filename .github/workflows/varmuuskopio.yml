@@ -63,6 +63,15 @@ jobs:
           if gh release view "$T" >/dev/null 2>&1; then
             gh release upload "$T" _kopio/*.tar.gz _kopio/SHA256SUMS _kopio/SISALTO.txt --clobber
           else
-            gh release create "$T" _kopio/*.tar.gz _kopio/SHA256SUMS _kopio/SISALTO.txt --target main --title "Varmuuskopio $KK" --notes "$N"
+            # kt4 (8.12.2026): tagi tyhjään ankkuricommittiin (kuten Vantaakeli-kuvien kuvasiirto.yml), ettei julkaisu kiinnitä säilön
+            # tilannekuvaa historiaan tiivistyksen ohi. Vanhat tagit varmuuskopio-2026-10/11 osoittavat yhä mainin committeihin.
+            if [ -z "$(git ls-remote --tags origin "refs/tags/$T")" ]; then
+              git config user.name "keli-bot"
+              git config user.email "keli-bot@users.noreply.github.com"
+              E=$(git hash-object -w -t tree /dev/null)
+              C=$(git commit-tree "$E" -m "Julkaisun $T ankkuri (tyhjä commit, ei tiedostoja)")
+              git push -q origin "$C:refs/tags/$T"
+            fi
+            gh release create "$T" _kopio/*.tar.gz _kopio/SHA256SUMS _kopio/SISALTO.txt --verify-tag --title "Varmuuskopio $KK" --notes "$N"
           fi
           gh release view "$T" --json assets --jq '.assets[] | "\(.name) \(.size)"'
