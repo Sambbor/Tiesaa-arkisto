@@ -44,7 +44,6 @@ jobs:
             om
             suomi
             retro/yot
-            km
       - name: Kerää asemat ja ennusteet
         run: python3 arkisto.py
       - name: Kerää talvihoidon toteumat asemien ympäriltä
@@ -57,8 +56,9 @@ jobs:
         run: python3 suomi.py || echo "Koko Suomen yökooste epäonnistui, jatketaan"
       - name: Urakoiden tieverkko (kelisivun kartta, 30 vrk välein)
         run: python3 tieverkko.py || echo "Tieverkon haku epäonnistui, jatketaan"
-      # tv1 (2.11.2026): oma tienpintamalli varjona Vantaan asemille. Malli opetetaan tienpintamalli.yml:ssä kerran vuorokaudessa ja
-      # haetaan Actionsin välimuistista. Ei vaikuta kelisivun indeksiin; virhe ei kaada arkistoa.
+      # tv1 (2.11.2026): oma tienpintamalli Vantaan asemille. Malli opetetaan tienpintamalli.yml:ssä kerran vuorokaudessa ja
+      # haetaan Actionsin välimuistista. 1.12.2026 alkaen (v25) kelisivu käyttää tm/latest.json:ia indeksissä (varaketju, jos tm
+      # puuttuu tai on yli 75 min vanha). Virhe ei kaada arkistoa.
       - name: Tienpintamalli välimuistista (tv1)
         uses: actions/cache/restore@v4
         continue-on-error: true
@@ -75,9 +75,7 @@ jobs:
       - name: Tienpintamallin varjoennuste ja tarkistus (tv1)
         continue-on-error: true
         run: pip install -q --disable-pip-version-check -r tm_requirements.txt && python3 tm_varjo.py predict
-      - name: Kuurapistemallin varjoennuste ja tarkistus (km1)
-        continue-on-error: true
-        run: python3 km_varjo.py predict
+      # km1 (kuurapistemalli) lopetettu 8.12.2026 (kierros 3b); km/ jää arkistoksi.
       # ty1 (5.12.2026, Samuli: "aloita"): tienpintamallin yön pitkä ennuste +15/+18 h varjona (tm/yo/), tm:n historiasta.
       # Kelisivu ei lue tm/yo/-kansiota; virhe ei kaada arkistoa.
       - name: Tienpintamallin yöennuste +15/+18 h (ty1, varjo)
@@ -105,7 +103,6 @@ jobs:
           for i in 1 2 3; do
             git add --sparse -A tm om 2>/dev/null || git add --sparse -A tm 2>/dev/null || true   # tv1: oma rivi (alla oleva ketju päätyy yleensä 'meta data' -muotoon, koska archive ja naapurit puuttuvat)
             git add --sparse -A suomi 2>/dev/null || true   # su1
-            git add --sparse -A km 2>/dev/null || true      # km1
             git add --sparse -A meta data archive naapurit 2>/dev/null || git add --sparse -A meta data archive 2>/dev/null || git add --sparse -A meta data
             git diff --cached --quiet && exit 0
             git commit -q -m "Tiesää-arkisto $(date -u +%Y-%m-%dT%H:%MZ)"
@@ -118,7 +115,6 @@ jobs:
             python3 naapurit.py || echo "Naapuriurakoiden koonti epäonnistui, jatketaan"
             python3 suomi.py || echo "Koko Suomen yökooste epäonnistui, jatketaan"
             python3 tm_varjo.py predict || echo "Tienpintamallin varjo epäonnistui, jatketaan"
-            python3 km_varjo.py predict || echo "Kuurapistemallin varjo epäonnistui, jatketaan"
             python3 tm_yo.py predict || echo "Yöennusteen varjo (ty1) epäonnistui, jatketaan"
             [ -f .laskenta/om/om_varjo.py ] && { python3 .laskenta/om/om_varjo.py predict || echo "Oppivan mallin varjo epäonnistui, jatketaan"; }
           done

@@ -6,7 +6,7 @@ on:
     - cron: '23 3 * * *'   # klo 05.23 Suomen aikaa (talviaika)
   workflow_dispatch:
 permissions:
-  contents: write   # km1: km/testi.json säilöön
+  contents: read   # km1 lopetettu 8.12.2026; write tarvittiin vain km/testi.json:n tallennukseen
 concurrency: tienpintamalli
 jobs:
   train:
@@ -29,16 +29,8 @@ jobs:
       - name: Opeta yön pitkä ennuste +15/+18 h (ty1, varjo)
         continue-on-error: true
         run: python3 tm_yo.py train
-      # km1 (10.11.2026, kierros 2 kohta 3d): kuurapistemalli (kastepiste ja erotus tie − kastepiste) samaan välimuistiin
-      - name: Opeta kuurapistemalli (km1)
-        continue-on-error: true
-        run: python3 km_varjo.py train
-      - name: Tallenna kuurapistemallin testi säilöön (km/testi.json)
-        continue-on-error: true
-        run: |
-          git config user.name "keli-bot"; git config user.email "keli-bot@users.noreply.github.com"
-          git add km/testi.json && (git diff --cached --quiet || git commit -q -m "Kuurapistemallin testi $(date -u +%Y-%m-%d)")
-          for i in 1 2 3; do git pull -q --rebase --autostash && git push -q && break; sleep $((i*5)); done
+      # km1 (kuurapistemalli) lopetettu 8.12.2026 (kierros 3b, Samuli: "Lopeta"): ei paranna kuuraennustetta tm:n kanssa.
+      # km_varjo.py ja km/ jäävät arkistoksi. Palautus: opetusvaiheet takaisin git-historiasta.
       # om2 (3.11.2026): oppiva liukkausmalli (+3 h) opetetaan samassa ajossa; koodi yksityisestä säilöstä, malli samaan välimuistiin.
       - name: Hae oppivan mallin koodi (yksityinen säilö, CODE_TOKEN)
         continue-on-error: true
