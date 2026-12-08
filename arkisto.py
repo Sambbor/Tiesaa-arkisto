@@ -428,6 +428,31 @@ def collect_fmi_obs(now, last, fmeta):
     return out
 
 
+def archived(dst):
+    """kt2 (8.12.2026, kooditarkastus): arkistossa jo oleva päivätiedosto tavuina, None jos sitä ei ole, False jos lukeminen
+    epäonnistui. Arkistoajo hakee säilöstä vain osan (sparse-checkout), joten archive/ ei ole levyllä – vanha versio luetaan
+    gitistä (HEAD). Ilman tätä myöhästynyt pala korvasi koko päivän arkistotiedoston (pilvi 6.12. ja 7.12.)."""
+    import subprocess
+    try:
+        ls = subprocess.run(['git', 'ls-tree', '--name-only', 'HEAD', '--', dst], capture_output=True, timeout=60)
+    except Exception:
+        return False
+    if ls.returncode == 0:
+        if not ls.stdout.strip():
+            return None
+        try:
+            r = subprocess.run(['git', 'show', 'HEAD:' + dst], capture_output=True, timeout=180)
+        except Exception:
+            return False
+        return r.stdout if r.returncode == 0 and r.stdout else False
+    if b'not a git repository' not in ls.stderr:
+        return False
+    if os.path.exists(dst):   # paikallinen ajo ilman git-säilöä
+        with open(dst, 'rb') as f:
+            return f.read()
+    return None
+
+
 def compress_old(today):
     """Yhdistää edellisten päivien palat ja pakkaa ne arkistoon (archive/YYYY-MM/<nimi>-YYYY-MM-DD.csv.gz)."""
     import shutil
@@ -447,13 +472,18 @@ def compress_old(today):
         dst = 'archive/%s/%s.csv.gz' % (day[:7], key)
         os.makedirs(os.path.dirname(dst), exist_ok=True)
         if cols:
-            if os.path.exists(dst):   # sama päivä jo arkistossa (myöhästynyt pala): yhdistetään
+            prev = archived(dst)   # kt2
+            if prev is False:
+                print('%s: arkistotiedostoa ei saatu luettua – pala jää data/currentiin ja yhdistetään myöhemmin' % key, flush=True)
+                continue
+            if prev:   # sama päivä jo arkistossa (myöhästynyt pala): yhdistetään
                 import csv, io
-                old = list(csv.DictReader(io.StringIO(gzip.open(dst, 'rt', encoding='utf-8').read())))
+                old = list(csv.DictReader(io.StringIO(gzip.decompress(prev).decode('utf-8'))))
                 ocols = list(old[0].keys()) if old else []
                 cols = ocols + [c for c in cols if c not in ocols]
                 rows = old + rows
-            body = ','.join(cols) + '\n' + ''.join(','.join(cell(r.get(c) or None) for c in cols) + '\n' for r in rows)
+            lines = list(dict.fromkeys(','.join(cell(r.get(c) or None) for c in cols) + '\n' for r in rows))   # kt2: sama rivi kerran
+            body = ','.join(cols) + '\n' + ''.join(lines)
             with gzip.open(dst, 'wb', compresslevel=9) as out:
                 out.write(body.encode('utf-8'))
         p = os.path.join(CUR, key + '.csv')
