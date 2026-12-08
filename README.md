@@ -73,6 +73,8 @@ muista, kitka-anturi liukas yli +3 °C:n tiellä. Kausi: `liukasYot`, `ehtiEnnen
 - `km_varjo.py` (km1, 10.11.2026): kuurapistemalli varjona tienpintamallin rinnalle. Opettaa kastepisteen ja suoraan erotuksen
   tie − kastepiste (+2/+4/+6/+12 h) koko arkistolla (tienpintamalli.yml, malli välimuistissa), testi ilman viimeistä 7 vrk:ta →
   `km/testi.json`. Arkistoajo ennustaa Vantaan asemille ja tarkistaa → `km/verif.json`, `km/verif-YYYY-MM.csv`, `km/latest.json`.
+  **Lopetettu 8.12.2026 (kierros 3b):** ei parantanut kuuraennustetta oman tienpintamallin kanssa. Ajot poistettu tienpintamalli.yml:stä
+  ja arkisto.yml:stä; km_varjo.py ja km/ jäävät arkistoksi.
 - rt7/su9 (7.11.2026): toimenpidetasoon mallien yhtäpitävyys (MEPS ja EC arkistosta, kuten kelikeskuksessa; MET puuttuu), päätöshetkeen
   tienpinta (`tr`). Illan tila: Arkiston ajastin käynnistää retro.yml:n (`ilta=true`) klo 18.23 ja 22.23 → `retro.mjs --ilta` ja
   `suomi.py --ilta` → `data/joukko-ilta.json` (joukon arvio kaikille urakoille samalla laskennalla kuin `data/joukko.json`).
