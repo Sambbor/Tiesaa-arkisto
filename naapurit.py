@@ -25,6 +25,9 @@ SLIP_KELI = {5, 6, 7, 9}
 ALIAS = {142: 283}
 # st2 (4.11.2026, Samuli: "Lisää kaikki puuttuvat"): Vantaan urakan teillä olevat asemat, joilla Digitrafficissa vanha (142) tai puuttuva urakkakoodi
 ST_CODE = {'1193': 301, '1049': 301}
+# kt3 (8.12.2026): po2 (Samuli 27.–28.11.: "nämä asemat pois kaikesta datasta, tie ei ole käytössä") – Vuosaaren asemat (tie 103)
+# pois myös Naapuriurakat-vertailusta. Palautus: poista OFF_ST.
+OFF_ST = {'1071', '1073'}
 
 
 def f(v):
@@ -93,7 +96,7 @@ def summarize(now):
     night, fr, to = night_window(now)
     days = sorted({fr.date().isoformat(), min(to, now).date().isoformat()})
     meta = json.load(open('meta/stations.json', encoding='utf-8'))
-    code = {str(k): ST_CODE.get(str(k)) or ALIAS.get(v.get('area_code'), v.get('area_code')) for k, v in meta.items()}
+    code = {str(k): ST_CODE.get(str(k)) or ALIAS.get(v.get('area_code'), v.get('area_code')) for k, v in meta.items() if str(k) not in OFF_ST}
     want = {c for g in GROUPS.values() for c in g}
     A = {c: {'code': c, 'name': NAMES.get(c, str(c)), 'st': set(), 'slipSt': set(), 'slipFirst': None, 'frostSt': set(), 'trMin': None,
              'trMinSt': None, 'w': {'salt': {}, 'plow': {}, 'sand': {}}} for c in want}
