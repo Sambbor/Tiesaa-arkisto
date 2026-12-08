@@ -1,7 +1,8 @@
 name: Kuukauden varmuuskopio
 # vk1 (9.11.2026, Samuli): kuun 1. päivä tiivistyksen jälkeen edellisen kuukauden data pakataan GitHubin julkaisuksi (Releases).
 # Julkaisun tiedostot ovat erillään säilön tiedostoista ja historiasta: tiivistys, vahinkopoisto tai rikkoutunut tiedosto eivät koske niihin.
-# Sisältö: Tiesää-arkiston kuukausi (archive, kuura), tilannekuva muusta (meta, data, retro, suomi, tm, om, koodi) ja Vantaakeli-säilön data/.
+# Sisältö: Tiesää-arkiston kuukausi (archive, kuura), tilannekuva muusta (meta, data, retro, suomi, tm, om, koodi) ja Vantaakeli-säilön
+# data/, salo/data/ ja herttoniemi/data/ (kt1, 8.12.2026).
 # Palautus: claude/varmuuskopio.md (projekti). Käsin: Run workflow, kk = YYYY-MM (tyhjä = edellinen kuukausi).
 on:
   schedule:
@@ -44,8 +45,10 @@ jobs:
             rm -rf _vk && git clone -q --depth 1 --filter=blob:none --sparse https://github.com/Sambbor/Vantaakeli.git _vk && break
             sleep $((i*10))
           done
-          (cd _vk && git sparse-checkout set data)
-          (cd _vk && find data -type f \( -name "*-$KK.csv" -o ! -name "*-20[0-9][0-9]-[0-1][0-9].csv" \) -print0 | tar -czf "../_kopio/vantaakeli-data-$KK.tar.gz" --null -T -)
+          # kt1 (8.12.2026, kooditarkastus): myös Salon ja Herttoniemen kelisivujen data (salo/data, herttoniemi/data)
+          (cd _vk && git sparse-checkout set data salo/data herttoniemi/data)
+          D=(); for d in data salo/data herttoniemi/data; do [ -d "_vk/$d" ] && D+=("$d"); done
+          (cd _vk && find "${D[@]}" -type f \( -name "*-$KK.csv" -o ! -name "*-20[0-9][0-9]-[0-1][0-9].csv" \) -print0 | tar -czf "../_kopio/vantaakeli-data-$KK.tar.gz" --null -T -)
           cd _kopio
           for f in *.tar.gz; do echo "$f: $(tar -tzf "$f" | grep -vc '/$') tiedostoa"; done | tee SISALTO.txt
           sha256sum *.tar.gz > SHA256SUMS

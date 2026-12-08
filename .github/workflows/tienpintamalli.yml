@@ -23,6 +23,17 @@ jobs:
           cache-dependency-path: tm_requirements.txt
       - name: Asenna kirjastot
         run: pip install -q --disable-pip-version-check -r tm_requirements.txt
+      # kt1 (8.12.2026, kooditarkastus): edellinen malli välimuistista pohjaksi. Tallennus vie koko .tm_model-kansion, joten ilman
+      # tätä epäonnistunut ty1- tai om-opetus hävitti niiden edellisen mallin seuraavaksi vuorokaudeksi. km.pkl pois (km1 lopetettu).
+      - name: Edellinen malli välimuistista
+        continue-on-error: true
+        uses: actions/cache/restore@v4
+        with:
+          path: .tm_model
+          key: tm-model-uusin
+          restore-keys: tm-model-
+      - name: Poista lopetetun kuurapistemallin tiedosto
+        run: rm -f .tm_model/km.pkl
       - name: Opeta malli (+2/+4/+6/+12 h)
         run: python3 tm_varjo.py train
       # ty1 (5.12.2026, Samuli: "aloita"): yön pitkä ennuste +15/+18 h varjona samaan välimuistiin (.tm_model/yo.pkl). Ei vaikuta kelisivuun.

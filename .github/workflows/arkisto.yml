@@ -24,7 +24,8 @@ jobs:
         run: |
           aja=true
           if [ "${{ github.event_name }}" = "schedule" ]; then
-            n=$(gh run list --workflow arkisto.yml --event workflow_dispatch --limit 5 --json createdAt --jq '[.[] | select(now - (.createdAt | fromdateiso8601) < 2100)] | length' || echo 0)
+            # kt1 (8.12.2026): epäonnistunut tai peruttu ajastimen ajo ei estä varakeruuta
+            n=$(gh run list --workflow arkisto.yml --event workflow_dispatch --limit 5 --json createdAt,conclusion --jq '[.[] | select(now - (.createdAt | fromdateiso8601) < 2100) | select(.conclusion != "failure" and .conclusion != "cancelled")] | length' || echo 0)
             if [ "${n:-0}" -gt 0 ]; then aja=false; echo "Ajastin hoitaa arkiston – ajastettu varakeruu ohitetaan"; fi
           fi
           echo "aja=$aja" >> "$GITHUB_OUTPUT"
@@ -103,6 +104,7 @@ jobs:
           for i in 1 2 3; do
             git add --sparse -A tm om 2>/dev/null || git add --sparse -A tm 2>/dev/null || true   # tv1: oma rivi (alla oleva ketju päätyy yleensä 'meta data' -muotoon, koska archive ja naapurit puuttuvat)
             git add --sparse -A suomi 2>/dev/null || true   # su1
+            git add --sparse -A naapurit 2>/dev/null || true   # kt1 (8.12.2026): oma rivi; alla oleva ketju ohitti naapurit/-kansion, kun archive puuttui
             git add --sparse -A meta data archive naapurit 2>/dev/null || git add --sparse -A meta data archive 2>/dev/null || git add --sparse -A meta data
             git diff --cached --quiet && exit 0
             git commit -q -m "Tiesää-arkisto $(date -u +%Y-%m-%dT%H:%MZ)"
