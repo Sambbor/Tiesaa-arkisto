@@ -86,12 +86,11 @@ function obsOf(r, R){
   // kelikeskuksessa). Optisen anturin varoitusta (owarn1) ei arkistoitu ennen ta4:ää, joten väliltä varoitus puuttuu. Sääntöihin ei muutosta.
   let k1 = num(r.keli1), k2 = num(r.keli2), ksrc = r.ksrc || (k1 > 0 || k2 > 0 ? 'keli' : null);
   if(!(k1 > 0) && !(k2 > 0)){ const sk = (R.TILA_TO_KELI || SURF_TO_KELI)[num(r.surf1)]; if(sk != null){ k1 = sk; ksrc = 'tila'; } }
-  const w = [num(r.warn1), num(r.warn2)].filter(v => v != null);
-  if(!w.length && num(r.owarn1) != null) w.push(num(r.owarn1));
   const fr = [num(r.fric1), num(r.fric2)].filter(v => v != null);
   const td = num(r.td);
   return {t: new Date(r.mt).getTime(), tr: tr.length ? Math.min(...tr) : null, ta: num(r.ta), td, fp: td != null ? R.frostPt(td) : null   /* v15 (21.10.2026): kuuran raja kastepisteestä, aseman KUURAPISTE-lukemaa ei käytetä (kuten keruu) */,
-    keli: lane2 && k2 > 0 ? k2 : k1 > 0 ? k1 : (k2 > 0 ? k2 : k1),   // ka1: kaistan 2 keli, kun tienpinta on kaistalta 2 warn: w.length ? w.reduce((a, x) => (R.WARN_RANK[x] ?? 0) > (R.WARN_RANK[a] ?? -1) ? x : a, -1) : null,
+    keli: lane2 && k2 > 0 ? k2 : k1 > 0 ? k1 : (k2 > 0 ? k2 : k1),   // ka1: kaistan 2 keli, kun tienpinta on kaistalta 2
+    // kt4 (8.12.2026): varoitus (warn) poistettu – laskenta oli jäänyt kommenttiin, joten o.warn oli aina tyhjä; tulokset ennallaan
     fric: fr.length ? Math.min(...fr) : null, water: num(r.water1), snow: num(r.snow1), ice: num(r.ice1), tf: lane2 ? num(r.tf2) ?? num(r.tf1) : num(r.tf1), salt: num(r.salt1),
     rain: num(r.rain), ksrc, st: r.st, raw: r};   // v18 (16.11.2026): st rajaa sääntöjen poikkeavat anturit (SLIP_EXCL: Keimola, Pirkkola)
 }
@@ -130,7 +129,6 @@ const nearest = (arr, t) => { let lo = 0, hi = arr.length - 1, best = null;   //
   return best && Math.abs(best.t - t) <= MATCH_MIN * 6e4 ? best : null; };
 function obsReason(o){
   if([5, 6, 7, 9].includes(o.keli)) return {5: 'keli kuura', 6: 'keli lumi', 7: 'keli jää', 9: 'keli sohjo'}[o.keli];
-  if(o.warn === 2) return 'varoitus häly';
   if(o.fric != null && o.fric < 0.45) return 'kitka < 0,45';
   if((o.ice || 0) >= 0.1) return 'jäätä tiellä';
   if((o.snow || 0) > 0.2) return 'lunta tiellä';
@@ -415,7 +413,7 @@ function report(S){
   for(const [w, c] of Object.entries(K.byWhy).sort((a, b) => (b[1].hit + b[1].fa) - (a[1].hit + a[1].fa))) L.push(`| ${w} | ${c.hit} | ${c.fa} | ${fmt(pct(c.hit, c.hit + c.fa))} % |`);
   L.push('', '## Ohi menneet: tienpinta liukkaalla hetkellä (+6 h, kitkatotuus)', '', '| Tienpinta | Kpl |', '|---|---|');
   for(const [w, n] of Object.entries(K.miss).sort((a, b) => b[1] - a[1])) L.push(`| ${w} | ${n} |`);
-  L.push('', '## Vertailu: vanha havaintomääritelmä', '', 'Liukas havainto = aseman mittaus (keli kuura/lumi/jää/sohjo, varoitus häly, tai tienpinnan ollessa enintään +1 °C kitka < 0,45, jäätä tai lunta). Kaikki asemat. **Jaksot eivät ole keskenään vertailukelpoisia:** Digitrafficin keli- ja varoitustieto puuttui 6.–16.11.2026, ja sinä aikana keli on johdettu tienpinnan tilasta (kuura, lumi ja jää yhtenä luokkana), mikä lisäsi mitattuja liukkaita tunteja moninkertaisesti.', '', ...HEAD3); rows3(S.lead);
+  L.push('', '## Vertailu: vanha havaintomääritelmä', '', 'Liukas havainto = aseman mittaus (keli kuura/lumi/jää/sohjo, tai tienpinnan ollessa enintään +1 °C kitka < 0,45, jäätä tai lunta). Kaikki asemat. **Jaksot eivät ole keskenään vertailukelpoisia:** Digitrafficin keli- ja varoitustieto puuttui 6.–16.11.2026, ja sinä aikana keli on johdettu tienpinnan tilasta (kuura, lumi ja jää yhtenä luokkana), mikä lisäsi mitattuja liukkaita tunteja moninkertaisesti.', '', ...HEAD3); rows3(S.lead);
   L.push('', '### Maakunnittain (+6 h, vanha määritelmä)', '', '| Maakunta | Osumat | Ohi | Turhat | Havaitsemisosuus |', '|---|---|---|---|---|');
   for(const [p, c] of Object.entries(S.byProv).sort((a, b) => (b[1].hit + b[1].miss + b[1].fa) - (a[1].hit + a[1].miss + a[1].fa)))
     if(c.hit + c.miss + c.fa) L.push(`| ${p} | ${c.hit} | ${c.miss} | ${c.fa} | ${fmt(pct(c.hit, c.hit + c.miss))} % |`);

@@ -29,7 +29,7 @@ from zoneinfo import ZoneInfo
 
 from naapurit import read_day, f, ts, plaus, slippery
 
-VERSION = 'su12'   # su12 (2.12.2026, Samuli: "toteuta mediaani"): täysi suolausyö = kauden suolausöiden mediaani; su11 (2.12.2026, Samuli: "Tee vaihtoehto 1, 15 % raja molempiin"): pistemäinen suolaus (alle 15 % urakan täydestä suolausyöstä) ei ole urakan suolaus (laajuus()); su10 (1.12.2026, B): kitka-anturien yli 2 h ristiriitajakso ei ole havaittua liukkautta (jumi_askeleet); su9: illan joukon arvio (--ilta, data/joukko-ilta.json), tienpinta retron laskennasta; su8: su8: ennustevertailu kelikeskuksen toimenpidetasolla (retro rt6); su7: su7: toteumat koneen urakalle (urakkaverkko, toteumat.py ku); su6: su6: aukkovahti (aukot), --kausi; su5: su5: kollektiivinen päivystäjä (joukko(), data/joukko.json), klo 18 tila riveihin; su4: su4: kelikeskuksen ennuste vs. havaittu liukkaus (ennuste()), klo 22 tila riveihin; su2 (6.11.2026, Samuli: "Tee 1"): havaittu liukkaus optisesta kitkasta, poikkeavat anturit pois; su3: tuuliehto pois kuurasta
+VERSION = 'su13'   # su13 (8.12.2026, kt4): SADE on koodi – sade = intensiteetti > 0 tai SADE 1–6, lumi myös kun PWD 7/puuttuu ja SADE 4–6; kitka-anturin vika omana joukkonaan, jumiutunut jakso ei kitkaMin, k18/k22 ilman mahdottomia/poikkeavia lukemia; su12 (2.12.2026, Samuli: "toteuta mediaani"): täysi suolausyö = kauden suolausöiden mediaani; su11 (2.12.2026, Samuli: "Tee vaihtoehto 1, 15 % raja molempiin"): pistemäinen suolaus (alle 15 % urakan täydestä suolausyöstä) ei ole urakan suolaus (laajuus()); su10 (1.12.2026, B): kitka-anturien yli 2 h ristiriitajakso ei ole havaittua liukkautta (jumi_askeleet); su9: illan joukon arvio (--ilta, data/joukko-ilta.json), tienpinta retron laskennasta; su8: su8: ennustevertailu kelikeskuksen toimenpidetasolla (retro rt6); su7: su7: toteumat koneen urakalle (urakkaverkko, toteumat.py ku); su6: su6: aukkovahti (aukot), --kausi; su5: su5: kollektiivinen päivystäjä (joukko(), data/joukko.json), klo 18 tila riveihin; su4: su4: kelikeskuksen ennuste vs. havaittu liukkaus (ennuste()), klo 22 tila riveihin; su2 (6.11.2026, Samuli: "Tee 1"): havaittu liukkaus optisesta kitkasta, poikkeavat anturit pois; su3: tuuliehto pois kuurasta
 HEL = ZoneInfo('Europe/Helsinki')
 WFS = 'https://avoinapi.vaylapilvi.fi/vaylatiedot/ows'
 UA = {'User-Agent': 'tiesaa-arkisto/1'}
@@ -180,13 +180,17 @@ def risk_kind(r):
     Tuulta ei käytetä (Samuli 6.11.: tuuli ei estä kuuraantumista; pohjoinen kuiva tuuli voi vain vähän auttaa)."""
     tr, ta, td = f(r.get('tr1')), f(r.get('ta')), f(r.get('td'))
     if not plaus(tr, ta) or tr > 0.5: return None
-    rain, form, sade = f(r.get('rain_i')) or f(r.get('rain')) or 0, f(r.get('rain_form')), f(r.get('rain'))
+    ri, form, sade = f(r.get('rain_i')), f(r.get('rain_form')), f(r.get('rain'))
     water = f(r.get('water1')) or 0
     # kt1 (8.12.2026): olomuoto on Digitrafficin PWD-koodi 7–19 (ennen tarkistettiin 3–6, joita ei esiinny → lumi ei koskaan). Lumi = lumisade 11,
-    # märkä räntä 12, räntä 13, jääkiteet 15, lumijyväset 16, lumirakeet 17; ilman olomuotoa SADE 4–6 (lumi/räntä).
-    snow = int(form) in PWD_LUMI if form is not None else sade is not None and 4 <= sade <= 6
-    if rain > 0 and snow and (ta is None or ta <= 1): return 'lumi'
-    if tr <= 0 and (rain > 0 or water >= 0.1): return 'marka'
+    # märkä räntä 12, räntä 13, jääkiteet 15, lumijyväset 16, lumirakeet 17.
+    # kt4 (8.12.2026): SADE on koodi (0 pouta, 1–3 vesi, 4–6 lumi/räntä), ei sademäärä: sataa = intensiteetti > 0 tai SADE 1–6 (98 ym. ei).
+    # PWD 7 (ei sadetta) tai puuttuva olomuoto ei kumoa SADE 4–6:ta → lumi (ennen SADE-koodi kelpasi sademääräksi ja rivi oli märkä).
+    sade_on = sade is not None and 1 <= sade <= 6
+    rain = (ri or 0) > 0 or sade_on
+    snow = (form is not None and int(form) in PWD_LUMI) or ((form is None or int(form) == 7) and sade_on and sade >= 4)
+    if rain and snow and (ta is None or ta <= 1): return 'lumi'
+    if tr <= 0 and (rain or water >= 0.1): return 'marka'
     if td is not None and tr <= 0 and td >= tr: return 'kuura'
     return None
 
@@ -216,10 +220,12 @@ def analyse(a):
     for st, x in R.items():
         # optinen anturi, joka näyttää liukasta lämpimällä tiellä, on viallinen
         lammin = sum(1 for rr in x.values() if (kitka(rr) or 1) < KITKA_LIUKAS and (f(rr.get('tr1')) or -99) > 3)
-        if lammin >= 4: a['vika'].setdefault(st, 'kitka-anturi')
+        if lammin >= 4:   # kt4: oma joukko, jotta tienpintavika (setdefault) ei jätä viallista kitka-anturia käyttöön
+            a['kitkaVika'].add(st); a['vika'][st] = a['vika'][st] + ', kitka-anturi' if st in a['vika'] else 'kitka-anturi'
+    a['out'] = out
     for st, x in R.items():
         jumi = jumi_askeleet(x)   # B
-        if jumi: a.setdefault('jumi', {})[st] = len(jumi)
+        if jumi: a.setdefault('jumi', {})[st] = len(jumi); a.setdefault('jumi_s', {})[st] = jumi
         for s, r in x.items():
             tr, ta = f(r.get('tr1')), f(r.get('ta'))
             trvika = st in a['trVika'] or (st, s) in out
@@ -229,11 +235,12 @@ def analyse(a):
                 a['risk'].setdefault(s, set()).add(st); a['kind'][k] = a['kind'].get(k, 0) + 1
             if slippery(r): a['slip'].add(st)
             fr_ = kitka(r)
-            if fr_ is None or a['vika'].get(st) == 'kitka-anturi': continue
+            if fr_ is None or st in a['kitkaVika']: continue
             a['opt'].add(st)
+            if s in jumi: continue   # kt4: jumiutuneen anturin jakso ei ole kitkaMin eikä havaittu liukkaus
             if a['kitkaMin'] is None or fr_ < a['kitkaMin']: a['kitkaMin'] = fr_
             kylma = (tr is not None and tr <= 1) if not trvika else (ta is not None and ta <= 2)
-            if fr_ < KITKA_LIUKAS and kylma and s not in jumi: a['obs'].setdefault(st, []).append(s)
+            if fr_ < KITKA_LIUKAS and kylma: a['obs'].setdefault(st, []).append(s)
 
 
 def havaittu(a, salt, riski):
@@ -267,7 +274,7 @@ def night(ev, U):
     def a_of(c):
         if c not in A:
             A[c] = {'st': set(), 'rows': {}, 'trSt': {}, 'risk': {}, 'kind': {}, 'slip': set(), 'obs': {}, 'opt': set(),
-                    'kitkaMin': None, 'vika': {}, 'trVika': set(), 'w': {'salt': {}, 'plow': {}, 'sand': {}}}
+                    'kitkaMin': None, 'vika': {}, 'trVika': set(), 'kitkaVika': set(), 'w': {'salt': {}, 'plow': {}, 'sand': {}}}
         return A[c]
     for d in days:
         for r in read_day('obs', d):
@@ -296,13 +303,18 @@ def night(ev, U):
         for hh in (18, 22):   # päätöshetkellä tiedossa ollut tila (ehjät asemat): kelikeskuksen päätöksen ja joukon arvion piirteet
             dh = datetime(*map(int, ev.split('-')), hh, tzinfo=HEL).astimezone(timezone.utc)
             X = []
+            jumi = a.get('jumi_s', {})
             for st, x in a['rows'].items():
                 if st in a['trVika']: continue
-                r = x.get(step(dh)) or x.get(step(dh - timedelta(minutes=30)))
-                if r and f(r.get('tr1')) is not None: X.append(r)
+                s_ = step(dh) if step(dh) in x else step(dh - timedelta(minutes=30))
+                r = x.get(s_)
+                # kt4: yksittäinen poikkeava tai mahdoton lukema (esim. −60 °C) ei ole urakan alin
+                if r and plaus(f(r.get('tr1')), f(r.get('ta'))) and (st, s_) not in a['out']:
+                    X.append((r, st not in a['kitkaVika'] and s_ not in jumi.get(st, ())))
             if X:
+                ks = [kitka(r) for r, ok in X if ok and kitka(r) is not None]
+                X = [r for r, _ in X]
                 gaps = [f(r['tr1']) - f(r['td']) for r in X if f(r.get('td')) is not None]
-                ks = [kitka(r) for r in X if kitka(r) is not None]
                 a['k%d' % hh] = {'tr': round(min(f(r['tr1']) for r in X), 1), 'gap': round(min(gaps), 1) if gaps else None,
                                  'kitka': round(min(ks), 2) if ks else None}
     rows = []
@@ -673,8 +685,10 @@ def main(argv):
     except Exception as e:
         print('Suolauksen laajuus epäonnistui: %s' % e)
     K = kausi()
-    if last is None and K['yot']:
-        last = json.load(open('suomi/%s.json' % K['yot'][-1], encoding='utf-8'))
+    # kt4 (8.12.2026): viimeisin yö luetaan tiedostosta laajuus()-merkintöjen (pistemainen ym.) jälkeen, ei write()-paluuarvosta
+    yo = last['yo'] if last else (K['yot'][-1] if K['yot'] else None)
+    if yo and os.path.exists('suomi/%s.json' % yo):
+        last = json.load(open('suomi/%s.json' % yo, encoding='utf-8'))
     K['viimeisin'] = last
     K['aukot'] = []   # aukkovahti: viimeiset 30 yötä, joilta puuttuu aineistoa
     for p in sorted(glob.glob('suomi/????-??-??.json'))[-30:]:
