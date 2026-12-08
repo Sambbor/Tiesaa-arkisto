@@ -342,9 +342,9 @@ function processDay(day, R, prov){
       }
       // kuuran kalibrointi: tie ≤ +0,5 °C, ei suolan suojaa – havaitaanko kuura kertymän mukaan
       if(o.tr <= 0.5 && !(o.tf != null && o.tf <= -1 && o.tr > R.SALT_LIMIT)){
-        const b = binOf(FROST_BINS, frAcc0); const f = res.frost[b] = res.frost[b] || {n: 0, frost: 0, warn: 0, slip: 0};
+        const b = binOf(FROST_BINS, frAcc0); const f = res.frost[b] = res.frost[b] || {n: 0, frost: 0, slip: 0};
         if(KT && KT.has.has(o.t)){ f.nK = (f.nK || 0) + 1; if(KT.slip.has(o.t)) f.slipK = (f.slipK || 0) + 1; }   // rt8
-        f.n++; if(o.keli === 5) f.frost++; if(o.warn === 3) f.warn++; if(slipNow) f.slip++;   // keli 5 = kuura tiellä; varoitus 3 = kuuraava tilanne
+        f.n++; if(o.keli === 5) f.frost++; if(slipNow) f.slip++;   // keli 5 = kuura tiellä. kt1 (8.12.2026): varoitus 3 (warn) pois, oli 0 kaikissa luokissa (vh1/vh2)
       }
       // suolan kalibrointi: märkä tie pakkasella – liukasta 0–6 h sisällä suolan kanssa / ilman, tienpinnan mukaan
       if(wetNow && o.tr <= 0.5 && o.tf != null){
@@ -423,8 +423,8 @@ function report(S){
   for(const [w, c] of Object.entries(S.byWhy).sort((a, b) => (b[1].hit + b[1].fa) - (a[1].hit + a[1].fa))) L.push(`| ${w} | ${c.hit} | ${c.fa} |`);
   L.push('', '### Ohi menneet: mitä asema mittasi (+6 h, vanha määritelmä)', '', '| Havainto | Kpl |', '|---|---|');
   for(const [w, n] of Object.entries(S.missObs).sort((a, b) => b[1] - a[1])) L.push(`| ${w} | ${n} |`);
-  L.push('', '## Kuura kuurakertymän mukaan', '', 'Tienpinta enintään +0,5 °C eikä suolan suojaa. Kitkatotuus = kuinka usein tie oli samalla hetkellä kitkan mukaan liukas (vain tunnit, joilla on kitkamittaus). Vertailuna aseman keli kuura, Kuura-varoitus (kuuraava tilanne: tie kastepisteen alapuolella) ja vanha havaintomääritelmä. Kertymä 4 °C·h = sääntöjen raja "mahdollisesti liukas".', '', '| Kertymä °C·h | Tunteja, joilla kitka | Liukasta (kitkatotuus) | Tunteja kaikkiaan | Kuura tiellä (keli) | Kuuraava tilanne (varoitus) | Liukasta (vanha) |', '|---|---|---|---|---|---|---|');
-  for(const [, , b] of FROST_BINS){ const f = S.frost[b]; if(f) L.push(`| ${b} | ${f.nK ?? 0} | ${f.slipK ?? 0} (${fmt(pct(f.slipK ?? 0, f.nK ?? 0))} %) | ${f.n} | ${f.frost} (${fmt(pct(f.frost, f.n))} %) | ${f.warn ?? 0} (${fmt(pct(f.warn ?? 0, f.n))} %) | ${f.slip} (${fmt(pct(f.slip, f.n))} %) |`); }
+  L.push('', '## Kuura kuurakertymän mukaan', '', 'Tienpinta enintään +0,5 °C eikä suolan suojaa. Kitkatotuus = kuinka usein tie oli samalla hetkellä kitkan mukaan liukas (vain tunnit, joilla on kitkamittaus). Vertailuna aseman keli kuura ja vanha havaintomääritelmä. Kertymä 4 °C·h = sääntöjen raja "mahdollisesti liukas".', '', '| Kertymä °C·h | Tunteja, joilla kitka | Liukasta (kitkatotuus) | Tunteja kaikkiaan | Kuura tiellä (keli) | Liukasta (vanha) |', '|---|---|---|---|---|---|');
+  for(const [, , b] of FROST_BINS){ const f = S.frost[b]; if(f) L.push(`| ${b} | ${f.nK ?? 0} | ${f.slipK ?? 0} (${fmt(pct(f.slipK ?? 0, f.nK ?? 0))} %) | ${f.n} | ${f.frost} (${fmt(pct(f.frost, f.n))} %) | ${f.slip} (${fmt(pct(f.slip, f.n))} %) |`); }
   L.push('', '## Märkä tie pakkasella: suolan vaikutus', '', 'Liukasta 6 tunnin sisällä kitkatotuuden mukaan (suluissa vanha määritelmä, kaikki tunnit). "Suolaa" = jäätymispiste ≤ −1 °C. Sääntöjen oletus: suola pitää −6 °C:een asti.', '', '| Tienpinta °C | Suolaa: tunteja, joilla kitka | liukasta | Ei suolaa: tunteja, joilla kitka | liukasta |', '|---|---|---|---|---|');
   for(const [, , b] of TR_BINS){ const a = (S.salt['suolaa'] || {})[b], c = (S.salt['ei suolaa'] || {})[b]; if(a || c){
     const cell = x => x ? `${x.nK ?? 0} | ${x.nK ? fmt(pct(x.slipK ?? 0, x.nK)) + ' %' : '–'} (${fmt(pct(x.slip, x.n))} % / ${x.n})` : '0 | –';
@@ -491,6 +491,7 @@ async function main(){
     kitka: {st: 0, lead: {}, byProv: {}, byWhy: {}, miss: {}}, olo: {st: 0, lead: {}, byProv: {}, byWhy: {}, miss: {}}};
   for(const d of state.done){ const r = load(`retro/days/${d}.json`, null); if(!r || r.rv !== R.RULES_VERSION) continue;
     S.days.push(d); addInto(S, {samples: r.samples, lead: r.lead, byProv: r.byProv, byWhy: r.byWhy, missObs: r.missObs, frost: r.frost, salt: r.salt});
+    for(const f of Object.values(S.frost)) delete f.warn;   // kt1: vanhojen päivien warn-sarake (aina 0) pois
     if(r.kitka) addInto(S.kitka, r.kitka);
     if(r.olo) addInto(S.olo, r.olo);
     if(r.toteu){ S.toteu = addInto(S.toteu || {}, r.toteu); addInto(S.toteuArea, r.toteuArea); S.toteuDays.push(d); }

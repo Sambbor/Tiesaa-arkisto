@@ -171,14 +171,21 @@ def jumi_askeleet(x):
     return out
 
 
+OFF_ST = {'1071', '1073'}   # po2: Vuosaari
+PWD_LUMI = (11, 12, 13, 15, 16, 17)   # SATEEN_OLOMUOTO_PWDXX: Digitrafficin selitteet (tie.digitraffic.fi/api/weather/v1/sensors)
+
+
 def risk_kind(r):
     """Fysikaalinen jäätymisriski yhdessä mittauksessa: 'kuura', 'marka' (märkä tai sade pakkasella), 'lumi' tai None.
     Tuulta ei käytetä (Samuli 6.11.: tuuli ei estä kuuraantumista; pohjoinen kuiva tuuli voi vain vähän auttaa)."""
     tr, ta, td = f(r.get('tr1')), f(r.get('ta')), f(r.get('td'))
     if not plaus(tr, ta) or tr > 0.5: return None
-    rain, form = f(r.get('rain_i')) or f(r.get('rain')) or 0, f(r.get('rain_form'))
+    rain, form, sade = f(r.get('rain_i')) or f(r.get('rain')) or 0, f(r.get('rain_form')), f(r.get('rain'))
     water = f(r.get('water1')) or 0
-    if rain > 0 and form is not None and int(form) in (3, 4, 5, 6) and (ta is None or ta <= 1): return 'lumi'
+    # kt1 (8.12.2026): olomuoto on Digitrafficin PWD-koodi 7–19 (ennen tarkistettiin 3–6, joita ei esiinny → lumi ei koskaan). Lumi = lumisade 11,
+    # märkä räntä 12, räntä 13, jääkiteet 15, lumijyväset 16, lumirakeet 17; ilman olomuotoa SADE 4–6 (lumi/räntä).
+    snow = int(form) in PWD_LUMI if form is not None else sade is not None and 4 <= sade <= 6
+    if rain > 0 and snow and (ta is None or ta <= 1): return 'lumi'
     if tr <= 0 and (rain > 0 or water >= 0.1): return 'marka'
     if td is not None and tr <= 0 and td >= tr: return 'kuura'
     return None
@@ -640,6 +647,9 @@ def main(argv):
     now = datetime.now(timezone.utc)
     U = urakat(now.astimezone(HEL).date(), force='--urakat' in argv)
     if not U: return
+    # kt1 (8.12.2026): po2 (28.11., Samuli) – Vuosaaren asemat (tie 103, ei käytössä) pois kaikesta, myös koko Suomen yövertailusta ja joukosta
+    # (Päivystyskirjan rakenna.py OFF_ST, kelikeskuksen URAKAT.vantaa.offSt). meta/urakat.json pysyy ennallaan.
+    U = dict(U, st={k: v for k, v in U['st'].items() if k not in OFF_ST})
     if '--ilta' in argv:
         ilta(U); return
     evs = []

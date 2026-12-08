@@ -1,6 +1,6 @@
 # Jälkitarkistus koko Suomen aineistolla
 
-Kelisivun liukkaussäännöt (v25) ajettuna jälkikäteen Tiesää-arkiston asemille. Päiviä 56 (2026-10-12 – 2026-12-06), laskentoja 615318. Päivitetty 2026-12-08T15:52:42Z.
+Kelisivun liukkaussäännöt (v25) ajettuna jälkikäteen Tiesää-arkiston asemille. Päiviä 56 (2026-10-12 – 2026-12-06), laskentoja 615318. Päivitetty 2026-12-08T19:18:30Z.
 
 Ennuste "liukas" = indeksi ≥ 50. Vertailukohta on **olosuhde** (rt9, 1.12.2026): hetkellä toteutui jokin seuraavista: kitkatotuuden liukas (alla), aseman kuurakertymä vähintään 4 °C·h, märkä tie pakkasella (ei suolaliuosta) tai lunta tai jäätä anturilla vähintään 0,05 mm tien ollessa enintään +1 °C. Ennakkosuolaus pitää kitkan hyvänä, joten pelkällä kitkalla arvioituna oikea ennuste näkyy turhana. Mukana kaikki asemat, joilla on tienpinta.
 
@@ -144,15 +144,15 @@ Liukas havainto = aseman mittaus (keli kuura/lumi/jää/sohjo, varoitus häly, t
 
 ## Kuura kuurakertymän mukaan
 
-Tienpinta enintään +0,5 °C eikä suolan suojaa. Kitkatotuus = kuinka usein tie oli samalla hetkellä kitkan mukaan liukas (vain tunnit, joilla on kitkamittaus). Vertailuna aseman keli kuura, Kuura-varoitus (kuuraava tilanne: tie kastepisteen alapuolella) ja vanha havaintomääritelmä. Kertymä 4 °C·h = sääntöjen raja "mahdollisesti liukas".
+Tienpinta enintään +0,5 °C eikä suolan suojaa. Kitkatotuus = kuinka usein tie oli samalla hetkellä kitkan mukaan liukas (vain tunnit, joilla on kitkamittaus). Vertailuna aseman keli kuura ja vanha havaintomääritelmä. Kertymä 4 °C·h = sääntöjen raja "mahdollisesti liukas".
 
-| Kertymä °C·h | Tunteja, joilla kitka | Liukasta (kitkatotuus) | Tunteja kaikkiaan | Kuura tiellä (keli) | Kuuraava tilanne (varoitus) | Liukasta (vanha) |
-|---|---|---|---|---|---|---|
-| 0–0,5 | 57640 | 10126 (18 %) | 103050 | 0 (0 %) | 0 (0 %) | 10471 (10 %) |
-| 0,5–2 | 11014 | 2143 (19 %) | 20335 | 0 (0 %) | 0 (0 %) | 2438 (12 %) |
-| 2–4 | 7988 | 1771 (22 %) | 15995 | 0 (0 %) | 0 (0 %) | 1975 (12 %) |
-| 4–8 | 8926 | 2105 (24 %) | 19408 | 6 (0 %) | 0 (0 %) | 2212 (11 %) |
-| yli 8 | 14191 | 5219 (37 %) | 37270 | 3014 (8 %) | 0 (0 %) | 5208 (14 %) |
+| Kertymä °C·h | Tunteja, joilla kitka | Liukasta (kitkatotuus) | Tunteja kaikkiaan | Kuura tiellä (keli) | Liukasta (vanha) |
+|---|---|---|---|---|---|
+| 0–0,5 | 57640 | 10126 (18 %) | 103050 | 0 (0 %) | 10471 (10 %) |
+| 0,5–2 | 11014 | 2143 (19 %) | 20335 | 0 (0 %) | 2438 (12 %) |
+| 2–4 | 7988 | 1771 (22 %) | 15995 | 0 (0 %) | 1975 (12 %) |
+| 4–8 | 8926 | 2105 (24 %) | 19408 | 6 (0 %) | 2212 (11 %) |
+| yli 8 | 14191 | 5219 (37 %) | 37270 | 3014 (8 %) | 5208 (14 %) |
 
 ## Märkä tie pakkasella: suolan vaikutus
 
