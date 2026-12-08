@@ -248,6 +248,12 @@ def summary(M, now, out=TM):
 
 
 def latest(M, S, new, now, out=TM):
+    # kt5 (8.12.2026, Samuli: "jätetään edellinen"): jos ennusteita ei synny (malli puuttuu välimuistista tai mittaukset ovat
+    # yli 45 min vanhoja), edellinen latest.json jää voimaan tyhjän st:{}:n sijaan. Sen ikä ei muutu, joten kelisivun 75 min
+    # ikäraja siirtää vanhenevan ennusteen varaketjuun kuten ennenkin. Palautus: poista tämä ehto.
+    if not len(new) and os.path.exists(f'{out}/latest.json'):
+        print('Ei uusia ennusteita – edellinen latest.json jää voimaan')
+        return
     L = {'v': TV, 'updated': pd.Timestamp(now).strftime('%Y-%m-%dT%H:%MZ'), 'trained': M['info']['trained'] if M else None, 'st': {}}
     for st, g in new.groupby('st'):
         L['st'][str(int(st))] = {'name': (S.get(str(int(st))) or {}).get('name'), 't0': g.t0.iloc[0], 'tr0': float(g.tr0.iloc[0]),
