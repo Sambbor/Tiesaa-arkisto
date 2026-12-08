@@ -19,13 +19,16 @@ Data: Fintraffic / Digitraffic ja Ilmatieteen laitos, CC BY 4.0. Vain Pythonin v
 import gzip, http.client, json, math, os, re, time, urllib.error, urllib.request
 from datetime import datetime, timezone
 
-VERSION = 'ta4'   # ta3 (27.10.2026): päivän rivit paloina (säilön kasvu noin 12 → 2–3 Mt/vrk)
+VERSION = 'ta5'   # ta3 (27.10.2026): päivän rivit paloina (säilön kasvu noin 12 → 2–3 Mt/vrk)
 # ta4 (12.11.2026): Digitraffic lopetti anturit KELI_1/KELI_2/VAROITUS_1/VAROITUS_2 6.11.2026 klo 12.47 UTC (koko maa).
 # Kun KELI_1 puuttuu, keli1 täydennetään saman anturin tienpinnan tilasta (TIENPINNAN_TILA_1, noin 420 asemaa) ja ksrc = 'tila';
 # kun VAROITUS_1 puuttuu, warn1 täydennetään optisen anturin varoituksesta (OPTISEN_ANTURIN_VAROITUS1, 0 OK / 1 Varo / 2 Häly,
 # noin 250 asemaa) ja wsrc = 'opt'. Vastaavuus laskettu 20.10.–5.11. riveistä, joilla molemmat olivat (KELI_1 ↔ TIENPINNAN_TILA_1):
 # tila 1 ≈ keli 1/2/8 (kuiva, kostea) → 1; tila 2 ≈ keli 3/4 (märkä, 68 %) ja 2 (23 %) → 3; tila 3 ja 10 ≈ keli 3/4 → 3;
 # tila 11 = keli 5/6/7 (kuura, lumi, jää – ei eroteltavissa) → 7; tila 0 = ei tietoa. Kostea (keli 2) ei enää erotu märästä.
+# ta5 (8.12.2026, kt4): myös kaistojen 3 ja 4 tienpinta (TIE_3, TIE_4 → tr3, tr4) rivin loppuun. 8.12. 40 asemalla 518:sta ei ollut
+# kaistan 1–2 tienpintaa (17:llä kitka), mm. Pirkkola 1034 (keruu käyttää kaistaa 3, ka1) ja Espoon tie 1:n asemat. Sarakkeet ovat
+# viimeisinä, joten vanhat lukijat eivät muutu; mikään ei vielä käytä niitä. Palautus: poista SENS_X.
 DT = 'https://tie.digitraffic.fi'
 HDR = {'Digitraffic-User': 'Vantaa-urakka-tiesaa-arkisto', 'User-Agent': 'tiesaa-arkisto/1', 'Accept-Encoding': 'gzip'}
 STALE_H = 2
@@ -45,13 +48,14 @@ SENS = [('ILMA', 'ta'), ('KASTEPISTE', 'td'), ('ILMAN_KOSTEUS', 'rh'), ('KUURAPI
         ('SADE', 'rain'), ('SADE_INTENSITEETTI', 'rain_i'), ('SATEEN_OLOMUOTO_PWDXX', 'rain_form'),
         ('SADESUMMA_LIUKUVA_24H', 'rain24'), ('VALLITSEVA_SÄÄ', 'wx'), ('NÄKYVYYS_KM', 'vis'),
         ('KESKITUULI', 'ws'), ('MAKSIMITUULI', 'wg'), ('TUULENSUUNTA', 'wd'), ('VALOISAA', 'light')]
-SENS_MAP = dict(SENS)
+SENS_X = [('TIE_3', 'tr3'), ('TIE_4', 'tr4')]   # ta5: lisäkaistat sarakkeiden loppuun
+SENS_MAP = dict(SENS + SENS_X)
 # Ennuste: nykyhetken mallitila (OBSERVATION) ja ennusteet
 FC_OBS = ['tr', 'ta', 'ov', 'rc', 'rel']
 FC_H = [('2h', 'f2'), ('4h', 'f4'), ('6h', 'f6'), ('12h', 'f12')]
 FC_F = ['tr', 'ta', 'ws', 'sym', 'ov', 'rc', 'pc', 'fc', 'fz', 'sl']
 COLS = ['t', 'st', 'mt'] + [c for _, c in SENS] + ['sec', 'sec_d'] + ['fo_' + k for k in FC_OBS] \
-    + [p + '_' + k for _, p in FC_H for k in FC_F] + ['ksrc', 'wsrc', 'v']
+    + [p + '_' + k for _, p in FC_H for k in FC_F] + ['ksrc', 'wsrc', 'v'] + [c for _, c in SENS_X]
 SURF_TO_KELI = {1: 1, 2: 3, 3: 3, 10: 3, 11: 7}   # ta4, ks. VERSION-kommentti
 
 
