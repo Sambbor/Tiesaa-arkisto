@@ -1,36 +1,36 @@
 # Jälkitarkistus koko Suomen aineistolla
 
-Kelisivun liukkaussäännöt (v25) ajettuna jälkikäteen Tiesää-arkiston asemille. Päiviä 56 (2026-10-12 – 2026-12-06), laskentoja 615318. Päivitetty 2026-12-08T19:18:30Z.
+Kelisivun liukkaussäännöt (v25) ajettuna jälkikäteen Tiesää-arkiston asemille. Päiviä 57 (2026-10-12 – 2026-12-07), laskentoja 626764. Päivitetty 2026-12-09T06:11:34Z.
 
 Ennuste "liukas" = indeksi ≥ 50. Vertailukohta on **olosuhde** (rt9, 1.12.2026): hetkellä toteutui jokin seuraavista: kitkatotuuden liukas (alla), aseman kuurakertymä vähintään 4 °C·h, märkä tie pakkasella (ei suolaliuosta) tai lunta tai jäätä anturilla vähintään 0,05 mm tien ollessa enintään +1 °C. Ennakkosuolaus pitää kitkan hyvänä, joten pelkällä kitkalla arvioituna oikea ennuste näkyy turhana. Mukana kaikki asemat, joilla on tienpinta.
 
 ## Osumatarkkuus (olosuhde)
 
-Asemavuorokausia: 26204.
+Asemavuorokausia: 26681.
 
 | Ennuste | Osumat | Ohi | Turhat | Oikein ei riskiä | Havaitsemisosuus | Turhien osuus |
 |---|---|---|---|---|---|---|
-| +2 h | 86988 | 33910 | 44978 | 446126 | 72 % | 34 % |
-| +6 h | 89391 | 32872 | 73663 | 415884 | 73 % | 45 % |
-| +12 h | 93743 | 30053 | 93616 | 391970 | 76 % | 50 % |
+| +2 h | 90299 | 36008 | 45970 | 451166 | 71 % | 34 % |
+| +6 h | 92582 | 34500 | 75625 | 420544 | 73 % | 45 % |
+| +12 h | 97046 | 31092 | 96908 | 395777 | 76 % | 50 % |
 
 ## Hälytyksen syy (+6 h, olosuhde)
 
 | Syy | Osui | Turha | Osui % |
 |---|---|---|---|
-| kuura | 53593 | 33189 | 62 % |
-| tiesääennuste (Digitraffic) | 19107 | 29709 | 39 % |
-| märkä tie jäätyy | 9102 | 6419 | 59 % |
-| lumisade | 6893 | 4033 | 63 % |
-| jäätävä sade | 696 | 313 | 69 % |
+| kuura | 55918 | 33918 | 62 % |
+| tiesääennuste (Digitraffic) | 19581 | 30512 | 39 % |
+| märkä tie jäätyy | 9252 | 6694 | 58 % |
+| lumisade | 7085 | 4165 | 63 % |
+| jäätävä sade | 746 | 336 | 69 % |
 
 ## Ohi menneet: tienpinta (+6 h, olosuhde)
 
 | Tienpinta | Kpl |
 |---|---|
-| tie −1…+1 °C | 17677 |
-| tie −4…−1 °C | 12757 |
-| tie alle −4 °C | 2438 |
+| tie −1…+1 °C | 18624 |
+| tie −4…−1 °C | 13420 |
+| tie alle −4 °C | 2456 |
 
 ## Vertailu: kitkatotuus
 
@@ -38,109 +38,109 @@ Kitkatotuus: optinen kitka alle 0,6 kylmällä tiellä (enintään +1 °C) kahde
 
 ### Osumatarkkuus (kitkatotuus)
 
-Asemavuorokausia, joilla kitka-anturi: 15866.
+Asemavuorokausia, joilla kitka-anturi: 16158.
 
 | Ennuste | Osumat | Ohi | Turhat | Oikein ei riskiä | Havaitsemisosuus | Turhien osuus |
 |---|---|---|---|---|---|---|
-| +2 h | 23368 | 1879 | 40890 | 304099 | 93 % | 64 % |
-| +6 h | 21988 | 3445 | 62065 | 282827 | 86 % | 74 % |
-| +12 h | 22141 | 3360 | 77589 | 265746 | 87 % | 78 % |
+| +2 h | 23895 | 1923 | 42496 | 308923 | 93 % | 64 % |
+| +6 h | 22479 | 3496 | 64375 | 286977 | 87 % | 74 % |
+| +12 h | 22801 | 3411 | 80680 | 268946 | 87 % | 78 % |
 
 ## Maakunnittain (+6 h, kitkatotuus)
 
 | Maakunta | Osumat | Ohi | Turhat | Havaitsemisosuus | Turhien osuus |
 |---|---|---|---|---|---|
-| Pohjois-Pohjanmaa | 5620 | 1040 | 7686 | 84 % | 58 % |
-| Lappi | 6249 | 251 | 4393 | 96 % | 41 % |
-| Keski-Suomi | 2117 | 469 | 6115 | 82 % | 74 % |
-| Uusimaa | 226 | 62 | 6373 | 78 % | 97 % |
-| Etelä-Pohjanmaa | 1546 | 270 | 4425 | 85 % | 74 % |
-| Pohjois-Savo | 1408 | 290 | 4254 | 83 % | 75 % |
-| Pirkanmaa | 762 | 199 | 4349 | 79 % | 85 % |
-| Varsinais-Suomi | 368 | 69 | 4723 | 84 % | 93 % |
-| Pohjanmaa | 650 | 149 | 3397 | 81 % | 84 % |
-| Kymenlaakso | 330 | 95 | 2941 | 78 % | 90 % |
-| Pohjois-Karjala | 475 | 148 | 2199 | 76 % | 82 % |
-| Keski-Pohjanmaa | 973 | 141 | 1602 | 87 % | 62 % |
-| Etelä-Savo | 382 | 97 | 2007 | 80 % | 84 % |
-| Satakunta | 236 | 42 | 2156 | 85 % | 90 % |
-| Päijät-Häme | 84 | 31 | 1759 | 73 % | 95 % |
-| Etelä-Karjala | 174 | 58 | 1630 | 75 % | 90 % |
-| Kanta-Häme | 112 | 14 | 1350 | 89 % | 92 % |
-| Kainuu | 276 | 20 | 706 | 93 % | 72 % |
+| Pohjois-Pohjanmaa | 5740 | 1053 | 7994 | 84 % | 58 % |
+| Lappi | 6494 | 252 | 4493 | 96 % | 41 % |
+| Keski-Suomi | 2147 | 475 | 6340 | 82 % | 75 % |
+| Uusimaa | 226 | 62 | 6547 | 78 % | 97 % |
+| Etelä-Pohjanmaa | 1579 | 273 | 4584 | 85 % | 74 % |
+| Pohjois-Savo | 1417 | 293 | 4420 | 83 % | 76 % |
+| Pirkanmaa | 772 | 200 | 4589 | 79 % | 86 % |
+| Varsinais-Suomi | 378 | 85 | 4927 | 82 % | 93 % |
+| Pohjanmaa | 650 | 149 | 3427 | 81 % | 84 % |
+| Kymenlaakso | 338 | 95 | 3032 | 78 % | 90 % |
+| Pohjois-Karjala | 476 | 148 | 2289 | 76 % | 83 % |
+| Keski-Pohjanmaa | 989 | 141 | 1658 | 88 % | 63 % |
+| Etelä-Savo | 382 | 97 | 2116 | 80 % | 85 % |
+| Satakunta | 237 | 43 | 2231 | 85 % | 90 % |
+| Etelä-Karjala | 174 | 58 | 1742 | 75 % | 91 % |
+| Päijät-Häme | 88 | 38 | 1834 | 70 % | 95 % |
+| Kanta-Häme | 116 | 14 | 1414 | 89 % | 92 % |
+| Kainuu | 276 | 20 | 738 | 93 % | 73 % |
 
 ## Hälytyksen syy (+6 h, indeksi ≥ 50, kitkatotuus)
 
 | Syy | Osui | Turha | Osui % |
 |---|---|---|---|
-| kuura | 7635 | 37263 | 17 % |
-| tiesääennuste (Digitraffic) | 6198 | 17168 | 27 % |
-| märkä tie jäätyy | 4811 | 5418 | 47 % |
-| lumisade | 3158 | 2045 | 61 % |
-| jäätävä sade | 186 | 171 | 52 % |
+| kuura | 7980 | 38411 | 17 % |
+| tiesääennuste (Digitraffic) | 6288 | 17956 | 26 % |
+| märkä tie jäätyy | 4833 | 5663 | 46 % |
+| lumisade | 3189 | 2158 | 60 % |
+| jäätävä sade | 189 | 187 | 50 % |
 
 ## Ohi menneet: tienpinta liukkaalla hetkellä (+6 h, kitkatotuus)
 
 | Tienpinta | Kpl |
 |---|---|
-| tie −4…−1 °C | 1915 |
-| tie −1…+1 °C | 777 |
+| tie −4…−1 °C | 1957 |
+| tie −1…+1 °C | 786 |
 | tie alle −4 °C | 753 |
 
 ## Vertailu: vanha havaintomääritelmä
 
-Liukas havainto = aseman mittaus (keli kuura/lumi/jää/sohjo, varoitus häly, tai tienpinnan ollessa enintään +1 °C kitka < 0,45, jäätä tai lunta). Kaikki asemat. **Jaksot eivät ole keskenään vertailukelpoisia:** Digitrafficin keli- ja varoitustieto puuttui 6.–16.11.2026, ja sinä aikana keli on johdettu tienpinnan tilasta (kuura, lumi ja jää yhtenä luokkana), mikä lisäsi mitattuja liukkaita tunteja moninkertaisesti.
+Liukas havainto = aseman mittaus (keli kuura/lumi/jää/sohjo, tai tienpinnan ollessa enintään +1 °C kitka < 0,45, jäätä tai lunta). Kaikki asemat. **Jaksot eivät ole keskenään vertailukelpoisia:** Digitrafficin keli- ja varoitustieto puuttui 6.–16.11.2026, ja sinä aikana keli on johdettu tienpinnan tilasta (kuura, lumi ja jää yhtenä luokkana), mikä lisäsi mitattuja liukkaita tunteja moninkertaisesti.
 
 | Ennuste | Osumat | Ohi | Turhat | Oikein ei riskiä | Havaitsemisosuus | Turhien osuus |
 |---|---|---|---|---|---|---|
-| +2 h | 50310 | 10742 | 81663 | 469303 | 82 % | 62 % |
-| +6 h | 50404 | 11015 | 112660 | 437771 | 82 % | 69 % |
-| +12 h | 51720 | 9943 | 135647 | 412125 | 84 % | 72 % |
+| +2 h | 51705 | 10914 | 84571 | 476269 | 83 % | 62 % |
+| +6 h | 51775 | 11188 | 116442 | 443886 | 82 % | 69 % |
+| +12 h | 53371 | 10104 | 140591 | 416810 | 84 % | 72 % |
 
 ### Maakunnittain (+6 h, vanha määritelmä)
 
 | Maakunta | Osumat | Ohi | Turhat | Havaitsemisosuus |
 |---|---|---|---|---|
-| Lappi | 18327 | 1606 | 12799 | 92 % |
-| Pohjois-Pohjanmaa | 9038 | 2424 | 14402 | 79 % |
-| Finavia lentokentät | 3849 | 1891 | 9593 | 67 % |
-| Etelä-Pohjanmaa | 2370 | 470 | 7975 | 83 % |
-| Kainuu | 3437 | 818 | 5643 | 81 % |
-| Keski-Suomi | 2299 | 499 | 6869 | 82 % |
-| Pohjois-Savo | 2418 | 772 | 6196 | 76 % |
-| Varsinais-Suomi | 1131 | 341 | 7565 | 77 % |
-| Pohjois-Karjala | 2100 | 617 | 6306 | 77 % |
-| Uusimaa | 373 | 215 | 8073 | 63 % |
-| Pirkanmaa | 938 | 266 | 5677 | 78 % |
-| Pohjanmaa | 738 | 166 | 4541 | 82 % |
-| Etelä-Savo | 648 | 205 | 3872 | 76 % |
-| Keski-Pohjanmaa | 1497 | 176 | 2901 | 89 % |
-| Kymenlaakso | 449 | 195 | 3023 | 70 % |
-| Satakunta | 323 | 115 | 2078 | 74 % |
-| Etelä-Karjala | 253 | 173 | 1832 | 59 % |
-| Päijät-Häme | 107 | 31 | 1961 | 78 % |
-| Kanta-Häme | 109 | 20 | 1353 | 84 % |
-| Ahvenanmaa | 0 | 15 | 1 | 0 % |
+| Lappi | 18975 | 1613 | 13114 | 92 % |
+| Pohjois-Pohjanmaa | 9261 | 2442 | 14925 | 79 % |
+| Finavia lentokentät | 4003 | 1953 | 9807 | 67 % |
+| Etelä-Pohjanmaa | 2437 | 474 | 8240 | 84 % |
+| Kainuu | 3535 | 825 | 5814 | 81 % |
+| Keski-Suomi | 2334 | 511 | 7115 | 82 % |
+| Pohjois-Savo | 2437 | 777 | 6416 | 76 % |
+| Varsinais-Suomi | 1153 | 368 | 7929 | 76 % |
+| Pohjois-Karjala | 2133 | 626 | 6535 | 77 % |
+| Uusimaa | 374 | 225 | 8301 | 62 % |
+| Pirkanmaa | 954 | 267 | 5956 | 78 % |
+| Pohjanmaa | 738 | 166 | 4579 | 82 % |
+| Etelä-Savo | 649 | 205 | 4038 | 76 % |
+| Keski-Pohjanmaa | 1535 | 177 | 2991 | 90 % |
+| Kymenlaakso | 457 | 195 | 3115 | 70 % |
+| Satakunta | 323 | 115 | 2154 | 74 % |
+| Etelä-Karjala | 253 | 173 | 1952 | 59 % |
+| Päijät-Häme | 111 | 39 | 2043 | 74 % |
+| Kanta-Häme | 113 | 21 | 1417 | 84 % |
+| Ahvenanmaa | 0 | 16 | 1 | 0 % |
 
 ### Hälytyksen syy (+6 h, vanha määritelmä)
 
 | Syy | Osui | Turha |
 |---|---|---|
-| kuura | 21657 | 65131 |
-| tiesääennuste (Digitraffic) | 15406 | 33413 |
-| märkä tie jäätyy | 6197 | 9325 |
-| lumisade | 6605 | 4321 |
-| jäätävä sade | 539 | 470 |
+| kuura | 22641 | 67201 |
+| tiesääennuste (Digitraffic) | 15581 | 34515 |
+| märkä tie jäätyy | 6255 | 9692 |
+| lumisade | 6734 | 4516 |
+| jäätävä sade | 564 | 518 |
 
 ### Ohi menneet: mitä asema mittasi (+6 h, vanha määritelmä)
 
 | Havainto | Kpl |
 |---|---|
-| keli jää | 6724 |
-| kitka < 0,45 | 2114 |
-| keli lumi | 1401 |
-| jäätä tiellä | 565 |
-| keli kuura | 211 |
+| keli jää | 6807 |
+| kitka < 0,45 | 2147 |
+| keli lumi | 1438 |
+| jäätä tiellä | 570 |
+| keli kuura | 226 |
 
 ## Kuura kuurakertymän mukaan
 
@@ -148,11 +148,11 @@ Tienpinta enintään +0,5 °C eikä suolan suojaa. Kitkatotuus = kuinka usein ti
 
 | Kertymä °C·h | Tunteja, joilla kitka | Liukasta (kitkatotuus) | Tunteja kaikkiaan | Kuura tiellä (keli) | Liukasta (vanha) |
 |---|---|---|---|---|---|
-| 0–0,5 | 57640 | 10126 (18 %) | 103050 | 0 (0 %) | 10471 (10 %) |
-| 0,5–2 | 11014 | 2143 (19 %) | 20335 | 0 (0 %) | 2438 (12 %) |
-| 2–4 | 7988 | 1771 (22 %) | 15995 | 0 (0 %) | 1975 (12 %) |
-| 4–8 | 8926 | 2105 (24 %) | 19408 | 6 (0 %) | 2212 (11 %) |
-| yli 8 | 14191 | 5219 (37 %) | 37270 | 3014 (8 %) | 5208 (14 %) |
+| 0–0,5 | 58206 | 10142 (17 %) | 103965 | 0 (0 %) | 10496 (10 %) |
+| 0,5–2 | 11280 | 2164 (19 %) | 20736 | 0 (0 %) | 2460 (12 %) |
+| 2–4 | 8132 | 1790 (22 %) | 16288 | 0 (0 %) | 1994 (12 %) |
+| 4–8 | 9116 | 2137 (23 %) | 19909 | 6 (0 %) | 2249 (11 %) |
+| yli 8 | 15435 | 5673 (37 %) | 39952 | 3359 (8 %) | 5676 (14 %) |
 
 ## Märkä tie pakkasella: suolan vaikutus
 
@@ -160,114 +160,114 @@ Liukasta 6 tunnin sisällä kitkatotuuden mukaan (suluissa vanha määritelmä, 
 
 | Tienpinta °C | Suolaa: tunteja, joilla kitka | liukasta | Ei suolaa: tunteja, joilla kitka | liukasta |
 |---|---|---|---|---|
-| −2…+0,5 | 20314 | 23 % (26 % / 22865) | 32884 | 28 % (32 % / 41726) |
-| −4…−2 | 4290 | 21 % (22 % / 5429) | 11689 | 39 % (40 % / 14648) |
-| −6…−4 | 861 | 26 % (24 % / 1255) | 5448 | 47 % (46 % / 6784) |
-| −8…−6 | 150 | 42 % (23 % / 331) | 3183 | 54 % (53 % / 3910) |
-| alle −8 | 76 | 53 % (28 % / 120) | 3161 | 76 % (74 % / 3918) |
+| −2…+0,5 | 21464 | 22 % (25 % / 24257) | 34161 | 28 % (32 % / 43325) |
+| −4…−2 | 4531 | 21 % (21 % / 5752) | 11987 | 39 % (40 % / 15059) |
+| −6…−4 | 865 | 26 % (24 % / 1263) | 5554 | 48 % (47 % / 6918) |
+| −8…−6 | 151 | 42 % (23 % / 334) | 3256 | 55 % (54 % / 3986) |
+| alle −8 | 76 | 53 % (28 % / 120) | 3181 | 76 % (74 % / 3946) |
 
 ## Ennuste vs. urakoiden suolaukset
 
-Toteumat (Harjan suolauskirjaukset 2 km säteellä asemasta) 50 päivältä, 23457 asemavuorokautta. Ennuste hälytti = indeksi ≥ 50 jollakin ennustepituudella vuorokauden aikana. Urakka suolasi = suolauskerta vuorokauden aikana tai 6 h sen jälkeen.
+Toteumat (Harjan suolauskirjaukset 2 km säteellä asemasta) 51 päivältä, 23935 asemavuorokautta. Ennuste hälytti = indeksi ≥ 50 jollakin ennustepituudella vuorokauden aikana. Urakka suolasi = suolauskerta vuorokauden aikana tai 6 h sen jälkeen.
 
 | | Asemavuorokausia | Joista asema mittasi liukasta |
 |---|---|---|
-| Ennuste hälytti ja urakka suolasi | 7539 | 2830 |
-| Vain urakka suolasi | 526 | 34 |
-| Vain ennuste hälytti | 8603 | 3100 |
-| Kumpikaan ei | 6789 | 99 |
+| Ennuste hälytti ja urakka suolasi | 7904 | 2953 |
+| Vain urakka suolasi | 538 | 37 |
+| Vain ennuste hälytti | 8699 | 3171 |
+| Kumpikaan ei | 6794 | 100 |
 
-Suolauskertoja 9439: ennuste hälytti 0–12 h ennen 8238 kertaa (87 %), keskimäärin 7,6 h ennen suolausta. Asema oli mitannut liukasta jo ennen suolausta (12 h sisällä) 3107 kertaa (33 %).
-Liukkaista asemavuorokausista 6063: suolattu ennen ensimmäistä liukasta mittausta 1529, vasta sen jälkeen (6 h sisällä) 887.
+Suolauskertoja 9987: ennuste hälytti 0–12 h ennen 8743 kertaa (88 %), keskimäärin 7,7 h ennen suolausta. Asema oli mitannut liukasta jo ennen suolausta (12 h sisällä) 3222 kertaa (32 %).
+Liukkaista asemavuorokausista 6261: suolattu ennen ensimmäistä liukasta mittausta 1593, vasta sen jälkeen (6 h sisällä) 932.
 
 ### Urakoittain
 
 | Urakka | Asemavrk | Molemmat | Vain suolaus | Vain ennuste | Suolauskertoja | Ennuste ennakoi | Liukasta jo ennen suolausta |
 |---|---|---|---|---|---|---|---|
-| tuntematon | 4309 | 1034 | 201 | 1586 | 1370 | 1052 | 325 |
-| Oulu | 700 | 344 | 29 | 231 | 401 | 329 | 172 |
-| Kuopio | 550 | 257 | 13 | 151 | 379 | 331 | 153 |
-| Raahe/Ylivieska | 441 | 222 | 7 | 134 | 281 | 265 | 151 |
-| Kajaani | 400 | 220 | 1 | 117 | 282 | 271 | 115 |
-| Salo | 550 | 180 | 1 | 163 | 222 | 202 | 45 |
-| Lapua | 450 | 207 | 16 | 143 | 239 | 209 | 110 |
-| Kemi | 394 | 162 | 2 | 182 | 200 | 195 | 105 |
-| Kittilä | 392 | 0 | 0 | 363 | 0 | 0 | 0 |
-| Kotka | 500 | 119 | 7 | 183 | 165 | 144 | 32 |
-| Espoo 19-24 | 678 | 191 | 40 | 101 | 240 | 176 | 28 |
-| Seinäjoki | 384 | 166 | 3 | 125 | 216 | 206 | 99 |
-| Tampere | 464 | 137 | 15 | 137 | 201 | 171 | 46 |
-| Ivalo | 300 | 1 | 0 | 288 | 1 | 1 | 0 |
-| Joensuu | 348 | 124 | 9 | 128 | 156 | 131 | 63 |
-| Nummi | 450 | 155 | 9 | 103 | 178 | 156 | 20 |
-| Kristiinankaupunki | 350 | 135 | 5 | 109 | 155 | 135 | 39 |
-| Pudasjärvi-Taivalkoski | 250 | 99 | 1 | 136 | 124 | 119 | 49 |
-| Paimio | 450 | 128 | 4 | 110 | 148 | 132 | 21 |
-| Orivesi | 291 | 124 | 1 | 66 | 168 | 154 | 54 |
-| Lappeenranta | 300 | 97 | 5 | 94 | 138 | 129 | 44 |
-| Kuusamo | 250 | 45 | 1 | 179 | 51 | 50 | 45 |
-| Mikkeli | 289 | 97 | 0 | 106 | 120 | 118 | 34 |
-| Äänekoski | 263 | 108 | 1 | 92 | 133 | 125 | 77 |
-| Veteli | 250 | 103 | 1 | 100 | 123 | 118 | 67 |
-| Hyvinkää | 350 | 124 | 10 | 80 | 139 | 123 | 19 |
-| Kemijärvi-Posio | 228 | 18 | 0 | 198 | 20 | 20 | 10 |
-| Pori | 300 | 108 | 5 | 60 | 151 | 124 | 42 |
-| Lahti | 300 | 105 | 6 | 82 | 128 | 110 | 20 |
-| Nurmes | 250 | 91 | 0 | 125 | 82 | 79 | 46 |
-| E18 Muurla-Lohja | 300 | 112 | 2 | 67 | 132 | 113 | 2 |
-| Vaasa | 211 | 78 | 5 | 74 | 121 | 102 | 34 |
-| Sodankylä | 200 | 0 | 0 | 193 | 0 | 0 | 0 |
-| Suonenjoki | 200 | 77 | 1 | 86 | 103 | 98 | 50 |
-| Porvoo | 298 | 71 | 5 | 91 | 90 | 74 | 14 |
-| Jyväskylä | 350 | 109 | 34 | 41 | 138 | 87 | 5 |
-| Kitee | 239 | 106 | 8 | 66 | 109 | 90 | 40 |
-| Raisio | 300 | 114 | 9 | 57 | 113 | 93 | 24 |
-| Viinijärvi | 200 | 65 | 0 | 91 | 76 | 70 | 42 |
-| Rovaniemi | 150 | 49 | 1 | 88 | 79 | 71 | 24 |
-| Pyhäjärvi | 150 | 82 | 1 | 42 | 119 | 111 | 58 |
-| Suomussalmi | 170 | 29 | 0 | 130 | 31 | 29 | 17 |
-| Juva | 200 | 54 | 1 | 85 | 71 | 67 | 22 |
-| Kouvola | 200 | 55 | 3 | 70 | 74 | 61 | 14 |
-| Alavus | 153 | 80 | 1 | 53 | 90 | 87 | 26 |
-| Kauhajoki | 150 | 59 | 1 | 56 | 86 | 86 | 42 |
-| Ii | 150 | 54 | 2 | 75 | 66 | 60 | 42 |
-| Lieto | 250 | 91 | 7 | 51 | 88 | 77 | 6 |
-| Koskenkylä -Kotka | 200 | 52 | 6 | 51 | 86 | 63 | 11 |
-| Jämsä | 200 | 57 | 0 | 74 | 58 | 55 | 17 |
-| Pihtipudas | 150 | 69 | 0 | 49 | 83 | 79 | 42 |
-| Kokkola | 150 | 75 | 0 | 49 | 81 | 79 | 50 |
-| Siikalatva | 119 | 69 | 1 | 35 | 93 | 86 | 57 |
-| Virrat | 150 | 62 | 1 | 49 | 73 | 66 | 22 |
-| Savonlinna | 144 | 55 | 2 | 47 | 74 | 69 | 32 |
-| Puolanka | 150 | 23 | 0 | 100 | 21 | 21 | 11 |
-| Raasepori | 250 | 67 | 4 | 55 | 64 | 55 | 4 |
-| Hamina-Vaalimaa | 150 | 38 | 1 | 54 | 62 | 61 | 23 |
-| Pieksämäki | 150 | 47 | 0 | 66 | 47 | 47 | 19 |
-| Imatra | 150 | 49 | 0 | 49 | 58 | 53 | 22 |
-| Karstula | 100 | 48 | 0 | 32 | 70 | 68 | 44 |
-| Rovaniemi 17-22 | 100 | 26 | 1 | 67 | 31 | 30 | 13 |
-| Pello | 93 | 26 | 0 | 64 | 32 | 32 | 23 |
-| Mäntsälä | 150 | 41 | 0 | 44 | 48 | 39 | 5 |
-| Nilsiä | 100 | 40 | 0 | 43 | 48 | 46 | 30 |
-| Kuhmo | 100 | 18 | 0 | 68 | 19 | 19 | 12 |
-| Espoo | 150 | 50 | 4 | 21 | 65 | 49 | 5 |
-| Ilomantsi | 100 | 19 | 0 | 66 | 19 | 19 | 1 |
-| Kangasala | 100 | 36 | 7 | 17 | 64 | 52 | 15 |
-| Iisalmi | 100 | 46 | 1 | 34 | 45 | 44 | 26 |
-| Keuruu | 97 | 40 | 1 | 35 | 44 | 39 | 20 |
-| Parkano | 100 | 39 | 0 | 29 | 49 | 48 | 27 |
-| Harjavalta | 100 | 25 | 0 | 41 | 31 | 29 | 7 |
-| Merikarvia | 100 | 29 | 2 | 26 | 46 | 37 | 14 |
-| Heinola | 100 | 29 | 2 | 37 | 35 | 33 | 10 |
-| Huittinen | 100 | 29 | 0 | 30 | 28 | 28 | 4 |
-| Hämeenlinna | 100 | 31 | 4 | 23 | 35 | 29 | 5 |
-| Vantaa | 102 | 25 | 13 | 22 | 33 | 18 | 5 |
-| Pielavesi | 50 | 17 | 0 | 26 | 22 | 22 | 15 |
-| Ranua | 50 | 15 | 0 | 31 | 13 | 11 | 5 |
-| Kankaanpää | 50 | 16 | 1 | 20 | 21 | 19 | 8 |
-| Kiuruvesi | 50 | 17 | 0 | 24 | 13 | 12 | 4 |
-| Sastamala | 50 | 15 | 0 | 19 | 17 | 17 | 4 |
-| Loimaa | 50 | 13 | 1 | 18 | 14 | 13 | 2 |
+| tuntematon | 4396 | 1082 | 208 | 1613 | 1440 | 1103 | 334 |
+| Oulu | 714 | 357 | 29 | 232 | 430 | 357 | 187 |
+| Kuopio | 561 | 268 | 13 | 151 | 390 | 342 | 154 |
+| Raahe/Ylivieska | 450 | 231 | 7 | 134 | 299 | 283 | 164 |
+| Kajaani | 408 | 228 | 1 | 117 | 301 | 290 | 121 |
+| Salo | 561 | 191 | 1 | 163 | 244 | 224 | 55 |
+| Lapua | 459 | 216 | 16 | 143 | 249 | 219 | 113 |
+| Kemi | 402 | 162 | 2 | 190 | 200 | 195 | 105 |
+| Kittilä | 400 | 0 | 0 | 371 | 0 | 0 | 0 |
+| Kotka | 510 | 129 | 7 | 183 | 176 | 155 | 32 |
+| Tampere | 474 | 147 | 15 | 137 | 220 | 190 | 50 |
+| Espoo 19-24 | 691 | 203 | 41 | 101 | 252 | 187 | 28 |
+| Seinäjoki | 392 | 174 | 3 | 125 | 225 | 215 | 101 |
+| Nummi | 459 | 164 | 9 | 103 | 196 | 170 | 22 |
+| Ivalo | 306 | 1 | 0 | 294 | 1 | 1 | 0 |
+| Joensuu | 355 | 129 | 9 | 130 | 161 | 136 | 63 |
+| Paimio | 459 | 135 | 4 | 112 | 163 | 147 | 22 |
+| Kristiinankaupunki | 357 | 141 | 5 | 110 | 161 | 140 | 39 |
+| Pudasjärvi-Taivalkoski | 255 | 103 | 1 | 137 | 134 | 129 | 57 |
+| Orivesi | 297 | 130 | 1 | 66 | 180 | 165 | 58 |
+| Lappeenranta | 306 | 102 | 5 | 95 | 143 | 134 | 44 |
+| Kuusamo | 255 | 47 | 1 | 182 | 53 | 52 | 47 |
+| Mikkeli | 295 | 103 | 0 | 106 | 128 | 126 | 34 |
+| Veteli | 255 | 107 | 1 | 101 | 132 | 127 | 72 |
+| Äänekoski | 269 | 114 | 1 | 92 | 140 | 132 | 79 |
+| Hyvinkää | 357 | 131 | 10 | 80 | 149 | 133 | 19 |
+| Kemijärvi-Posio | 233 | 18 | 0 | 203 | 20 | 20 | 10 |
+| Pori | 306 | 114 | 5 | 60 | 161 | 134 | 44 |
+| Lahti | 306 | 111 | 6 | 82 | 134 | 116 | 20 |
+| E18 Muurla-Lohja | 306 | 118 | 2 | 67 | 148 | 125 | 2 |
+| Nurmes | 255 | 95 | 0 | 126 | 86 | 83 | 49 |
+| Vaasa | 216 | 79 | 5 | 78 | 123 | 104 | 34 |
+| Sodankylä | 204 | 0 | 0 | 197 | 0 | 0 | 0 |
+| Suonenjoki | 204 | 81 | 1 | 86 | 110 | 105 | 51 |
+| Jyväskylä | 357 | 114 | 36 | 41 | 146 | 93 | 5 |
+| Porvoo | 304 | 75 | 6 | 92 | 95 | 78 | 14 |
+| Raisio | 306 | 120 | 9 | 57 | 125 | 103 | 26 |
+| Kitee | 244 | 111 | 8 | 66 | 109 | 90 | 40 |
+| Viinijärvi | 204 | 69 | 0 | 91 | 79 | 73 | 43 |
+| Rovaniemi | 153 | 49 | 1 | 91 | 79 | 71 | 24 |
+| Pyhäjärvi | 153 | 85 | 1 | 42 | 123 | 115 | 58 |
+| Suomussalmi | 174 | 30 | 0 | 133 | 32 | 30 | 17 |
+| Juva | 204 | 57 | 1 | 86 | 74 | 70 | 22 |
+| Lieto | 255 | 96 | 7 | 51 | 98 | 85 | 7 |
+| Alavus | 157 | 84 | 1 | 53 | 96 | 92 | 26 |
+| Kouvola | 204 | 58 | 3 | 71 | 77 | 64 | 14 |
+| Ii | 153 | 57 | 2 | 75 | 72 | 66 | 46 |
+| Kauhajoki | 153 | 62 | 1 | 56 | 90 | 90 | 42 |
+| Koskenkylä -Kotka | 204 | 56 | 6 | 51 | 91 | 67 | 11 |
+| Pihtipudas | 153 | 72 | 0 | 49 | 88 | 84 | 43 |
+| Jämsä | 204 | 61 | 0 | 74 | 62 | 59 | 17 |
+| Kokkola | 153 | 78 | 0 | 49 | 85 | 83 | 51 |
+| Virrat | 153 | 65 | 1 | 49 | 82 | 74 | 24 |
+| Siikalatva | 122 | 72 | 1 | 35 | 96 | 89 | 57 |
+| Raasepori | 255 | 71 | 5 | 55 | 73 | 63 | 4 |
+| Savonlinna | 148 | 59 | 2 | 47 | 79 | 74 | 32 |
+| Puolanka | 153 | 24 | 0 | 102 | 22 | 22 | 11 |
+| Hamina-Vaalimaa | 153 | 41 | 1 | 54 | 67 | 66 | 24 |
+| Pieksämäki | 153 | 50 | 0 | 66 | 50 | 50 | 19 |
+| Imatra | 153 | 52 | 0 | 49 | 61 | 56 | 22 |
+| Karstula | 102 | 50 | 0 | 32 | 73 | 71 | 45 |
+| Rovaniemi 17-22 | 102 | 26 | 1 | 69 | 31 | 30 | 13 |
+| Pello | 95 | 26 | 0 | 66 | 32 | 32 | 23 |
+| Mäntsälä | 153 | 42 | 0 | 46 | 49 | 40 | 5 |
+| Nilsiä | 102 | 42 | 0 | 43 | 50 | 48 | 31 |
+| Espoo | 153 | 53 | 4 | 21 | 69 | 53 | 5 |
+| Kuhmo | 102 | 19 | 0 | 69 | 20 | 20 | 12 |
+| Ilomantsi | 102 | 20 | 0 | 67 | 19 | 19 | 1 |
+| Kangasala | 102 | 38 | 7 | 17 | 67 | 55 | 15 |
+| Parkano | 102 | 41 | 0 | 29 | 53 | 51 | 29 |
+| Keuruu | 99 | 42 | 1 | 35 | 47 | 42 | 22 |
+| Iisalmi | 102 | 48 | 1 | 34 | 47 | 46 | 28 |
+| Harjavalta | 102 | 27 | 0 | 41 | 34 | 32 | 7 |
+| Merikarvia | 102 | 30 | 2 | 27 | 47 | 38 | 14 |
+| Heinola | 102 | 31 | 2 | 37 | 37 | 35 | 10 |
+| Huittinen | 102 | 31 | 0 | 30 | 31 | 31 | 4 |
+| Hämeenlinna | 102 | 33 | 4 | 23 | 37 | 31 | 6 |
+| Vantaa | 105 | 28 | 13 | 22 | 36 | 21 | 5 |
+| Pielavesi | 51 | 18 | 0 | 26 | 25 | 25 | 15 |
+| Ranua | 51 | 15 | 0 | 32 | 13 | 11 | 5 |
+| Kankaanpää | 51 | 17 | 1 | 20 | 22 | 20 | 8 |
+| Kiuruvesi | 51 | 18 | 0 | 24 | 14 | 13 | 4 |
+| Sastamala | 51 | 16 | 0 | 19 | 18 | 18 | 4 |
+| Loimaa | 51 | 14 | 1 | 18 | 16 | 15 | 2 |
 
 Suolausvertailun "asema mittasi liukasta" käyttää vielä vanhaa havaintomääritelmää.
 
