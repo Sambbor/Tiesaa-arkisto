@@ -4207,11 +4207,11 @@
 "sec": 10,
 "dist": 1000,
 "cw": "ONE_CARRIAGEWAY",
-"area": "",
+"area": "Pietarsaari",
 "area_code": 356,
 "mun": "Luoto",
 "prov": "Pohjanmaa",
-"t": 1791806438
+"t": 1796992877
 },
 "10021": {
 "name": "Tie 19 Kauhava Alahärmä, Voltti",
@@ -4225,7 +4225,7 @@
 "area_code": 335,
 "mun": "Kauhava",
 "prov": "Etelä-Pohjanmaa",
-"t": 1791806438
+"t": 1796992877
 },
 "10022": {
 "name": "Tie 724 Mustasaari, Raippaluoto",
@@ -4239,7 +4239,7 @@
 "area_code": 305,
 "mun": "Mustasaari",
 "prov": "Pohjanmaa",
-"t": 1791806438
+"t": 1796992877
 },
 "10023": {
 "name": "Tie 8 Uusikaarlepyy, Ytterjeppo",
@@ -4249,11 +4249,11 @@
 "sec": 318,
 "dist": 2600,
 "cw": "DUAL_CARRIAGEWAY_RIGHT_IN_INCREASING_DIRECTION",
-"area": "",
+"area": "Pietarsaari",
 "area_code": 356,
 "mun": "Uusikaarlepyy",
 "prov": "Pohjanmaa",
-"t": 1791806438
+"t": 1796992877
 },
 "10024": {
 "name": "Tie 8 Kalajoki, Himanka",
@@ -4267,7 +4267,7 @@
 "area_code": 348,
 "mun": "Kalajoki",
 "prov": "Pohjois-Pohjanmaa",
-"t": 1791806438
+"t": 1796992877
 },
 "10025": {
 "name": "Tie 16 Seinäjoki, Ylistaro",
@@ -4281,7 +4281,7 @@
 "area_code": 324,
 "mun": "Seinäjoki",
 "prov": "Etelä-Pohjanmaa",
-"t": 1791806438
+"t": 1796992877
 },
 "10026": {
 "name": "Tie 8 Kristiinankaupunki, Lapväärtti",
@@ -4295,7 +4295,7 @@
 "area_code": 326,
 "mun": "Kristiinankaupunki",
 "prov": "Pohjanmaa",
-"t": 1791806438
+"t": 1796992877
 },
 "10027": {
 "name": "Tie 8 Mustasaari, Riimala",
@@ -4309,7 +4309,7 @@
 "area_code": 326,
 "mun": "Mustasaari",
 "prov": "Pohjanmaa",
-"t": 1791806438
+"t": 1796992877
 },
 "10028": {
 "name": "Tie 8 Pedersöre, Lepplax",
@@ -4319,11 +4319,11 @@
 "sec": 326,
 "dist": 440,
 "cw": "ONE_CARRIAGEWAY",
-"area": "",
+"area": "Pietarsaari",
 "area_code": 356,
 "mun": "Pedersören kunta",
 "prov": "Pohjanmaa",
-"t": 1791806438
+"t": 1796992877
 },
 "10029": {
 "name": "Tie 673 Närpiö,  Rangsby",
@@ -4337,7 +4337,7 @@
 "area_code": 326,
 "mun": "Närpiö",
 "prov": "Pohjanmaa",
-"t": 1791806438
+"t": 1796992877
 },
 "10031": {
 "name": "Tie 63 Kokkola, Ullava",
@@ -4351,7 +4351,7 @@
 "area_code": 297,
 "mun": "Kokkola",
 "prov": "Keski-Pohjanmaa",
-"t": 1791806438
+"t": 1796992877
 },
 "10032": {
 "name": "Tie 67 Teuva",
@@ -4365,7 +4365,7 @@
 "area_code": 309,
 "mun": "Teuva",
 "prov": "Etelä-Pohjanmaa",
-"t": 1791806438
+"t": 1796992877
 },
 "10035": {
 "name": "Tie 18 Alavus, Kuivaskylä",
@@ -4379,7 +4379,7 @@
 "area_code": 281,
 "mun": "Alavus",
 "prov": "Etelä-Pohjanmaa",
-"t": 1791806438
+"t": 1796992877
 },
 "10036": {
 "name": "Tie 19 Kurikka, Luopajärvi",
@@ -4393,7 +4393,7 @@
 "area_code": 324,
 "mun": "Kurikka",
 "prov": "Etelä-Pohjanmaa",
-"t": 1791806438
+"t": 1796992877
 },
 "10039": {
 "name": "Tie 8 Mustasaari, Vassor",
@@ -4403,11 +4403,11 @@
 "sec": 307,
 "dist": 981,
 "cw": "ONE_CARRIAGEWAY",
-"area": "",
+"area": "Pietarsaari",
 "area_code": 356,
 "mun": "Mustasaari",
 "prov": "Pohjanmaa",
-"t": 1791806438
+"t": 1796992877
 },
 "10040": {
 "name": "Tie 18 Isokyrö, Napue",
@@ -4421,7 +4421,7 @@
 "area_code": 305,
 "mun": "Isokyrö",
 "prov": "Etelä-Pohjanmaa",
-"t": 1791806438
+"t": 1796992877
 },
 "10041": {
 "name": "Tie 66 Kuortane, Mäyry",
@@ -4435,7 +4435,7 @@
 "area_code": 281,
 "mun": "Kuortane",
 "prov": "Etelä-Pohjanmaa",
-"t": 1791806438
+"t": 1796992877
 },
 "10042": {
 "name": "Tie 19 Kauhava, Ylihärmä",
@@ -4449,7 +4449,7 @@
 "area_code": 335,
 "mun": "Kauhava",
 "prov": "Etelä-Pohjanmaa",
-"t": 1791806438
+"t": 1796992877
 },
 "10043": {
 "name": "Tie 68 Vimpeli, Hietoja",
@@ -4463,7 +4463,7 @@
 "area_code": 335,
 "mun": "Vimpeli",
 "prov": "Etelä-Pohjanmaa",
-"t": 1791806438
+"t": 1796992877
 },
 "10044": {
 "name": "Tie 19 Ilmajoki,  Rengonkylä",
@@ -4477,7 +4477,7 @@
 "area_code": 324,
 "mun": "Ilmajoki",
 "prov": "Etelä-Pohjanmaa",
-"t": 1791806438
+"t": 1796992877
 },
 "10045": {
 "name": "Tie 16  Alajärvi, Möksy",
@@ -4491,7 +4491,7 @@
 "area_code": 335,
 "mun": "Alajärvi",
 "prov": "Etelä-Pohjanmaa",
-"t": 1791806438
+"t": 1796992877
 },
 "10048": {
 "name": "Tie 13 Perho, Möttönen",
@@ -4505,7 +4505,7 @@
 "area_code": 297,
 "mun": "Perho",
 "prov": "Keski-Pohjanmaa",
-"t": 1791806438
+"t": 1796992877
 },
 "10049": {
 "name": "Tie 63 Toholampi",
@@ -4519,7 +4519,7 @@
 "area_code": 297,
 "mun": "Toholampi",
 "prov": "Keski-Pohjanmaa",
-"t": 1791806438
+"t": 1796992877
 },
 "10050": {
 "name": "Tie 19 Lapua, Ränkimäki",
@@ -4533,7 +4533,7 @@
 "area_code": 335,
 "mun": "Lapua",
 "prov": "Etelä-Pohjanmaa",
-"t": 1791806438
+"t": 1796992877
 },
 "10054": {
 "name": "Tie 673 Maalahti, Petolahti",
@@ -4547,7 +4547,7 @@
 "area_code": 326,
 "mun": "Maalahti",
 "prov": "Pohjanmaa",
-"t": 1791806438
+"t": 1796992877
 },
 "10062": {
 "name": "Tie 3 Vaasa, Vanhasatama",
@@ -4561,7 +4561,7 @@
 "area_code": 305,
 "mun": "Vaasa",
 "prov": "Pohjanmaa",
-"t": 1791806438
+"t": 1796992877
 },
 "10072": {
 "name": "Tie 18 Seinajoki, Nurmo, Munakka",
@@ -4575,7 +4575,7 @@
 "area_code": 324,
 "mun": "Seinäjoki",
 "prov": "Etelä-Pohjanmaa",
-"t": 1791806438
+"t": 1796992877
 },
 "10075": {
 "name": "Tie 67 Ilmajoki",
@@ -4589,7 +4589,7 @@
 "area_code": 324,
 "mun": "Ilmajoki",
 "prov": "Etelä-Pohjanmaa",
-"t": 1791806438
+"t": 1796992877
 },
 "10077": {
 "name": "Tie 66 Lapua, Ränkimäki",
@@ -4603,7 +4603,7 @@
 "area_code": 335,
 "mun": "Lapua",
 "prov": "Etelä-Pohjanmaa",
-"t": 1791806438
+"t": 1796992877
 },
 "10081": {
 "name": "Tie 67 Ilmajoki, Koskenkorva",
@@ -4617,7 +4617,7 @@
 "area_code": 324,
 "mun": "Ilmajoki",
 "prov": "Etelä-Pohjanmaa",
-"t": 1791806438
+"t": 1796992877
 },
 "10082": {
 "name": "Tie 18 Alavus Sääskiniemi",
@@ -4627,11 +4627,11 @@
 "sec": 16,
 "dist": 4773,
 "cw": "DUAL_CARRIAGEWAY_LEFT_IN_INCREASING_DIRECTION",
-"area": "",
+"area": null,
 "area_code": null,
 "mun": "Alavus",
 "prov": "Etelä-Pohjanmaa",
-"t": 1791806438
+"t": 1796992877
 },
 "11001": {
 "name": "Tie 8 Kalajoki, Vasankari",
@@ -4645,7 +4645,7 @@
 "area_code": 348,
 "mun": "Kalajoki",
 "prov": "Pohjois-Pohjanmaa",
-"t": 1791806438
+"t": 1796992877
 },
 "11002": {
 "name": "Tie 28 Kannus",
@@ -4659,7 +4659,7 @@
 "area_code": 320,
 "mun": "Kannus",
 "prov": "Keski-Pohjanmaa",
-"t": 1791806438
+"t": 1796992877
 },
 "11003": {
 "name": "Tie 27 Ylivieska, Raudaskylä",
@@ -4673,7 +4673,7 @@
 "area_code": 348,
 "mun": "Ylivieska",
 "prov": "Pohjois-Pohjanmaa",
-"t": 1791806438
+"t": 1796992877
 },
 "11004": {
 "name": "Tie 86 Oulainen, Piipsjärvi",
@@ -4687,7 +4687,7 @@
 "area_code": 348,
 "mun": "Oulainen",
 "prov": "Pohjois-Pohjanmaa",
-"t": 1791806438
+"t": 1796992877
 },
 "11005": {
 "name": "Tie 4 Pyhäjärvi, Lamminaho",
@@ -4701,7 +4701,7 @@
 "area_code": 351,
 "mun": "Pyhäjärvi",
 "prov": "Pohjois-Pohjanmaa",
-"t": 1791806438
+"t": 1796992877
 },
 "11006": {
 "name": "Tie 58 Lestijärvi, Jykyri",
@@ -4715,7 +4715,7 @@
 "area_code": 297,
 "mun": "Lestijärvi",
 "prov": "Keski-Pohjanmaa",
-"t": 1791806438
+"t": 1796992877
 },
 "11007": {
 "name": "Tie 13 Veteli, Sikaharju",
@@ -4729,7 +4729,7 @@
 "area_code": 297,
 "mun": "Veteli",
 "prov": "Keski-Pohjanmaa",
-"t": 1791806438
+"t": 1796992877
 },
 "12001": {
 "name": "Tie 4 Oulu, Ouluntulli",
@@ -4743,7 +4743,7 @@
 "area_code": 347,
 "mun": "Oulu",
 "prov": "Pohjois-Pohjanmaa",
-"t": 1791806438
+"t": 1796992877
 },
 "12002": {
 "name": "Tie 8 Raahe, Pattijoki",
@@ -4757,7 +4757,7 @@
 "area_code": 348,
 "mun": "Raahe",
 "prov": "Pohjois-Pohjanmaa",
-"t": 1791806438
+"t": 1796992877
 },
 "12003": {
 "name": "Tie 4 Siikalatva, Pulkkila",
@@ -4771,7 +4771,7 @@
 "area_code": 322,
 "mun": "Siikalatva",
 "prov": "Pohjois-Pohjanmaa",
-"t": 1791806438
+"t": 1796992877
 },
 "12004": {
 "name": "Tie 4 Ii, Myllykangas",
@@ -4785,7 +4785,7 @@
 "area_code": 291,
 "mun": "Ii",
 "prov": "Pohjois-Pohjanmaa",
-"t": 1791806438
+"t": 1796992877
 },
 "12005": {
 "name": "Tie 20 Oulu, Arkala",
@@ -4799,7 +4799,7 @@
 "area_code": 347,
 "mun": "Oulu",
 "prov": "Pohjois-Pohjanmaa",
-"t": 1791806438
+"t": 1796992877
 },
 "12006": {
 "name": "Tie 20 Pudasjärvi, Pintamo",
@@ -4809,11 +4809,11 @@
 "sec": 24,
 "dist": 18,
 "cw": "ONE_CARRIAGEWAY",
-"area": "Pudasjärvi-Taivalkoski",
+"area": "Pudasjärvi- Taivalkoski",
 "area_code": 357,
 "mun": "Pudasjärvi",
 "prov": "Pohjois-Pohjanmaa",
-"t": 1791806438
+"t": 1796992877
 },
 "12007": {
 "name": "Tie 20 Kuusamo, Kuolio",
@@ -4827,7 +4827,7 @@
 "area_code": 330,
 "mun": "Kuusamo",
 "prov": "Pohjois-Pohjanmaa",
-"t": 1791806438
+"t": 1796992877
 },
 "12008": {
 "name": "Tie 5 Kuusamo, Kitka",
@@ -4841,7 +4841,7 @@
 "area_code": 330,
 "mun": "Kuusamo",
 "prov": "Pohjois-Pohjanmaa",
-"t": 1791806438
+"t": 1796992877
 },
 "12009": {
 "name": "Tie 88 Pyhäntä, Ahokylä",
@@ -4855,7 +4855,7 @@
 "area_code": 322,
 "mun": "Pyhäntä",
 "prov": "Pohjois-Pohjanmaa",
-"t": 1791806438
+"t": 1796992877
 },
 "12010": {
 "name": "Tie 22 Utajärvi, Sotkajärvi",
@@ -4869,7 +4869,7 @@
 "area_code": 347,
 "mun": "Utajärvi",
 "prov": "Pohjois-Pohjanmaa",
-"t": 1791806438
+"t": 1796992877
 },
 "12011": {
 "name": "Tie 78 Pudasjärvi, Kokkoky",
@@ -4879,11 +4879,11 @@
 "sec": 208,
 "dist": 5688,
 "cw": "ONE_CARRIAGEWAY",
-"area": "Pudasjärvi-Taivalkoski",
+"area": "Pudasjärvi- Taivalkoski",
 "area_code": 357,
 "mun": "Pudasjärvi",
 "prov": "Pohjois-Pohjanmaa",
-"t": 1791806438
+"t": 1796992877
 },
 "12013": {
 "name": "Tie 86 Siikajoki, Paavola",
@@ -4897,7 +4897,7 @@
 "area_code": 348,
 "mun": "Siikajoki",
 "prov": "Pohjois-Pohjanmaa",
-"t": 1791806438
+"t": 1796992877
 },
 "12014": {
 "name": "Tie 4 Tyrnävä, Temmes",
@@ -4911,7 +4911,7 @@
 "area_code": 347,
 "mun": "Tyrnävä",
 "prov": "Pohjois-Pohjanmaa",
-"t": 1791806438
+"t": 1796992877
 },
 "12015": {
 "name": "Tie 4 Ii, Olhava",
@@ -4925,7 +4925,7 @@
 "area_code": 291,
 "mun": "Ii",
 "prov": "Pohjois-Pohjanmaa",
-"t": 1791806438
+"t": 1796992877
 },
 "12016": {
 "name": "Tie 4 Kärsämäki",
@@ -4939,7 +4939,7 @@
 "area_code": 351,
 "mun": "Kärsämäki",
 "prov": "Pohjois-Pohjanmaa",
-"t": 1791806438
+"t": 1796992877
 },
 "12017": {
 "name": "Tie 8 Liminka, Lapinkangas",
@@ -4953,7 +4953,7 @@
 "area_code": 348,
 "mun": "Liminka",
 "prov": "Pohjois-Pohjanmaa",
-"t": 1791806438
+"t": 1796992877
 },
 "12019": {
 "name": "Tie 4 Oulu, Intiö",
@@ -4967,7 +4967,7 @@
 "area_code": 347,
 "mun": "Oulu",
 "prov": "Pohjois-Pohjanmaa",
-"t": 1791806438
+"t": 1796992877
 },
 "12020": {
 "name": "Tie 27 Haapajärvi, Oksava",
@@ -4981,7 +4981,7 @@
 "area_code": 351,
 "mun": "Haapajärvi",
 "prov": "Pohjois-Pohjanmaa",
-"t": 1791806438
+"t": 1796992877
 },
 "12022": {
 "name": "Tie 4 Liminka, Haaransilta",
@@ -4995,7 +4995,7 @@
 "area_code": 347,
 "mun": "Liminka",
 "prov": "Pohjois-Pohjanmaa",
-"t": 1791806438
+"t": 1796992877
 },
 "12025": {
 "name": "Tie 816 Hailuoto, Ojakylä",
@@ -5009,7 +5009,7 @@
 "area_code": 347,
 "mun": "Hailuoto",
 "prov": "Pohjois-Pohjanmaa",
-"t": 1791806438
+"t": 1796992877
 },
 "12026": {
 "name": "Tie 4 Oulu, Kontinkangas",
@@ -5023,7 +5023,7 @@
 "area_code": 347,
 "mun": "Oulu",
 "prov": "Pohjois-Pohjanmaa",
-"t": 1791806438
+"t": 1796992877
 },
 "12028": {
 "name": "Tie 5 Kuusamo, Petäjälampi",
@@ -5037,7 +5037,7 @@
 "area_code": 330,
 "mun": "Kuusamo",
 "prov": "Pohjois-Pohjanmaa",
-"t": 1791806438
+"t": 1796992877
 },
 "12029": {
 "name": "Tie 20 Oulu, Hönttämäki",
@@ -5051,7 +5051,7 @@
 "area_code": 347,
 "mun": "Oulu",
 "prov": "Pohjois-Pohjanmaa",
-"t": 1791806438
+"t": 1796992877
 },
 "12033": {
 "name": "Tie 22 Muhos, Kosulankylä",
@@ -5065,7 +5065,7 @@
 "area_code": 347,
 "mun": "Muhos",
 "prov": "Pohjois-Pohjanmaa",
-"t": 1791806438
+"t": 1796992877
 },
 "12035": {
 "name": "Tie 28 Kajaani, Kokkosuo",
@@ -5079,7 +5079,7 @@
 "area_code": 304,
 "mun": "Kajaani",
 "prov": "Kainuu",
-"t": 1791806438
+"t": 1796992877
 },
 "12036": {
 "name": "Tie 20 Taivalkoski",
@@ -5089,11 +5089,11 @@
 "sec": 31,
 "dist": 3223,
 "cw": "ONE_CARRIAGEWAY",
-"area": "Pudasjärvi-Taivalkoski",
+"area": "Pudasjärvi- Taivalkoski",
 "area_code": 357,
 "mun": "Taivalkoski",
 "prov": "Pohjois-Pohjanmaa",
-"t": 1791806438
+"t": 1796992877
 },
 "12038": {
 "name": "Tie 5 Kuusamo, Jokivaara",
@@ -5107,7 +5107,7 @@
 "area_code": 330,
 "mun": "Kuusamo",
 "prov": "Pohjois-Pohjanmaa",
-"t": 1791806438
+"t": 1796992877
 },
 "12049": {
 "name": "Tie 22 Oulu, Talonpojankangas",
@@ -5121,7 +5121,7 @@
 "area_code": 347,
 "mun": "Oulu",
 "prov": "Pohjois-Pohjanmaa",
-"t": 1791806438
+"t": 1796992877
 },
 "12050": {
 "name": "Tie 8 Pyhäjoki, Viirre",
@@ -5135,7 +5135,7 @@
 "area_code": 348,
 "mun": "Pyhäjoki",
 "prov": "Pohjois-Pohjanmaa",
-"t": 1791806438
+"t": 1796992877
 },
 "12053": {
 "name": "Tie 4 Liminka, Tupos",
@@ -5149,7 +5149,7 @@
 "area_code": 347,
 "mun": "Liminka",
 "prov": "Pohjois-Pohjanmaa",
-"t": 1791806438
+"t": 1796992877
 },
 "12055": {
 "name": "Tie 866 Kuusamo, raja",
@@ -5163,7 +5163,7 @@
 "area_code": 330,
 "mun": "Kuusamo",
 "prov": "Pohjois-Pohjanmaa",
-"t": 1791806438
+"t": 1796992877
 },
 "12057": {
 "name": "Tie 8690 Kuusamo, Vuotunki",
@@ -5177,7 +5177,7 @@
 "area_code": 330,
 "mun": "Kuusamo",
 "prov": "Pohjois-Pohjanmaa",
-"t": 1791806438
+"t": 1796992877
 },
 "12059": {
 "name": "Tie 4 Oulu, Intiö",
@@ -5191,7 +5191,7 @@
 "area_code": 347,
 "mun": "Oulu",
 "prov": "Pohjois-Pohjanmaa",
-"t": 1791806438
+"t": 1796992877
 },
 "12067": {
 "name": "Tie 4 Siikalatva, Hyttikoski",
@@ -5205,7 +5205,7 @@
 "area_code": 322,
 "mun": "Siikalatva",
 "prov": "Pohjois-Pohjanmaa",
-"t": 1791806438
+"t": 1796992877
 },
 "12069": {
 "name": "Tie 4 Oulu, Lintula",
@@ -5219,7 +5219,7 @@
 "area_code": 347,
 "mun": "Oulu",
 "prov": "Pohjois-Pohjanmaa",
-"t": 1791806438
+"t": 1796992877
 },
 "12076": {
 "name": "Tie 8 Siikajoki, Revonlahti",
@@ -5233,7 +5233,7 @@
 "area_code": 348,
 "mun": "Siikajoki",
 "prov": "Pohjois-Pohjanmaa",
-"t": 1791806438
+"t": 1796992877
 },
 "12082": {
 "name": "Tie 4 Oulu, Ritaharju",
@@ -5247,7 +5247,7 @@
 "area_code": 347,
 "mun": "Oulu",
 "prov": "Pohjois-Pohjanmaa",
-"t": 1791806438
+"t": 1796992877
 },
 "12083": {
 "name": "Tie 4 Oulu, Haukipudas",
@@ -5261,7 +5261,7 @@
 "area_code": 291,
 "mun": "Oulu",
 "prov": "Pohjois-Pohjanmaa",
-"t": 1791806438
+"t": 1796992877
 },
 "12089": {
 "name": "Tie 800 Siikalatva Kestilä",
@@ -5271,11 +5271,11 @@
 "sec": 12,
 "dist": 34,
 "cw": "ONE_CARRIAGEWAY",
-"area": "",
+"area": null,
 "area_code": null,
 "mun": "Siikalatva",
 "prov": "Pohjois-Pohjanmaa",
-"t": 1791806438
+"t": 1796992877
 },
 "12091": {
 "name": "Tie 92 Inari, Näätämö",
@@ -5289,7 +5289,7 @@
 "area_code": 298,
 "mun": "Inari",
 "prov": "Lappi",
-"t": 1791806438
+"t": 1796992877
 },
 "12092": {
 "name": "Tie 4 Inari, Uruvaara",
@@ -5303,7 +5303,7 @@
 "area_code": 298,
 "mun": "Inari",
 "prov": "Lappi",
-"t": 1791806438
+"t": 1796992877
 },
 "12093": {
 "name": "Tie 941 Ranua Saariharju",
@@ -5313,11 +5313,11 @@
 "sec": 7,
 "dist": 213,
 "cw": "ONE_CARRIAGEWAY",
-"area": "",
+"area": null,
 "area_code": null,
 "mun": "Ranua",
 "prov": "Pohjois-Pohjanmaa",
-"t": 1791806438
+"t": 1796992877
 },
 "12094": {
 "name": "Tie 816 Oulunsalo, Keinosaari",
@@ -5331,7 +5331,7 @@
 "area_code": null,
 "mun": "Oulu",
 "prov": "Pohjois-Pohjanmaa",
-"t": 1791806438
+"t": 1796992877
 },
 "12095": {
 "name": "Tie 816 Oulunsalo, Huikun_silta",
@@ -5345,12 +5345,12 @@
 "area_code": null,
 "mun": "Oulu",
 "prov": "Pohjois-Pohjanmaa",
-"t": 1791806438
+"t": 1796992877
 },
 "12097": {
 "name": "vt5 Kuusamo Rukajärvi IoT",
-"lon": 79.2517,
-"lat": 3.296461,
+"lon": 29.154747,
+"lat": 66.091661,
 "road": 5,
 "sec": 359,
 "dist": 6029,
@@ -5359,7 +5359,7 @@
 "area_code": null,
 "mun": "Kuusamo",
 "prov": "Pohjois-Pohjanmaa",
-"t": 1791806438
+"t": 1796992877
 },
 "13001": {
 "name": "Tie 6 Sotkamo, Korholanmäk",
@@ -5373,7 +5373,7 @@
 "area_code": 304,
 "mun": "Sotkamo",
 "prov": "Kainuu",
-"t": 1791806438
+"t": 1796992877
 },
 "13002": {
 "name": "Tie 5 Ristijärvi, Roukajoki",
@@ -5387,7 +5387,7 @@
 "area_code": 354,
 "mun": "Ristijärvi",
 "prov": "Kainuu",
-"t": 1791806438
+"t": 1796992877
 },
 "13003": {
 "name": "Tie 22 Vaala, Liminpuro",
@@ -5401,7 +5401,7 @@
 "area_code": 304,
 "mun": "Vaala",
 "prov": "Pohjois-Pohjanmaa",
-"t": 1791806438
+"t": 1796992877
 },
 "13004": {
 "name": "Tie 5 Suomussalmi, Palovaa",
@@ -5415,7 +5415,7 @@
 "area_code": 316,
 "mun": "Suomussalmi",
 "prov": "Kainuu",
-"t": 1791806438
+"t": 1796992877
 },
 "13005": {
 "name": "Tie 78 Puolanka, Paasikosk",
@@ -5429,7 +5429,7 @@
 "area_code": 354,
 "mun": "Puolanka",
 "prov": "Kainuu",
-"t": 1791806438
+"t": 1796992877
 },
 "13006": {
 "name": "Tie 76 Kuhmo, Tervasalmi",
@@ -5443,7 +5443,7 @@
 "area_code": 327,
 "mun": "Kuhmo",
 "prov": "Kainuu",
-"t": 1791806438
+"t": 1796992877
 },
 "13007": {
 "name": "Tie 5 Kajaani, Hatulanmäki",
@@ -5457,7 +5457,7 @@
 "area_code": 304,
 "mun": "Kajaani",
 "prov": "Kainuu",
-"t": 1791806438
+"t": 1796992877
 },
 "13009": {
 "name": "Tie 5 Kajaani, Mineraali",
@@ -5471,7 +5471,7 @@
 "area_code": 304,
 "mun": "Kajaani",
 "prov": "Kainuu",
-"t": 1791806438
+"t": 1796992877
 },
 "13010": {
 "name": "Tie 5 Suomussalmi, Raiskio",
@@ -5485,7 +5485,7 @@
 "area_code": 316,
 "mun": "Suomussalmi",
 "prov": "Kainuu",
-"t": 1791806438
+"t": 1796992877
 },
 "13011": {
 "name": "Tie 20 Pudasjärvi, Taipaleenharju",
@@ -5495,11 +5495,11 @@
 "sec": 14,
 "dist": 10590,
 "cw": "ONE_CARRIAGEWAY",
-"area": "Pudasjärvi-Taivalkoski",
+"area": "Pudasjärvi- Taivalkoski",
 "area_code": 357,
 "mun": "Pudasjärvi",
 "prov": "Pohjois-Pohjanmaa",
-"t": 1791806438
+"t": 1796992877
 },
 "13012": {
 "name": "Tie 89 Kuhmo, Kuusamonkylä",
@@ -5513,7 +5513,7 @@
 "area_code": 327,
 "mun": "Kuhmo",
 "prov": "Kainuu",
-"t": 1791806438
+"t": 1796992877
 },
 "13013": {
 "name": "Tie 5 Suomussalmi Pisto",
@@ -5527,7 +5527,7 @@
 "area_code": 316,
 "mun": "Suomussalmi",
 "prov": "Kainuu",
-"t": 1791806438
+"t": 1796992877
 },
 "13015": {
 "name": "Tie 5 Kajaani, Nuottijärvi",
@@ -5541,7 +5541,7 @@
 "area_code": 304,
 "mun": "Kajaani",
 "prov": "Kainuu",
-"t": 1791806438
+"t": 1796992877
 },
 "13017": {
 "name": "Tie 9110 Suomussalmi, Seikkala",
@@ -5555,7 +5555,7 @@
 "area_code": 354,
 "mun": "Suomussalmi",
 "prov": "Kainuu",
-"t": 1791806438
+"t": 1796992877
 },
 "13018": {
 "name": "Tie 5 Kajaani, Loikkala",
@@ -5569,7 +5569,7 @@
 "area_code": 304,
 "mun": "Kajaani",
 "prov": "Kainuu",
-"t": 1791806438
+"t": 1796992877
 },
 "13021": {
 "name": "Tie 843 Suomussalmi, Juntusranta",
@@ -5583,7 +5583,7 @@
 "area_code": 316,
 "mun": "Suomussalmi",
 "prov": "Kainuu",
-"t": 1791806438
+"t": 1796992877
 },
 "13022": {
 "name": "Tie 6 Sotkamo, Maanselkä",
@@ -5597,7 +5597,7 @@
 "area_code": 304,
 "mun": "Sotkamo",
 "prov": "Kainuu",
-"t": 1791806438
+"t": 1796992877
 },
 "14001": {
 "name": "Tie 921 Keminmaa, Kaakamo",
@@ -5611,7 +5611,7 @@
 "area_code": 311,
 "mun": "Keminmaa",
 "prov": "Lappi",
-"t": 1791806438
+"t": 1796992877
 },
 "14002": {
 "name": "Tie 4 Rovaniemi, Jaatila",
@@ -5625,7 +5625,7 @@
 "area_code": 311,
 "mun": "Rovaniemi",
 "prov": "Lappi",
-"t": 1791806438
+"t": 1796992877
 },
 "14003": {
 "name": "Tie 4 Inari, Saariselkä, Urupää",
@@ -5639,7 +5639,7 @@
 "area_code": 298,
 "mun": "Inari",
 "prov": "Lappi",
-"t": 1791806438
+"t": 1796992877
 },
 "14004": {
 "name": "Tie 4 Sodankylä, Vuojärvi",
@@ -5653,7 +5653,7 @@
 "area_code": 319,
 "mun": "Sodankylä",
 "prov": "Lappi",
-"t": 1791806438
+"t": 1796992877
 },
 "14005": {
 "name": "Tie 21 Ylitornio, Kattilakoski",
@@ -5667,7 +5667,7 @@
 "area_code": 352,
 "mun": "Ylitornio",
 "prov": "Lappi",
-"t": 1791806438
+"t": 1796992877
 },
 "14007": {
 "name": "Tie 4 Sodankylä, Porttipahta",
@@ -5681,7 +5681,7 @@
 "area_code": 298,
 "mun": "Sodankylä",
 "prov": "Lappi",
-"t": 1791806438
+"t": 1796992877
 },
 "14008": {
 "name": "Tie 4 Tervola, Paakkola",
@@ -5695,7 +5695,7 @@
 "area_code": 311,
 "mun": "Tervola",
 "prov": "Lappi",
-"t": 1791806438
+"t": 1796992877
 },
 "14010": {
 "name": "Tie 21 Tornio, Kukkola",
@@ -5709,7 +5709,7 @@
 "area_code": 311,
 "mun": "Tornio",
 "prov": "Lappi",
-"t": 1791806438
+"t": 1796992877
 },
 "14011": {
 "name": "Tie 21 Pello, Kivilaki",
@@ -5723,7 +5723,7 @@
 "area_code": 352,
 "mun": "Pello",
 "prov": "Lappi",
-"t": 1791806438
+"t": 1796992877
 },
 "14013": {
 "name": "Tie 82 Rovaniemi, Kalliosalmi",
@@ -5737,7 +5737,7 @@
 "area_code": 312,
 "mun": "Rovaniemi",
 "prov": "Lappi",
-"t": 1791806438
+"t": 1796992877
 },
 "14014": {
 "name": "Tie 83 Ylitornio, Raanujärvi",
@@ -5751,7 +5751,7 @@
 "area_code": 1435,
 "mun": "Ylitornio",
 "prov": "Lappi",
-"t": 1791806438
+"t": 1796992877
 },
 "14016": {
 "name": "Tie 4 Inari, Petsikko",
@@ -5765,7 +5765,7 @@
 "area_code": 298,
 "mun": "Inari",
 "prov": "Lappi",
-"t": 1791806438
+"t": 1796992877
 },
 "14017": {
 "name": "Tie 5 Pelkosenniemi, Kairala",
@@ -5779,7 +5779,7 @@
 "area_code": 319,
 "mun": "Pelkosenniemi",
 "prov": "Lappi",
-"t": 1791806438
+"t": 1796992877
 },
 "14018": {
 "name": "Tie 21 Muonio, Tapojärvi",
@@ -5793,7 +5793,7 @@
 "area_code": 317,
 "mun": "Muonio",
 "prov": "Lappi",
-"t": 1791806438
+"t": 1796992877
 },
 "14019": {
 "name": "Tie 21 Enontekiö, Saarikoski",
@@ -5807,7 +5807,7 @@
 "area_code": 317,
 "mun": "Enontekiö",
 "prov": "Lappi",
-"t": 1791806438
+"t": 1796992877
 },
 "14020": {
 "name": "Tie 4 Keminmaa, Isohaara",
@@ -5821,7 +5821,7 @@
 "area_code": 311,
 "mun": "Keminmaa",
 "prov": "Lappi",
-"t": 1791806438
+"t": 1796992877
 },
 "14021": {
 "name": "Tie 29 Tornio, Luukkaankangas",
@@ -5835,7 +5835,7 @@
 "area_code": 311,
 "mun": "Tornio",
 "prov": "Lappi",
-"t": 1791806438
+"t": 1796992877
 },
 "14023": {
 "name": "Tie 29 Tornio, Kyläjoki",
@@ -5849,7 +5849,7 @@
 "area_code": 311,
 "mun": "Tornio",
 "prov": "Lappi",
-"t": 1791806438
+"t": 1796992877
 },
 "14026": {
 "name": "Tie 863 Posio, Sirniö",
@@ -5859,11 +5859,11 @@
 "sec": 9,
 "dist": 2481,
 "cw": "ONE_CARRIAGEWAY",
-"area": "Pudasjärvi-Taivalkoski",
+"area": "Pudasjärvi- Taivalkoski",
 "area_code": 357,
 "mun": "Posio",
 "prov": "Lappi",
-"t": 1791806438
+"t": 1796992877
 },
 "14027": {
 "name": "Tie 970 Utsjoki, Nuorgam",
@@ -5877,7 +5877,7 @@
 "area_code": 298,
 "mun": "Utsjoki",
 "prov": "Lappi",
-"t": 1791806438
+"t": 1796992877
 },
 "14028": {
 "name": "Tie 9401 Ylläs, maisematie",
@@ -5891,7 +5891,7 @@
 "area_code": 317,
 "mun": "Kolari",
 "prov": "Lappi",
-"t": 1791806438
+"t": 1796992877
 },
 "14030": {
 "name": "Tie 5 Kemijärvi, Suomu",
@@ -5905,7 +5905,7 @@
 "area_code": 312,
 "mun": "Kemijärvi",
 "prov": "Lappi",
-"t": 1791806438
+"t": 1796992877
 },
 "14034": {
 "name": "Tie 4, Rovaniemi, Revontuli",
@@ -5919,7 +5919,7 @@
 "area_code": 280,
 "mun": "Rovaniemi",
 "prov": "Lappi",
-"t": 1791806438
+"t": 1796992877
 },
 "14036": {
 "name": "Tie 4 Kemi, Ristikangas",
@@ -5933,7 +5933,7 @@
 "area_code": 311,
 "mun": "Kemi",
 "prov": "Lappi",
-"t": 1791806438
+"t": 1796992877
 },
 "14039": {
 "name": "Tie 4 Kemi, Siikalahti",
@@ -5947,7 +5947,7 @@
 "area_code": 311,
 "mun": "Kemi",
 "prov": "Lappi",
-"t": 1791806438
+"t": 1796992877
 },
 "14042": {
 "name": "Tie 21 Enontekiö, Palojoensuu",
@@ -5961,7 +5961,7 @@
 "area_code": 317,
 "mun": "Enontekiö",
 "prov": "Lappi",
-"t": 1791806438
+"t": 1796992877
 },
 "14043": {
 "name": "Tie 962, Pelkosenniemi, Py",
@@ -5975,7 +5975,7 @@
 "area_code": 312,
 "mun": "Pelkosenniemi",
 "prov": "Lappi",
-"t": 1791806438
+"t": 1796992877
 },
 "14046": {
 "name": "Tie 78 Ranua, Portimo",
@@ -5989,7 +5989,7 @@
 "area_code": 337,
 "mun": "Ranua",
 "prov": "Lappi",
-"t": 1791806438
+"t": 1796992877
 },
 "14047": {
 "name": "Tie 21 Muonio Pahtonen",
@@ -6003,7 +6003,7 @@
 "area_code": 317,
 "mun": "Muonio",
 "prov": "Lappi",
-"t": 1791806438
+"t": 1796992877
 },
 "14049": {
 "name": "Tie 21 Muonio",
@@ -6017,7 +6017,7 @@
 "area_code": 317,
 "mun": "Muonio",
 "prov": "Lappi",
-"t": 1791806438
+"t": 1796992877
 },
 "14051": {
 "name": "Tie 21 Muonio, testiasema auringon säteilymittauksiin",
@@ -6031,7 +6031,7 @@
 "area_code": 317,
 "mun": "Muonio",
 "prov": "Lappi",
-"t": 1791806438
+"t": 1796992877
 },
 "14054": {
 "name": "Tie 21 Enontekiö, Kilpisjärvi",
@@ -6045,7 +6045,7 @@
 "area_code": 317,
 "mun": "Enontekiö",
 "prov": "Lappi",
-"t": 1791806438
+"t": 1796992877
 },
 "14055": {
 "name": "Tie 81 Posio, Mourusalmi",
@@ -6059,7 +6059,7 @@
 "area_code": 312,
 "mun": "Posio",
 "prov": "Lappi",
-"t": 1791806438
+"t": 1796992877
 },
 "14056": {
 "name": "Tie 21 Enontekiö, Ropinsalmi",
@@ -6073,7 +6073,7 @@
 "area_code": 317,
 "mun": "Enontekiö",
 "prov": "Lappi",
-"t": 1791806438
+"t": 1796992877
 },
 "14057": {
 "name": "Tie 21 Enontekiö, Kelottijärvi",
@@ -6087,7 +6087,7 @@
 "area_code": 317,
 "mun": "Enontekiö",
 "prov": "Lappi",
-"t": 1791806438
+"t": 1796992877
 },
 "14059": {
 "name": "Tie 21 Enontekiö, Hietajoki",
@@ -6101,7 +6101,7 @@
 "area_code": 317,
 "mun": "Enontekiö",
 "prov": "Lappi",
-"t": 1791806438
+"t": 1796992877
 },
 "14061": {
 "name": "Tie 965 Salla, Kotala",
@@ -6115,7 +6115,7 @@
 "area_code": 312,
 "mun": "Salla",
 "prov": "Lappi",
-"t": 1791806438
+"t": 1796992877
 },
 "14063": {
 "name": "Tie 79 Kittilä, Lohiniva",
@@ -6129,7 +6129,7 @@
 "area_code": 317,
 "mun": "Kittilä",
 "prov": "Lappi",
-"t": 1791806438
+"t": 1796992877
 },
 "14064": {
 "name": "Tie 4, Simo, Simoniemi",
@@ -6143,7 +6143,7 @@
 "area_code": 311,
 "mun": "Simo",
 "prov": "Lappi",
-"t": 1791806438
+"t": 1796992877
 },
 "14066": {
 "name": "Tie 79 Rovaniemi, Patokoski",
@@ -6157,7 +6157,7 @@
 "area_code": 1435,
 "mun": "Rovaniemi",
 "prov": "Lappi",
-"t": 1791806438
+"t": 1796992877
 },
 "14068": {
 "name": "Tie 4 Rovaniemi, Santa Claus",
@@ -6171,7 +6171,7 @@
 "area_code": 280,
 "mun": "Rovaniemi",
 "prov": "Lappi",
-"t": 1791806438
+"t": 1796992877
 },
 "14069": {
 "name": "Tie 924 Simo, Sankala",
@@ -6181,11 +6181,11 @@
 "sec": 7,
 "dist": 218,
 "cw": "DUAL_CARRIAGEWAY_RIGHT_IN_INCREASING_DIRECTION",
-"area": "",
+"area": null,
 "area_code": null,
 "mun": "Simo",
 "prov": "Lappi",
-"t": 1791806438
+"t": 1796992877
 },
 "14070": {
 "name": "Tie 80 Kittilä, Tepsa",
@@ -6199,7 +6199,7 @@
 "area_code": 319,
 "mun": "Kittilä",
 "prov": "Lappi",
-"t": 1791806438
+"t": 1796992877
 },
 "14072": {
 "name": "Tie 81 Rovaniemi, Juotasniemi",
@@ -6213,7 +6213,7 @@
 "area_code": 280,
 "mun": "Rovaniemi",
 "prov": "Lappi",
-"t": 1791806438
+"t": 1796992877
 },
 "15003": {
 "name": "TEST_TSA_3",
@@ -6227,7 +6227,7 @@
 "area_code": 347,
 "mun": "Oulu",
 "prov": "Pohjois-Pohjanmaa",
-"t": 1791806438
+"t": 1796992877
 },
 "15004": {
 "name": "Tie 78 Puolanka Leipivaara Testi Lumenmittaus",
@@ -6241,7 +6241,7 @@
 "area_code": 354,
 "mun": "Puolanka",
 "prov": "Pohjois-Pohjanmaa",
-"t": 1791806438
+"t": 1796992877
 },
 "15006": {
 "name": "Tie 970 Utsjoki, Nuvvus, Testi Lumenmittaus",
@@ -6251,11 +6251,11 @@
 "sec": 7,
 "dist": 9287,
 "cw": "ONE_CARRIAGEWAY",
-"area": "",
+"area": null,
 "area_code": null,
 "mun": "Utsjoki",
 "prov": "Lappi",
-"t": 1791806438
+"t": 1796992877
 },
 "15007": {
 "name": "Tie 91_Inari_Raja-Jooseppi_L",
@@ -6265,11 +6265,11 @@
 "sec": 7,
 "dist": 7140,
 "cw": "ONE_CARRIAGEWAY",
-"area": "",
+"area": null,
 "area_code": null,
 "mun": "Inari",
 "prov": "Lappi",
-"t": 1791806438
+"t": 1796992877
 },
 "15008": {
 "name": "Tie 9671 Savukoski, Tulppio, Testi_Lumenmittaus",
@@ -6279,11 +6279,11 @@
 "sec": 14,
 "dist": 54,
 "cw": "ONE_CARRIAGEWAY",
-"area": "",
+"area": null,
 "area_code": null,
 "mun": "Savukoski",
 "prov": "Lappi",
-"t": 1791806438
+"t": 1796992877
 },
 "15009": {
 "name": "Tie 9111 Kuhmo, Saunajärvi, Testi Lumenmittaus",
@@ -6293,11 +6293,11 @@
 "sec": 2,
 "dist": 9736,
 "cw": "ONE_CARRIAGEWAY",
-"area": "",
+"area": null,
 "area_code": null,
 "mun": "Kuhmo",
 "prov": "Kainuu",
-"t": 1791806438
+"t": 1796992877
 },
 "15010": {
 "name": "Tie 833 Oulu Vesala, Testi Lumenmittaus",
