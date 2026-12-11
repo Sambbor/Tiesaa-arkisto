@@ -6307,11 +6307,11 @@
 "sec": 4,
 "dist": 9575,
 "cw": "ONE_CARRIAGEWAY",
-"area": "",
+"area": null,
 "area_code": null,
 "mun": "Oulu",
 "prov": "Pohjois-Pohjanmaa",
-"t": 1791809143
+"t": 1796994676
 },
 "15011": {
 "name": "TEST_TSA_1",
@@ -6321,11 +6321,11 @@
 "sec": 10,
 "dist": 1325,
 "cw": "ONE_CARRIAGEWAY",
-"area": "",
+"area": null,
 "area_code": null,
 "mun": "Oulu",
 "prov": "Pohjois-Pohjanmaa",
-"t": 1791809143
+"t": 1796994676
 },
 "15038": {
 "name": "Tie 140 Mäntsälä IoT",
@@ -6335,11 +6335,11 @@
 "sec": 13,
 "dist": 24,
 "cw": "ONE_CARRIAGEWAY",
-"area": "",
+"area": null,
 "area_code": null,
 "mun": "Mäntsälä",
 "prov": "Uusimaa",
-"t": 1791809143
+"t": 1796994676
 },
 "16001": {
 "name": "Tie 1 Salo, Lakiamäki",
@@ -6349,11 +6349,11 @@
 "sec": 21,
 "dist": 5135,
 "cw": "DUAL_CARRIAGEWAY_RIGHT_IN_INCREASING_DIRECTION",
-"area": "",
+"area": "E18 Muurla-Lohja",
 "area_code": 282,
 "mun": "Salo",
 "prov": "Varsinais-Suomi",
-"t": 1791809143
+"t": 1796994676
 },
 "16002": {
 "name": "Tie 1 Salo, Lakiamäki",
@@ -6367,7 +6367,7 @@
 "area_code": 282,
 "mun": "Salo",
 "prov": "Varsinais-Suomi",
-"t": 1791809143
+"t": 1796994676
 },
 "16003": {
 "name": "Tie 1 Salo, Kruusila",
@@ -6381,7 +6381,7 @@
 "area_code": 282,
 "mun": "Salo",
 "prov": "Varsinais-Suomi",
-"t": 1791809143
+"t": 1796994676
 },
 "16004": {
 "name": "Tie 1 Salo, Kruusila",
@@ -6395,7 +6395,7 @@
 "area_code": 282,
 "mun": "Salo",
 "prov": "Varsinais-Suomi",
-"t": 1791809143
+"t": 1796994676
 },
 "16005": {
 "name": "Tie 1 Salo, Suomusjärvi",
@@ -6405,11 +6405,11 @@
 "sec": 20,
 "dist": 767,
 "cw": "DUAL_CARRIAGEWAY_RIGHT_IN_INCREASING_DIRECTION",
-"area": "",
+"area": "E18 Muurla-Lohja",
 "area_code": 282,
 "mun": "Salo",
 "prov": "Varsinais-Suomi",
-"t": 1791809143
+"t": 1796994676
 },
 "16006": {
 "name": "Tie 1 Salo, Suomusjärvi",
@@ -6419,11 +6419,11 @@
 "sec": 20,
 "dist": 768,
 "cw": "DUAL_CARRIAGEWAY_RIGHT_IN_INCREASING_DIRECTION",
-"area": "",
+"area": "E18 Muurla-Lohja",
 "area_code": 282,
 "mun": "Salo",
 "prov": "Varsinais-Suomi",
-"t": 1791809143
+"t": 1796994676
 },
 "16007": {
 "name": "Tie 1 Salo, Lahnajärvi",
@@ -6437,7 +6437,7 @@
 "area_code": 282,
 "mun": "Salo",
 "prov": "Varsinais-Suomi",
-"t": 1791809143
+"t": 1796994676
 },
 "16008": {
 "name": "Tie 1 Salo, Lahnajärvi",
@@ -6447,11 +6447,11 @@
 "sec": 17,
 "dist": 2206,
 "cw": "DUAL_CARRIAGEWAY_LEFT_IN_INCREASING_DIRECTION",
-"area": "",
+"area": "E18 Muurla-Lohja",
 "area_code": 282,
 "mun": "Salo",
 "prov": "Varsinais-Suomi",
-"t": 1791809143
+"t": 1796994676
 },
 "16009": {
 "name": "Tie 1 Lohja, Pitkämäki",
@@ -6461,11 +6461,11 @@
 "sec": 14,
 "dist": 3025,
 "cw": "DUAL_CARRIAGEWAY_LEFT_IN_INCREASING_DIRECTION",
-"area": "",
+"area": "E18 Muurla-Lohja",
 "area_code": 282,
 "mun": "Lohja",
 "prov": "Uusimaa",
-"t": 1791809143
+"t": 1796994676
 },
 "16010": {
 "name": "Tie 1 Lohja, Pitkämäki",
@@ -6475,11 +6475,11 @@
 "sec": 14,
 "dist": 3026,
 "cw": "DUAL_CARRIAGEWAY_LEFT_IN_INCREASING_DIRECTION",
-"area": "",
+"area": "E18 Muurla-Lohja",
 "area_code": 282,
 "mun": "Lohja",
 "prov": "Uusimaa",
-"t": 1791809143
+"t": 1796994676
 },
 "16011": {
 "name": "Tie 1 Lohja, Karnainen",
@@ -6493,7 +6493,7 @@
 "area_code": 282,
 "mun": "Lohja",
 "prov": "Uusimaa",
-"t": 1791809143
+"t": 1796994676
 },
 "16012": {
 "name": "Tie 1 Lohja, Karnainen",
@@ -6507,7 +6507,7 @@
 "area_code": 282,
 "mun": "Lohja",
 "prov": "Uusimaa",
-"t": 1791809143
+"t": 1796994676
 },
 "16013": {
 "name": "Tie 1 Karnainen",
@@ -6517,11 +6517,11 @@
 "sec": 13,
 "dist": 4248,
 "cw": "DUAL_CARRIAGEWAY_RIGHT_IN_INCREASING_DIRECTION",
-"area": "",
+"area": null,
 "area_code": null,
 "mun": "Lohja",
 "prov": "Uusimaa",
-"t": 1791809143
+"t": 1796994676
 },
 "18006": {
 "name": "Tie 4 Sodankylä, Petäjämaa",
@@ -6535,7 +6535,7 @@
 "area_code": 319,
 "mun": "Sodankylä",
 "prov": "Lappi",
-"t": 1791809143
+"t": 1796994676
 },
 "19906": {
 "name": "Ivalon lentoasema LA04",
@@ -6545,11 +6545,11 @@
 "sec": 20,
 "dist": 1,
 "cw": "ONE_CARRIAGEWAY",
-"area": "",
+"area": null,
 "area_code": null,
 "mun": "Inari",
 "prov": "Finavia lentokentät",
-"t": 1791809143
+"t": 1796994676
 },
 "19907": {
 "name": "Ivalon lentoasema LA22",
@@ -6559,11 +6559,11 @@
 "sec": 20,
 "dist": 2,
 "cw": "ONE_CARRIAGEWAY",
-"area": "",
+"area": null,
 "area_code": null,
 "mun": "Inari",
 "prov": "Finavia lentokentät",
-"t": 1791809143
+"t": 1796994676
 },
 "19908": {
 "name": "Joensuun lentoasema LA10",
@@ -6573,11 +6573,11 @@
 "sec": 9,
 "dist": 2,
 "cw": "ONE_CARRIAGEWAY",
-"area": "",
+"area": null,
 "area_code": null,
 "mun": "Joensuu",
 "prov": "Finavia lentokentät",
-"t": 1791809143
+"t": 1796994676
 },
 "19909": {
 "name": "Joensuun lentoasema LA28",
@@ -6587,11 +6587,11 @@
 "sec": 9,
 "dist": 1,
 "cw": "ONE_CARRIAGEWAY",
-"area": "",
+"area": null,
 "area_code": null,
 "mun": "Joensuu",
 "prov": "Finavia lentokentät",
-"t": 1791809143
+"t": 1796994676
 },
 "19910": {
 "name": "Jyväskylän lentoasema LA12",
@@ -6601,11 +6601,11 @@
 "sec": 8,
 "dist": 3,
 "cw": "ONE_CARRIAGEWAY",
-"area": "",
+"area": null,
 "area_code": null,
 "mun": "Jyväskylä",
 "prov": "Finavia lentokentät",
-"t": 1791809143
+"t": 1796994676
 },
 "19911": {
 "name": "Jyväskylän lentoasema LA30",
@@ -6615,11 +6615,11 @@
 "sec": 8,
 "dist": 1,
 "cw": "ONE_CARRIAGEWAY",
-"area": "",
+"area": null,
 "area_code": null,
 "mun": "Jyväskylä",
 "prov": "Finavia lentokentät",
-"t": 1791809143
+"t": 1796994676
 },
 "19912": {
 "name": "Jyväskylän lentoasema LAMID",
@@ -6629,11 +6629,11 @@
 "sec": 8,
 "dist": 2,
 "cw": "ONE_CARRIAGEWAY",
-"area": "",
+"area": null,
 "area_code": null,
 "mun": "Jyväskylä",
 "prov": "Finavia lentokentät",
-"t": 1791809143
+"t": 1796994676
 },
 "19913": {
 "name": "Kemin lentoasema LA18",
@@ -6643,11 +6643,11 @@
 "sec": 16,
 "dist": 2,
 "cw": "ONE_CARRIAGEWAY",
-"area": "",
+"area": null,
 "area_code": null,
 "mun": "Kemi",
 "prov": "Finavia lentokentät",
-"t": 1791809143
+"t": 1796994676
 },
 "19914": {
 "name": "Kemin lentoasema LA36",
@@ -6657,11 +6657,11 @@
 "sec": 16,
 "dist": 1,
 "cw": "ONE_CARRIAGEWAY",
-"area": "",
+"area": null,
 "area_code": null,
 "mun": "Kemi",
 "prov": "Finavia lentokentät",
-"t": 1791809143
+"t": 1796994676
 },
 "19915": {
 "name": "Kajaani lentoasema LA07",
@@ -6671,11 +6671,11 @@
 "sec": 14,
 "dist": 1,
 "cw": "ONE_CARRIAGEWAY",
-"area": "",
+"area": null,
 "area_code": null,
 "mun": "Kajaani",
 "prov": "Finavia lentokentät",
-"t": 1791809143
+"t": 1796994676
 },
 "19916": {
 "name": "Kajaani lentoasema LA25",
@@ -6685,11 +6685,11 @@
 "sec": 14,
 "dist": 2,
 "cw": "ONE_CARRIAGEWAY",
-"area": "",
+"area": null,
 "area_code": null,
 "mun": "Kajaani",
 "prov": "Finavia lentokentät",
-"t": 1791809143
+"t": 1796994676
 },
 "19917": {
 "name": "Kokkola-Pietarsaari lentoasema LA01",
@@ -6699,11 +6699,11 @@
 "sec": 13,
 "dist": 1,
 "cw": "ONE_CARRIAGEWAY",
-"area": "",
+"area": null,
 "area_code": null,
 "mun": "Kruunupyy",
 "prov": "Finavia lentokentät",
-"t": 1791809143
+"t": 1796994676
 },
 "19918": {
 "name": "Kokkola-Pietarsaari lentoasema LA19",
@@ -6713,11 +6713,11 @@
 "sec": 13,
 "dist": 2,
 "cw": "ONE_CARRIAGEWAY",
-"area": "",
+"area": null,
 "area_code": null,
 "mun": "Kruunupyy",
 "prov": "Finavia lentokentät",
-"t": 1791809143
+"t": 1796994676
 },
 "19919": {
 "name": "Kuusamo lentoasema LA12",
@@ -6727,11 +6727,11 @@
 "sec": 17,
 "dist": 2,
 "cw": "ONE_CARRIAGEWAY",
-"area": "",
+"area": null,
 "area_code": null,
 "mun": "Kuusamo",
 "prov": "Finavia lentokentät",
-"t": 1791809143
+"t": 1796994676
 },
 "19920": {
 "name": "Kuusamo lentoasema LA30",
@@ -6741,11 +6741,11 @@
 "sec": 17,
 "dist": 1,
 "cw": "ONE_CARRIAGEWAY",
-"area": "",
+"area": null,
 "area_code": null,
 "mun": "Kuusamo",
 "prov": "Finavia lentokentät",
-"t": 1791809143
+"t": 1796994676
 },
 "19921": {
 "name": "Kuopio_ letoasema LA15",
@@ -6755,11 +6755,11 @@
 "sec": 10,
 "dist": 3,
 "cw": "ONE_CARRIAGEWAY",
-"area": "",
+"area": null,
 "area_code": null,
 "mun": "Kuopio",
 "prov": "Finavia lentokentät",
-"t": 1791809143
+"t": 1796994676
 },
 "19922": {
 "name": "Kuopio_ letoasema LA33",
@@ -6769,11 +6769,11 @@
 "sec": 10,
 "dist": 1,
 "cw": "ONE_CARRIAGEWAY",
-"area": "",
+"area": null,
 "area_code": null,
 "mun": "Kuopio",
 "prov": "Finavia lentokentät",
-"t": 1791809143
+"t": 1796994676
 },
 "19923": {
 "name": "Kuopio_ letoasema LAMID",
@@ -6783,11 +6783,11 @@
 "sec": 10,
 "dist": 2,
 "cw": "ONE_CARRIAGEWAY",
-"area": "",
+"area": null,
 "area_code": null,
 "mun": "Kuopio",
 "prov": "Finavia lentokentät",
-"t": 1791809143
+"t": 1796994676
 },
 "19926": {
 "name": "Maarianhamina lentoasema LA03",
@@ -6797,11 +6797,11 @@
 "sec": 1,
 "dist": 1,
 "cw": "ONE_CARRIAGEWAY",
-"area": "",
+"area": null,
 "area_code": null,
 "mun": "Maarianhamina",
 "prov": "Finavia lentokentät",
-"t": 1791809143
+"t": 1796994676
 },
 "19927": {
 "name": "Maarianhamina lentoasema LA21",
@@ -6811,11 +6811,11 @@
 "sec": 1,
 "dist": 2,
 "cw": "ONE_CARRIAGEWAY",
-"area": "",
+"area": null,
 "area_code": null,
 "mun": "Maarianhamina",
 "prov": "Finavia lentokentät",
-"t": 1791809143
+"t": 1796994676
 },
 "19928": {
 "name": "Oulu lentoasema LA12_B",
@@ -6825,11 +6825,11 @@
 "sec": 15,
 "dist": 3,
 "cw": "ONE_CARRIAGEWAY",
-"area": "",
+"area": null,
 "area_code": null,
 "mun": "Oulu",
 "prov": "Finavia lentokentät",
-"t": 1791809143
+"t": 1796994676
 },
 "19929": {
 "name": "Oulu lentoasema LA30_B",
@@ -6839,11 +6839,11 @@
 "sec": 15,
 "dist": 1,
 "cw": "ONE_CARRIAGEWAY",
-"area": "",
+"area": null,
 "area_code": null,
 "mun": "Oulu",
 "prov": "Finavia lentokentät",
-"t": 1791809143
+"t": 1796994676
 },
 "19930": {
 "name": "Oulu lentoasema LAMID_B",
@@ -6853,11 +6853,11 @@
 "sec": 15,
 "dist": 2,
 "cw": "ONE_CARRIAGEWAY",
-"area": "",
+"area": null,
 "area_code": null,
 "mun": "Oulu",
 "prov": "Finavia lentokentät",
-"t": 1791809143
+"t": 1796994676
 },
 "19931": {
 "name": "Pori lentoasema LA12",
@@ -6867,11 +6867,11 @@
 "sec": 6,
 "dist": 2,
 "cw": "ONE_CARRIAGEWAY",
-"area": "",
+"area": null,
 "area_code": null,
 "mun": "Pori",
 "prov": "Finavia lentokentät",
-"t": 1791809143
+"t": 1796994676
 },
 "19932": {
 "name": "Pori lentoasema LA30",
@@ -6881,11 +6881,11 @@
 "sec": 6,
 "dist": 1,
 "cw": "ONE_CARRIAGEWAY",
-"area": "",
+"area": null,
 "area_code": null,
 "mun": "Pori",
 "prov": "Finavia lentokentät",
-"t": 1791809143
+"t": 1796994676
 },
 "19933": {
 "name": "Rovaniemi_LA03_B",
@@ -6895,11 +6895,11 @@
 "sec": 18,
 "dist": 1,
 "cw": "ONE_CARRIAGEWAY",
-"area": "",
+"area": null,
 "area_code": null,
 "mun": "Rovaniemi",
 "prov": "Finavia lentokentät",
-"t": 1791809143
+"t": 1796994676
 },
 "19934": {
 "name": "Rovaniemi_LA21_B",
@@ -6909,11 +6909,11 @@
 "sec": 18,
 "dist": 2,
 "cw": "ONE_CARRIAGEWAY",
-"area": "",
+"area": null,
 "area_code": null,
 "mun": "Rovaniemi",
 "prov": "Finavia lentokentät",
-"t": 1791809143
+"t": 1796994676
 },
 "19935": {
 "name": "Rovaniemi_LAMID_B",
@@ -6923,11 +6923,11 @@
 "sec": 18,
 "dist": 3,
 "cw": "ONE_CARRIAGEWAY",
-"area": "",
+"area": null,
 "area_code": null,
 "mun": "Rovaniemi",
 "prov": "Finavia lentokentät",
-"t": 1791809143
+"t": 1796994676
 },
 "19936": {
 "name": "Tre_Pirkkalan lentoasema LA06",
@@ -6937,11 +6937,11 @@
 "sec": 5,
 "dist": 1,
 "cw": "ONE_CARRIAGEWAY",
-"area": "",
+"area": null,
 "area_code": null,
 "mun": "Pirkkala",
 "prov": "Finavia lentokentät",
-"t": 1791809143
+"t": 1796994676
 },
 "19937": {
 "name": "Tre_Pirkkalan lentoasema LA24",
@@ -6951,11 +6951,11 @@
 "sec": 5,
 "dist": 3,
 "cw": "ONE_CARRIAGEWAY",
-"area": "",
+"area": null,
 "area_code": null,
 "mun": "Pirkkala",
 "prov": "Finavia lentokentät",
-"t": 1791809143
+"t": 1796994676
 },
 "19938": {
 "name": "Tre_Pirkkalan lentoasema LAMID",
@@ -6965,11 +6965,11 @@
 "sec": 5,
 "dist": 2,
 "cw": "ONE_CARRIAGEWAY",
-"area": "",
+"area": null,
 "area_code": null,
 "mun": "Pirkkala",
 "prov": "Finavia lentokentät",
-"t": 1791809143
+"t": 1796994676
 },
 "19939": {
 "name": "Turku lentoasema LA08",
@@ -6979,11 +6979,11 @@
 "sec": 3,
 "dist": 1,
 "cw": "DUAL_CARRIAGEWAY_RIGHT_IN_INCREASING_DIRECTION",
-"area": "",
+"area": null,
 "area_code": null,
 "mun": "Turku",
 "prov": "Finavia lentokentät",
-"t": 1791809143
+"t": 1796994676
 },
 "19940": {
 "name": "Turku lentoasema LA26",
@@ -6993,11 +6993,11 @@
 "sec": 3,
 "dist": 3,
 "cw": "DUAL_CARRIAGEWAY_RIGHT_IN_INCREASING_DIRECTION",
-"area": "",
+"area": null,
 "area_code": null,
 "mun": "Turku",
 "prov": "Finavia lentokentät",
-"t": 1791809143
+"t": 1796994676
 },
 "19941": {
 "name": "Turku lentoasema LAMID",
@@ -7007,11 +7007,11 @@
 "sec": 3,
 "dist": 2,
 "cw": "DUAL_CARRIAGEWAY_RIGHT_IN_INCREASING_DIRECTION",
-"area": "",
+"area": null,
 "area_code": null,
 "mun": "Turku",
 "prov": "Finavia lentokentät",
-"t": 1791809143
+"t": 1796994676
 },
 "19942": {
 "name": "Vaasa lentoasema LA16",
@@ -7021,11 +7021,11 @@
 "sec": 11,
 "dist": 3,
 "cw": "DUAL_CARRIAGEWAY_RIGHT_IN_INCREASING_DIRECTION",
-"area": "",
+"area": null,
 "area_code": null,
 "mun": "Vaasa",
 "prov": "Finavia lentokentät",
-"t": 1791809143
+"t": 1796994676
 },
 "19943": {
 "name": "Vaasa lentoasema LA34",
@@ -7035,11 +7035,11 @@
 "sec": 11,
 "dist": 1,
 "cw": "DUAL_CARRIAGEWAY_RIGHT_IN_INCREASING_DIRECTION",
-"area": "",
+"area": null,
 "area_code": null,
 "mun": "Vaasa",
 "prov": "Finavia lentokentät",
-"t": 1791809143
+"t": 1796994676
 },
 "19944": {
 "name": "Vaasa lentoasema LAMID",
@@ -7049,11 +7049,11 @@
 "sec": 11,
 "dist": 2,
 "cw": "DUAL_CARRIAGEWAY_RIGHT_IN_INCREASING_DIRECTION",
-"area": "",
+"area": null,
 "area_code": null,
 "mun": "Vaasa",
 "prov": "Finavia lentokentät",
-"t": 1791809143
+"t": 1796994676
 },
 "19945": {
 "name": "Kittilä_LA16",
@@ -7062,12 +7062,12 @@
 "road": 99999,
 "sec": 19,
 "dist": 2,
-"cw": null,
-"area": "",
+"cw": "ONE_CARRIAGEWAY",
+"area": null,
 "area_code": null,
-"mun": "",
+"mun": "Kittilä",
 "prov": "Finavia lentokentät",
-"t": 1791809143
+"t": 1796994676
 },
 "19946": {
 "name": "Kittilä_LA34",
@@ -7076,12 +7076,12 @@
 "road": 99999,
 "sec": 19,
 "dist": 1,
-"cw": null,
-"area": "",
+"cw": "ONE_CARRIAGEWAY",
+"area": null,
 "area_code": null,
-"mun": "",
+"mun": "Kittilä",
 "prov": "Finavia lentokentät",
-"t": 1791809143
+"t": 1796994676
 },
 "19947": {
 "name": "Savonlinna_LA12",
@@ -7090,12 +7090,12 @@
 "road": 99999,
 "sec": 7,
 "dist": 2,
-"cw": null,
-"area": "",
+"cw": "ONE_CARRIAGEWAY",
+"area": null,
 "area_code": null,
-"mun": "",
+"mun": "Savonlinna",
 "prov": "Finavia lentokentät",
-"t": 1791809143
+"t": 1796994676
 },
 "19948": {
 "name": "Savonlinna_LA30",
@@ -7104,12 +7104,12 @@
 "road": 99999,
 "sec": 7,
 "dist": 1,
-"cw": null,
-"area": "",
+"cw": "ONE_CARRIAGEWAY",
+"area": null,
 "area_code": null,
-"mun": "",
+"mun": "Savonlinna",
 "prov": "Finavia lentokentät",
-"t": 1791809143
+"t": 1796994676
 },
 "19956": {
 "name": "Helsinki-Vantaa lentoasema",
@@ -7119,11 +7119,11 @@
 "sec": 2,
 "dist": 1,
 "cw": "ONE_CARRIAGEWAY",
-"area": "",
+"area": null,
 "area_code": null,
 "mun": "Vantaa",
 "prov": "Finavia lentokentät",
-"t": 1791809143
+"t": 1796994676
 },
 "19957": {
 "name": "Helsinki-Vantaa lentoasema",
@@ -7133,11 +7133,11 @@
 "sec": 2,
 "dist": 2,
 "cw": "ONE_CARRIAGEWAY",
-"area": "",
+"area": null,
 "area_code": null,
 "mun": "Vantaa",
 "prov": "Finavia lentokentät",
-"t": 1791809143
+"t": 1796994676
 },
 "19958": {
 "name": "Helsinki-Vantaa lentoasema",
@@ -7147,11 +7147,11 @@
 "sec": 2,
 "dist": 3,
 "cw": "ONE_CARRIAGEWAY",
-"area": "",
+"area": null,
 "area_code": null,
 "mun": "Vantaa",
 "prov": "Finavia lentokentät",
-"t": 1791809143
+"t": 1796994676
 },
 "19959": {
 "name": "Helsinki-Vantaa lentoasema",
@@ -7161,11 +7161,11 @@
 "sec": 2,
 "dist": 4,
 "cw": "ONE_CARRIAGEWAY",
-"area": "",
+"area": null,
 "area_code": null,
 "mun": "Vantaa",
 "prov": "Finavia lentokentät",
-"t": 1791809143
+"t": 1796994676
 },
 "19960": {
 "name": "Helsinki-Vantaa lentoasema",
@@ -7175,11 +7175,11 @@
 "sec": 2,
 "dist": 5,
 "cw": "ONE_CARRIAGEWAY",
-"area": "",
+"area": null,
 "area_code": null,
 "mun": "Vantaa",
 "prov": "Finavia lentokentät",
-"t": 1791809143
+"t": 1796994676
 },
 "19961": {
 "name": "Helsinki-Vantaa lentoasema",
@@ -7189,11 +7189,11 @@
 "sec": 2,
 "dist": 6,
 "cw": "ONE_CARRIAGEWAY",
-"area": "",
+"area": null,
 "area_code": null,
 "mun": "Vantaa",
 "prov": "Finavia lentokentät",
-"t": 1791809143
+"t": 1796994676
 },
 "19962": {
 "name": "Helsinki-Vantaa lentoasema",
@@ -7203,11 +7203,11 @@
 "sec": 2,
 "dist": 7,
 "cw": "ONE_CARRIAGEWAY",
-"area": "",
+"area": null,
 "area_code": null,
 "mun": "Vantaa",
 "prov": "Finavia lentokentät",
-"t": 1791809143
+"t": 1796994676
 },
 "19963": {
 "name": "Helsinki-Vantaa lentoasema",
@@ -7217,11 +7217,11 @@
 "sec": 2,
 "dist": 8,
 "cw": "ONE_CARRIAGEWAY",
-"area": "",
+"area": null,
 "area_code": null,
 "mun": "Vantaa",
 "prov": "Finavia lentokentät",
-"t": 1791809143
+"t": 1796994676
 },
 "19964": {
 "name": "Helsinki-Vantaa lentoasema",
@@ -7231,11 +7231,11 @@
 "sec": 2,
 "dist": 9,
 "cw": "ONE_CARRIAGEWAY",
-"area": "",
+"area": null,
 "area_code": null,
 "mun": "Vantaa",
 "prov": "Finavia lentokentät",
-"t": 1791809143
+"t": 1796994676
 },
 "19965": {
 "name": "Helsinki-Vantaa lentoasema",
@@ -7245,11 +7245,11 @@
 "sec": 2,
 "dist": 10,
 "cw": "ONE_CARRIAGEWAY",
-"area": "",
+"area": null,
 "area_code": null,
 "mun": "Vantaa",
 "prov": "Finavia lentokentät",
-"t": 1791809143
+"t": 1796994676
 },
 "19966": {
 "name": "Helsinki-Vantaa lentoasema",
@@ -7259,11 +7259,11 @@
 "sec": 2,
 "dist": 11,
 "cw": "ONE_CARRIAGEWAY",
-"area": "",
+"area": null,
 "area_code": null,
 "mun": "Vantaa",
 "prov": "Finavia lentokentät",
-"t": 1791809143
+"t": 1796994676
 },
 "45002": {
 "name": "EFOU_12_Meteo",
@@ -7273,11 +7273,11 @@
 "sec": 15,
 "dist": 3,
 "cw": "ONE_CARRIAGEWAY",
-"area": "",
+"area": null,
 "area_code": null,
 "mun": "Oulu",
 "prov": "Finavia lentokentät",
-"t": 1791809143
+"t": 1796994676
 },
 "45003": {
 "name": "EFOU_MID_Meteo",
@@ -7287,11 +7287,11 @@
 "sec": 15,
 "dist": 2,
 "cw": "ONE_CARRIAGEWAY",
-"area": "",
+"area": null,
 "area_code": null,
 "mun": "Oulu",
 "prov": "Finavia lentokentät",
-"t": 1791809143
+"t": 1796994676
 },
 "45004": {
 "name": "EFOU_30_Meteo",
@@ -7301,11 +7301,11 @@
 "sec": 15,
 "dist": 1,
 "cw": "ONE_CARRIAGEWAY",
-"area": "",
+"area": null,
 "area_code": null,
 "mun": "Oulu",
 "prov": "Finavia lentokentät",
-"t": 1791809143
+"t": 1796994676
 },
 "45005": {
 "name": "EFRO_21_Meteo",
@@ -7315,11 +7315,11 @@
 "sec": 18,
 "dist": 2,
 "cw": "ONE_CARRIAGEWAY",
-"area": "",
+"area": null,
 "area_code": null,
 "mun": "Rovaniemi",
 "prov": "Finavia lentokentät",
-"t": 1791809143
+"t": 1796994676
 },
 "45006": {
 "name": "EFRO_MID_Meteo",
@@ -7329,11 +7329,11 @@
 "sec": 18,
 "dist": 3,
 "cw": "ONE_CARRIAGEWAY",
-"area": "",
+"area": null,
 "area_code": null,
 "mun": "Rovaniemi",
 "prov": "Finavia lentokentät",
-"t": 1791809143
+"t": 1796994676
 },
 "45007": {
 "name": "EFRO_03_Meteo",
@@ -7343,11 +7343,11 @@
 "sec": 18,
 "dist": 1,
 "cw": "ONE_CARRIAGEWAY",
-"area": "",
+"area": null,
 "area_code": null,
 "mun": "Rovaniemi",
 "prov": "Finavia lentokentät",
-"t": 1791809143
+"t": 1796994676
 },
 "1194": {
 "name": "st103 Vuosaaren Tunneli IoT",
