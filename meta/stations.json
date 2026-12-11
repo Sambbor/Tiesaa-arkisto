@@ -11,7 +11,7 @@
 "area_code": 283,
 "mun": "Espoo",
 "prov": "Uusimaa",
-"t": 1791805246
+"t": 1796989282
 },
 "1002": {
 "name": "Tie 51 Helsinki, Lapinlahti",
@@ -25,7 +25,7 @@
 "area_code": 142,
 "mun": "Helsinki",
 "prov": "Uusimaa",
-"t": 1791805246
+"t": 1796989282
 },
 "1003": {
 "name": "Tie 110 Vihti, Myllylampi",
@@ -39,7 +39,7 @@
 "area_code": 344,
 "mun": "Vihti",
 "prov": "Uusimaa",
-"t": 1791805246
+"t": 1796989282
 },
 "1004": {
 "name": "Tie 4 Helsinki, Jakomäki",
@@ -49,11 +49,11 @@
 "sec": 103,
 "dist": 2146,
 "cw": "DUAL_CARRIAGEWAY_RIGHT_IN_INCREASING_DIRECTION",
-"area": "Jyväskylä",
+"area": "Vantaa",
 "area_code": 301,
 "mun": "Helsinki",
 "prov": "Uusimaa",
-"t": 1791805246
+"t": 1796989282
 },
 "1005": {
 "name": "Tie 4 Kerava, Kytömaa_JK",
@@ -63,11 +63,11 @@
 "sec": 107,
 "dist": 4397,
 "cw": "DUAL_CARRIAGEWAY_RIGHT_IN_INCREASING_DIRECTION",
-"area": "Jyväskylä",
+"area": "Vantaa",
 "area_code": 301,
 "mun": "Kerava",
 "prov": "Uusimaa",
-"t": 1791805246
+"t": 1796989282
 },
 "1006": {
 "name": "Tie 7 Loviisa, Koskenkylä",
@@ -81,7 +81,7 @@
 "area_code": 360,
 "mun": "Loviisa",
 "prov": "Uusimaa",
-"t": 1791805246
+"t": 1796989282
 },
 "1009": {
 "name": "Tie 4 Mäntsälä, Ohkola",
@@ -95,7 +95,7 @@
 "area_code": 342,
 "mun": "Mäntsälä",
 "prov": "Uusimaa",
-"t": 1791805246
+"t": 1796989282
 },
 "1010": {
 "name": "Tie 4 Mäntsälä, Levanto",
@@ -109,7 +109,7 @@
 "area_code": 342,
 "mun": "Mäntsälä",
 "prov": "Uusimaa",
-"t": 1791805246
+"t": 1796989282
 },
 "1011": {
 "name": "Tie 7 Sipoo, Sipoonlahti",
@@ -119,11 +119,11 @@
 "sec": 4,
 "dist": 2108,
 "cw": "DUAL_CARRIAGEWAY_RIGHT_IN_INCREASING_DIRECTION",
-"area": "Jyväskylä",
+"area": "Vantaa",
 "area_code": 301,
 "mun": "Sipoo",
 "prov": "Uusimaa",
-"t": 1791805246
+"t": 1796989282
 },
 "1012": {
 "name": "Tie 51 Espoo, Kivenlahti",
@@ -137,7 +137,7 @@
 "area_code": 142,
 "mun": "Espoo",
 "prov": "Uusimaa",
-"t": 1791805246
+"t": 1796989282
 },
 "1013": {
 "name": "Tie 51 Inkoo, Innanbäck",
@@ -151,7 +151,7 @@
 "area_code": 279,
 "mun": "Inkoo",
 "prov": "Uusimaa",
-"t": 1791805246
+"t": 1796989282
 },
 "1014": {
 "name": "Tie 25 Hanko",
@@ -165,7 +165,7 @@
 "area_code": 279,
 "mun": "Hanko",
 "prov": "Uusimaa",
-"t": 1791805246
+"t": 1796989282
 },
 "1015": {
 "name": "Tie 25 Raasepori, Karjaa",
@@ -179,7 +179,7 @@
 "area_code": 279,
 "mun": "Raasepori",
 "prov": "Uusimaa",
-"t": 1791805246
+"t": 1796989282
 },
 "1016": {
 "name": "Tie 25 Lohja, Virkkala",
@@ -193,7 +193,7 @@
 "area_code": 279,
 "mun": "Lohja",
 "prov": "Uusimaa",
-"t": 1791805246
+"t": 1796989282
 },
 "1018": {
 "name": "Tie 25 Hyvinkää, Kirvunkylä",
@@ -207,7 +207,7 @@
 "area_code": 288,
 "mun": "Hyvinkää",
 "prov": "Uusimaa",
-"t": 1791805246
+"t": 1796989282
 },
 "1019": {
 "name": "Tie 7 Porvoo, Ernestas",
@@ -221,7 +221,7 @@
 "area_code": 360,
 "mun": "Porvoo",
 "prov": "Uusimaa",
-"t": 1791805246
+"t": 1796989282
 },
 "1020": {
 "name": "Tie 3 Nurmijärvi, Karhunkorpi",
@@ -235,7 +235,7 @@
 "area_code": 288,
 "mun": "Nurmijärvi",
 "prov": "Uusimaa",
-"t": 1791805246
+"t": 1796989282
 },
 "1021": {
 "name": "Tie 55 Askola, Monninkylä",
@@ -249,7 +249,7 @@
 "area_code": 342,
 "mun": "Askola",
 "prov": "Uusimaa",
-"t": 1791805246
+"t": 1796989282
 },
 "1022": {
 "name": "Tie 7 Loviisa",
@@ -263,7 +263,7 @@
 "area_code": 321,
 "mun": "Loviisa",
 "prov": "Uusimaa",
-"t": 1791805246
+"t": 1796989282
 },
 "1030": {
 "name": "Tie 110 Lohja, Hyrsylänmutka",
@@ -277,7 +277,7 @@
 "area_code": 344,
 "mun": "Lohja",
 "prov": "Uusimaa",
-"t": 1791805246
+"t": 1796989282
 },
 "1032": {
 "name": "Tie 110 Lohja, Oinola",
@@ -291,7 +291,7 @@
 "area_code": 344,
 "mun": "Lohja",
 "prov": "Uusimaa",
-"t": 1791805246
+"t": 1796989282
 },
 "1034": {
 "name": "Tie 3 Helsinki, Pirkkola",
@@ -301,11 +301,11 @@
 "sec": 101,
 "dist": 4715,
 "cw": "DUAL_CARRIAGEWAY_LEFT_IN_INCREASING_DIRECTION",
-"area": "Jyväskylä",
+"area": "Vantaa",
 "area_code": 301,
 "mun": "Helsinki",
 "prov": "Uusimaa",
-"t": 1791805246
+"t": 1796989282
 },
 "1035": {
 "name": "Tie 50 Vantaa, Askisto",
@@ -319,7 +319,7 @@
 "area_code": 142,
 "mun": "Vantaa",
 "prov": "Uusimaa",
-"t": 1791805246
+"t": 1796989282
 },
 "1036": {
 "name": "Tie 45 Vantaa, Ilola",
@@ -333,7 +333,7 @@
 "area_code": 301,
 "mun": "Vantaa",
 "prov": "Uusimaa",
-"t": 1791805246
+"t": 1796989282
 },
 "1037": {
 "name": "Tie 6 Lapinjärvi",
@@ -347,7 +347,7 @@
 "area_code": 360,
 "mun": "Lapinjärvi",
 "prov": "Uusimaa",
-"t": 1791805246
+"t": 1796989282
 },
 "1041": {
 "name": "Tie 3 Vantaa, Keimola",
@@ -361,7 +361,7 @@
 "area_code": 301,
 "mun": "Vantaa",
 "prov": "Uusimaa",
-"t": 1791805246
+"t": 1796989282
 },
 "1042": {
 "name": "Tie 45 Tuusula, Terrisuo",
@@ -375,7 +375,7 @@
 "area_code": 288,
 "mun": "Tuusula",
 "prov": "Uusimaa",
-"t": 1791805246
+"t": 1796989282
 },
 "1043": {
 "name": "Tie 1 Vihti, Palojärvi",
@@ -389,7 +389,7 @@
 "area_code": 142,
 "mun": "Vihti",
 "prov": "Uusimaa",
-"t": 1791805246
+"t": 1796989282
 },
 "1045": {
 "name": "Tie 51 Helsinki, Vaskisalmi",
@@ -403,7 +403,7 @@
 "area_code": 142,
 "mun": "Helsinki",
 "prov": "Uusimaa",
-"t": 1791805246
+"t": 1796989282
 },
 "1047": {
 "name": "Tie 51 Espoo, Karhusaari",
@@ -427,11 +427,11 @@
 "sec": 1,
 "dist": 9696,
 "cw": "DUAL_CARRIAGEWAY_RIGHT_IN_INCREASING_DIRECTION",
-"area": "",
+"area": null,
 "area_code": null,
 "mun": "Vantaa",
 "prov": "Uusimaa",
-"t": 1791805246
+"t": 1796989282
 },
 "1051": {
 "name": "Tie 51 Kirkkonummi, Vuohimäki",
@@ -445,7 +445,7 @@
 "area_code": 142,
 "mun": "Kirkkonummi",
 "prov": "Uusimaa",
-"t": 1791805246
+"t": 1796989282
 },
 "1052": {
 "name": "Tie 2 Karkkila, Korpi",
@@ -459,7 +459,7 @@
 "area_code": 344,
 "mun": "Karkkila",
 "prov": "Uusimaa",
-"t": 1791805246
+"t": 1796989282
 },
 "1053": {
 "name": "Tie 25 Tammisaari, Trollböle",
@@ -473,7 +473,7 @@
 "area_code": 279,
 "mun": "Raasepori",
 "prov": "Uusimaa",
-"t": 1791805246
+"t": 1796989282
 },
 "1054": {
 "name": "Tie 25 Mäntsälä, Keravanjärvi",
@@ -487,7 +487,7 @@
 "area_code": 288,
 "mun": "Mäntsälä",
 "prov": "Uusimaa",
-"t": 1791805246
+"t": 1796989282
 },
 "1055": {
 "name": "Tie 101 Espoo, Turvesuo",
@@ -501,7 +501,7 @@
 "area_code": 283,
 "mun": "Espoo",
 "prov": "Uusimaa",
-"t": 1791805246
+"t": 1796989282
 },
 "1059": {
 "name": "Tie 167 Myrskylä, Hallila",
@@ -515,7 +515,7 @@
 "area_code": 360,
 "mun": "Myrskylä",
 "prov": "Uusimaa",
-"t": 1791805246
+"t": 1796989282
 },
 "1065": {
 "name": "Tie 1 Espoo, Kolmiranta",
@@ -529,7 +529,7 @@
 "area_code": 142,
 "mun": "Kirkkonummi",
 "prov": "Uusimaa",
-"t": 1791805246
+"t": 1796989282
 },
 "1066": {
 "name": "Tie 1 Lohja, Lehmijärvi",
@@ -543,7 +543,7 @@
 "area_code": 283,
 "mun": "Lohja",
 "prov": "Uusimaa",
-"t": 1791805246
+"t": 1796989282
 },
 "1070": {
 "name": "Tie 6 Lapinjärvi, Kimonkylä",
@@ -557,7 +557,7 @@
 "area_code": 360,
 "mun": "Lapinjärvi",
 "prov": "Uusimaa",
-"t": 1791805246
+"t": 1796989282
 },
 "1084": {
 "name": "Tie 50 Vantaa, Suutarila",
@@ -567,11 +567,11 @@
 "sec": 7,
 "dist": 2059,
 "cw": "DUAL_CARRIAGEWAY_RIGHT_IN_INCREASING_DIRECTION",
-"area": "Jyväskylä",
+"area": "Vantaa",
 "area_code": 301,
 "mun": "Helsinki",
 "prov": "Uusimaa",
-"t": 1791805246
+"t": 1796989282
 },
 "1085": {
 "name": "Tie 50 Vantaa, Suutarila",
@@ -581,11 +581,11 @@
 "sec": 7,
 "dist": 2060,
 "cw": "DUAL_CARRIAGEWAY_RIGHT_IN_INCREASING_DIRECTION",
-"area": "Jyväskylä",
+"area": "Vantaa",
 "area_code": 301,
 "mun": "Helsinki",
 "prov": "Uusimaa",
-"t": 1791805246
+"t": 1796989282
 },
 "1087": {
 "name": "Tie 1282 Lohja, Ikkala",
@@ -599,7 +599,7 @@
 "area_code": 344,
 "mun": "Lohja",
 "prov": "Uusimaa",
-"t": 1791805246
+"t": 1796989282
 },
 "1092": {
 "name": "Tie 101 Espoo, Mestarintunneli",
@@ -613,7 +613,7 @@
 "area_code": 142,
 "mun": "Espoo",
 "prov": "Uusimaa",
-"t": 1791805246
+"t": 1796989282
 },
 "1096": {
 "name": "Tie 101 Espoo, Vallikallio",
@@ -627,7 +627,7 @@
 "area_code": 142,
 "mun": "Espoo",
 "prov": "Uusimaa",
-"t": 1791805246
+"t": 1796989282
 },
 "1108": {
 "name": "Tie 7 Loviisa, Markkinamäki",
@@ -641,7 +641,7 @@
 "area_code": 321,
 "mun": "Pyhtää",
 "prov": "Kymenlaakso",
-"t": 1791805246
+"t": 1796989282
 },
 "1115": {
 "name": "Tie 7 Helsinki, Itäsalmi",
@@ -651,11 +651,11 @@
 "sec": 2,
 "dist": 2383,
 "cw": "DUAL_CARRIAGEWAY_RIGHT_IN_INCREASING_DIRECTION",
-"area": "Jyväskylä",
+"area": "Vantaa",
 "area_code": 301,
 "mun": "Helsinki",
 "prov": "Uusimaa",
-"t": 1791805246
+"t": 1796989282
 },
 "1116": {
 "name": "Tie 7 Sipoo, Box",
@@ -669,7 +669,7 @@
 "area_code": 360,
 "mun": "Sipoo",
 "prov": "Uusimaa",
-"t": 1791805246
+"t": 1796989282
 },
 "1117": {
 "name": "Tie 148, Sipoo Brobölentie",
@@ -679,11 +679,11 @@
 "sec": 4,
 "dist": 1585,
 "cw": "ONE_CARRIAGEWAY",
-"area": "Jyväskylä",
+"area": "Vantaa",
 "area_code": 301,
 "mun": "Sipoo",
 "prov": "Uusimaa",
-"t": 1791805246
+"t": 1796989282
 },
 "1155": {
 "name": "Tie 1 Espoo, Nupuri",
@@ -697,7 +697,7 @@
 "area_code": 142,
 "mun": "Espoo",
 "prov": "Uusimaa",
-"t": 1791805246
+"t": 1796989282
 },
 "1158": {
 "name": "Tie 1 Espoo, Kolmiranta",
@@ -711,7 +711,7 @@
 "area_code": 142,
 "mun": "Kirkkonummi",
 "prov": "Uusimaa",
-"t": 1791805246
+"t": 1796989282
 },
 "1161": {
 "name": "Tie 1 Vihti, Palojärvi",
@@ -725,7 +725,7 @@
 "area_code": 142,
 "mun": "Vihti",
 "prov": "Uusimaa",
-"t": 1791805246
+"t": 1796989282
 },
 "1163": {
 "name": "Tie 1 Lohja, Lehmijärvi",
@@ -739,7 +739,7 @@
 "area_code": 142,
 "mun": "Lohja",
 "prov": "Uusimaa",
-"t": 1791805246
+"t": 1796989282
 },
 "1165": {
 "name": "Tie 2 Lohja, Salkol",
@@ -753,7 +753,7 @@
 "area_code": 344,
 "mun": "Lohja",
 "prov": "Uusimaa",
-"t": 1791805246
+"t": 1796989282
 },
 "1166": {
 "name": "Tie 25 Vihti, Haimoo",
@@ -767,7 +767,7 @@
 "area_code": 288,
 "mun": "Vihti",
 "prov": "Uusimaa",
-"t": 1791805246
+"t": 1796989282
 },
 "1167": {
 "name": "Tie 25 Vihti, Nummela",
@@ -781,7 +781,7 @@
 "area_code": 142,
 "mun": "Vihti",
 "prov": "Uusimaa",
-"t": 1791805246
+"t": 1796989282
 },
 "1169": {
 "name": "Tie 120 Vihti, Ollila",
@@ -795,7 +795,7 @@
 "area_code": 142,
 "mun": "Vihti",
 "prov": "Uusimaa",
-"t": 1791805246
+"t": 1796989282
 },
 "1171": {
 "name": "Tie 1 Helsinki, Tarvo",
@@ -805,11 +805,11 @@
 "sec": 3,
 "dist": 1933,
 "cw": "DUAL_CARRIAGEWAY_RIGHT_IN_INCREASING_DIRECTION",
-"area": "",
+"area": null,
 "area_code": null,
 "mun": "Helsinki",
 "prov": "Uusimaa",
-"t": 1791805246
+"t": 1796989282
 },
 "1174": {
 "name": "Tie 1 Helsinki, Tarvo",
@@ -819,11 +819,11 @@
 "sec": 3,
 "dist": 1936,
 "cw": "ONE_CARRIAGEWAY",
-"area": "",
+"area": null,
 "area_code": null,
 "mun": "Helsinki",
 "prov": "Uusimaa",
-"t": 1791805246
+"t": 1796989282
 },
 "1177": {
 "name": "Tie 1 Espoo, Sepänkylä",
@@ -833,11 +833,11 @@
 "sec": 5,
 "dist": 1276,
 "cw": "DUAL_CARRIAGEWAY_LEFT_IN_INCREASING_DIRECTION",
-"area": "",
+"area": null,
 "area_code": null,
 "mun": "Helsinki",
 "prov": "Uusimaa",
-"t": 1791805246
+"t": 1796989282
 },
 "1180": {
 "name": "Tie 1 Espoo, Sepänkylä",
@@ -847,11 +847,11 @@
 "sec": 5,
 "dist": 1279,
 "cw": "ONE_CARRIAGEWAY",
-"area": "",
+"area": null,
 "area_code": null,
 "mun": "Helsinki",
 "prov": "Uusimaa",
-"t": 1791805246
+"t": 1796989282
 },
 "1183": {
 "name": "Tie 3 Nurmijärvi Klaukkala, Nummimäki",
@@ -865,7 +865,7 @@
 "area_code": 142,
 "mun": "Nurmijärvi",
 "prov": "Uusimaa",
-"t": 1791805246
+"t": 1796989282
 },
 "1189": {
 "name": "Tie 25 Vihti, Myllylampi",
@@ -879,7 +879,7 @@
 "area_code": 344,
 "mun": "Vihti",
 "prov": "Uusimaa",
-"t": 1791805246
+"t": 1796989282
 },
 "1193": {
 "name": "Tie 50 Vantaa, Vantaankoski",
@@ -893,7 +893,7 @@
 "area_code": 142,
 "mun": "Vantaa",
 "prov": "Uusimaa",
-"t": 1791805246
+"t": 1796989282
 },
 "2002": {
 "name": "Tie 8 Pyhäranta, Ihode",
@@ -907,7 +907,7 @@
 "area_code": 359,
 "mun": "Laitila",
 "prov": "Varsinais-Suomi",
-"t": 1791805246
+"t": 1796989282
 },
 "2003": {
 "name": "Tie 8 Eurajoki, Pinkjärvi",
@@ -921,7 +921,7 @@
 "area_code": 359,
 "mun": "Eurajoki",
 "prov": "Satakunta",
-"t": 1791805246
+"t": 1796989282
 },
 "2004": {
 "name": "Tie 110 Salo, Tupuri",
@@ -935,7 +935,7 @@
 "area_code": 333,
 "mun": "Salo",
 "prov": "Varsinais-Suomi",
-"t": 1791805246
+"t": 1796989282
 },
 "2006": {
 "name": "Tie 2 Kokemäki, Seppälänah",
@@ -949,7 +949,7 @@
 "area_code": 285,
 "mun": "Kokemäki",
 "prov": "Satakunta",
-"t": 1791805246
+"t": 1796989282
 },
 "2007": {
 "name": "Tie 3 Ikaalinen, Teikangas",
@@ -963,7 +963,7 @@
 "area_code": 350,
 "mun": "Ikaalinen",
 "prov": "Pirkanmaa",
-"t": 1791805246
+"t": 1796989282
 },
 "2008": {
 "name": "Tie 8 Mynämäki, Motelli",
@@ -977,7 +977,7 @@
 "area_code": 340,
 "mun": "Mynämäki",
 "prov": "Varsinais-Suomi",
-"t": 1791805246
+"t": 1796989282
 },
 "2009": {
 "name": "Tie 8 Pori, Ahlainen",
@@ -991,7 +991,7 @@
 "area_code": 339,
 "mun": "Pori",
 "prov": "Satakunta",
-"t": 1791805246
+"t": 1796989282
 },
 "2010": {
 "name": "Tie 3 Parkano, Lamminkoski",
@@ -1005,7 +1005,7 @@
 "area_code": 350,
 "mun": "Parkano",
 "prov": "Pirkanmaa",
-"t": 1791805246
+"t": 1796989282
 },
 "2011": {
 "name": "Tie 9 Loimaa, Mellilä",
@@ -1019,7 +1019,7 @@
 "area_code": 338,
 "mun": "Loimaa",
 "prov": "Varsinais-Suomi",
-"t": 1791805246
+"t": 1796989282
 },
 "2012": {
 "name": "Tie 10, Koski TL",
@@ -1033,7 +1033,7 @@
 "area_code": 336,
 "mun": "Koski Tl",
 "prov": "Varsinais-Suomi",
-"t": 1791805246
+"t": 1796989282
 },
 "2013": {
 "name": "Tie 11 Ulvila, Sääkskoski",
@@ -1047,7 +1047,7 @@
 "area_code": 359,
 "mun": "Ulvila",
 "prov": "Satakunta",
-"t": 1791805246
+"t": 1796989282
 },
 "2014": {
 "name": "Tie 23 Kankaanpää, Hapua",
@@ -1061,7 +1061,7 @@
 "area_code": 307,
 "mun": "Kankaanpää",
 "prov": "Satakunta",
-"t": 1791805246
+"t": 1796989282
 },
 "2015": {
 "name": "Tie 40 Lieto, Auranlaakso",
@@ -1075,7 +1075,7 @@
 "area_code": 340,
 "mun": "Lieto",
 "prov": "Varsinais-Suomi",
-"t": 1791805246
+"t": 1796989282
 },
 "2016": {
 "name": "Tie 41 Huittinen, Jokisivu",
@@ -1089,7 +1089,7 @@
 "area_code": 287,
 "mun": "Huittinen",
 "prov": "Satakunta",
-"t": 1791805246
+"t": 1796989282
 },
 "2017": {
 "name": "Tie 12 Sastamala, Kärppälä",
@@ -1103,7 +1103,7 @@
 "area_code": 331,
 "mun": "Sastamala",
 "prov": "Pirkanmaa",
-"t": 1791805246
+"t": 1796989282
 },
 "2018": {
 "name": "Tie 52 Salo, Perniö",
@@ -1117,7 +1117,7 @@
 "area_code": 333,
 "mun": "Salo",
 "prov": "Varsinais-Suomi",
-"t": 1791805246
+"t": 1796989282
 },
 "2019": {
 "name": "Tie 180 Parainen, Norrbynharju",
@@ -1131,7 +1131,7 @@
 "area_code": 349,
 "mun": "Parainen",
 "prov": "Varsinais-Suomi",
-"t": 1791805246
+"t": 1796989282
 },
 "2020": {
 "name": "Tie 2 Pori, Kähkönen",
@@ -1145,7 +1145,7 @@
 "area_code": 359,
 "mun": "Pori",
 "prov": "Satakunta",
-"t": 1791805246
+"t": 1796989282
 },
 "2022": {
 "name": "Tie 192 Vehmaa, Vehmassalm",
@@ -1159,7 +1159,7 @@
 "area_code": 340,
 "mun": "Vehmaa",
 "prov": "Varsinais-Suomi",
-"t": 1791805246
+"t": 1796989282
 },
 "2023": {
 "name": "Tie 183 Kemiönsaari, Dalen",
@@ -1173,7 +1173,7 @@
 "area_code": 349,
 "mun": "Kemiönsaari",
 "prov": "Varsinais-Suomi",
-"t": 1791805246
+"t": 1796989282
 },
 "2025": {
 "name": "Tie 43 Uusikaupunki, Kalanti",
@@ -1187,7 +1187,7 @@
 "area_code": 359,
 "mun": "Uusikaupunki",
 "prov": "Varsinais-Suomi",
-"t": 1791805246
+"t": 1796989282
 },
 "2026": {
 "name": "Tie 8 Merikarvia, Kuvaskan",
@@ -1201,7 +1201,7 @@
 "area_code": 339,
 "mun": "Merikarvia",
 "prov": "Satakunta",
-"t": 1791805246
+"t": 1796989282
 },
 "2027": {
 "name": "Tie 9 Aura, Järvenoja",
@@ -1215,7 +1215,7 @@
 "area_code": 336,
 "mun": "Aura",
 "prov": "Varsinais-Suomi",
-"t": 1791805246
+"t": 1796989282
 },
 "2028": {
 "name": "Tie 10 Lieto, Yliskulma",
@@ -1229,7 +1229,7 @@
 "area_code": 336,
 "mun": "Lieto",
 "prov": "Varsinais-Suomi",
-"t": 1791805246
+"t": 1796989282
 },
 "2029": {
 "name": "Tie 12, Eura",
@@ -1243,7 +1243,7 @@
 "area_code": 285,
 "mun": "Eura",
 "prov": "Satakunta",
-"t": 1791805246
+"t": 1796989282
 },
 "2031": {
 "name": "Tie 9 Turku, Kärsämäki",
@@ -1257,7 +1257,7 @@
 "area_code": 336,
 "mun": "Turku",
 "prov": "Varsinais-Suomi",
-"t": 1791805246
+"t": 1796989282
 },
 "2032": {
 "name": "Tie 110 Salo, Korvenpää",
@@ -1271,7 +1271,7 @@
 "area_code": 333,
 "mun": "Salo",
 "prov": "Varsinais-Suomi",
-"t": 1791805246
+"t": 1796989282
 },
 "2033": {
 "name": "Tie 110 Paimio, Kevola",
@@ -1285,7 +1285,7 @@
 "area_code": 349,
 "mun": "Paimio",
 "prov": "Varsinais-Suomi",
-"t": 1791805246
+"t": 1796989282
 },
 "2034": {
 "name": "Tie 180 Parainen, Nauvo",
@@ -1299,7 +1299,7 @@
 "area_code": 349,
 "mun": "Parainen",
 "prov": "Varsinais-Suomi",
-"t": 1791805246
+"t": 1796989282
 },
 "2037": {
 "name": "Tie 1 Kaarina, Hiiskanmäki",
@@ -1313,7 +1313,7 @@
 "area_code": 349,
 "mun": "Kaarina",
 "prov": "Varsinais-Suomi",
-"t": 1791805246
+"t": 1796989282
 },
 "2039": {
 "name": "Tie 1 Kaarina, Piikkiö, silta",
@@ -1327,7 +1327,7 @@
 "area_code": 349,
 "mun": "Kaarina",
 "prov": "Varsinais-Suomi",
-"t": 1791805246
+"t": 1796989282
 },
 "2041": {
 "name": "Tie 1 Paimio, Valkoja",
@@ -1341,7 +1341,7 @@
 "area_code": 349,
 "mun": "Paimio",
 "prov": "Varsinais-Suomi",
-"t": 1791805246
+"t": 1796989282
 },
 "2043": {
 "name": "Tie 1 Paimio, Pitkäporras",
@@ -1355,7 +1355,7 @@
 "area_code": 349,
 "mun": "Paimio",
 "prov": "Varsinais-Suomi",
-"t": 1791805246
+"t": 1796989282
 },
 "2045": {
 "name": "Tie 1 Salo, Hajala",
@@ -1369,7 +1369,7 @@
 "area_code": 333,
 "mun": "Salo",
 "prov": "Varsinais-Suomi",
-"t": 1791805246
+"t": 1796989282
 },
 "2047": {
 "name": "Tie 1 Salo, Halikko",
@@ -1383,7 +1383,7 @@
 "area_code": 333,
 "mun": "Salo",
 "prov": "Varsinais-Suomi",
-"t": 1791805246
+"t": 1796989282
 },
 "2049": {
 "name": "Tie 1 Salo, Haukkala",
@@ -1397,7 +1397,7 @@
 "area_code": 333,
 "mun": "Salo",
 "prov": "Varsinais-Suomi",
-"t": 1791805246
+"t": 1796989282
 },
 "2052": {
 "name": "Ahvenanmaa, Eckerö",
@@ -1407,11 +1407,11 @@
 "sec": 0,
 "dist": 1,
 "cw": "ONE_CARRIAGEWAY",
-"area": "",
+"area": null,
 "area_code": null,
 "mun": "Eckerö",
 "prov": "Ahvenanmaa",
-"t": 1791805246
+"t": 1796989282
 },
 "2054": {
 "name": "Ahvenanmaa, Åva",
@@ -1421,11 +1421,11 @@
 "sec": 0,
 "dist": 2,
 "cw": "ONE_CARRIAGEWAY",
-"area": "",
+"area": null,
 "area_code": null,
 "mun": "Brandö",
 "prov": "Ahvenanmaa",
-"t": 1791805246
+"t": 1796989282
 },
 "2059": {
 "name": "Tie 1 Salo, Muurla",
@@ -1439,7 +1439,7 @@
 "area_code": 333,
 "mun": "Salo",
 "prov": "Varsinais-Suomi",
-"t": 1791805246
+"t": 1796989282
 },
 "2061": {
 "name": "Tie 110 Salo, Kettulanmäki",
@@ -1453,7 +1453,7 @@
 "area_code": 333,
 "mun": "Salo",
 "prov": "Varsinais-Suomi",
-"t": 1791805246
+"t": 1796989282
 },
 "2062": {
 "name": "Tie 110 Salo, Kolmperä",
@@ -1467,7 +1467,7 @@
 "area_code": 333,
 "mun": "Salo",
 "prov": "Varsinais-Suomi",
-"t": 1791805246
+"t": 1796989282
 },
 "2063": {
 "name": "Tie 110 Salo, Aneriojärvi",
@@ -1481,7 +1481,7 @@
 "area_code": 333,
 "mun": "Salo",
 "prov": "Varsinais-Suomi",
-"t": 1791805246
+"t": 1796989282
 },
 "2065": {
 "name": "Tie 110 Salo, Valkjärvi",
@@ -1495,7 +1495,7 @@
 "area_code": 333,
 "mun": "Salo",
 "prov": "Varsinais-Suomi",
-"t": 1791805246
+"t": 1796989282
 },
 "2087": {
 "name": "Tie 10 Lieto, Vierunkoski",
@@ -1509,7 +1509,7 @@
 "area_code": 336,
 "mun": "Lieto",
 "prov": "Varsinais-Suomi",
-"t": 1791805246
+"t": 1796989282
 },
 "2088": {
 "name": "Tie 180 Kaarina, Kirjalansalmi",
@@ -1523,7 +1523,7 @@
 "area_code": 349,
 "mun": "Kaarina",
 "prov": "Varsinais-Suomi",
-"t": 1791805246
+"t": 1796989282
 },
 "2090": {
 "name": "Tie 8 Rauma, Luostarinkylä",
@@ -1537,7 +1537,7 @@
 "area_code": 359,
 "mun": "Rauma",
 "prov": "Satakunta",
-"t": 1791805246
+"t": 1796989282
 },
 "2097": {
 "name": "Tie 8 Masku, Humikkala",
@@ -1551,7 +1551,7 @@
 "area_code": 340,
 "mun": "Masku",
 "prov": "Varsinais-Suomi",
-"t": 1791805246
+"t": 1796989282
 },
 "2122": {
 "name": "Tie 1 Kaarina, Makarla",
@@ -1565,7 +1565,7 @@
 "area_code": 349,
 "mun": "Kaarina",
 "prov": "Varsinais-Suomi",
-"t": 1791805246
+"t": 1796989282
 },
 "2124": {
 "name": "Tie 189 Naantali, Luonnonmaa",
@@ -1579,7 +1579,7 @@
 "area_code": 340,
 "mun": "Naantali",
 "prov": "Varsinais-Suomi",
-"t": 1791805246
+"t": 1796989282
 },
 "2126": {
 "name": "Tie 2 Huittinen, Korvenmaa",
@@ -1593,7 +1593,7 @@
 "area_code": 287,
 "mun": "Huittinen",
 "prov": "Satakunta",
-"t": 1791805246
+"t": 1796989282
 },
 "2131": {
 "name": "Tie 183 Kemiönsaari, Engelsby",
@@ -1607,7 +1607,7 @@
 "area_code": 349,
 "mun": "Kemiönsaari",
 "prov": "Varsinais-Suomi",
-"t": 1791805246
+"t": 1796989282
 },
 "2142": {
 "name": "Tie 40 Raisio",
@@ -1621,7 +1621,7 @@
 "area_code": 340,
 "mun": "Raisio",
 "prov": "Varsinais-Suomi",
-"t": 1791805246
+"t": 1796989282
 },
 "3001": {
 "name": "Tie 7 Kotka, Karhunkangas",
@@ -1635,7 +1635,7 @@
 "area_code": 323,
 "mun": "Kotka",
 "prov": "Kymenlaakso",
-"t": 1791805246
+"t": 1796989282
 },
 "3002": {
 "name": "Tie 7 Hamina, Summa",
@@ -1649,7 +1649,7 @@
 "area_code": 323,
 "mun": "Hamina",
 "prov": "Kymenlaakso",
-"t": 1791805246
+"t": 1796989282
 },
 "3003": {
 "name": "Tie 62 Puumala, Huuhkaala",
@@ -1663,7 +1663,7 @@
 "area_code": 300,
 "mun": "Puumala",
 "prov": "Etelä-Savo",
-"t": 1791805246
+"t": 1796989282
 },
 "3004": {
 "name": "Tie 5 Mikkeli",
@@ -1677,7 +1677,7 @@
 "area_code": 341,
 "mun": "Mikkeli",
 "prov": "Etelä-Savo",
-"t": 1791805246
+"t": 1796989282
 },
 "3005": {
 "name": "Tie 14 Savonlinna, Kulennoinen",
@@ -1691,7 +1691,7 @@
 "area_code": 329,
 "mun": "Savonlinna",
 "prov": "Etelä-Savo",
-"t": 1791805246
+"t": 1796989282
 },
 "3006": {
 "name": "Tie 7 Kotka, Sutela",
@@ -1705,7 +1705,7 @@
 "area_code": 321,
 "mun": "Kotka",
 "prov": "Kymenlaakso",
-"t": 1791805246
+"t": 1796989282
 },
 "3007": {
 "name": "Tie 170 Pyhtää, Mokra",
@@ -1719,7 +1719,7 @@
 "area_code": 323,
 "mun": "Pyhtää",
 "prov": "Kymenlaakso",
-"t": 1791805246
+"t": 1796989282
 },
 "3011": {
 "name": "Tie 15 Kouvola, Tuohikotti_ET",
@@ -1733,7 +1733,7 @@
 "area_code": 325,
 "mun": "Kouvola",
 "prov": "Kymenlaakso",
-"t": 1791805246
+"t": 1796989282
 },
 "3012": {
 "name": "Tie 13 Lappeenranta, Karhusjärvi",
@@ -1747,7 +1747,7 @@
 "area_code": 334,
 "mun": "Lappeenranta",
 "prov": "Etelä-Karjala",
-"t": 1791805246
+"t": 1796989282
 },
 "3014": {
 "name": "Tie 15 Kotka, Kotkansaari",
@@ -1761,7 +1761,7 @@
 "area_code": 323,
 "mun": "Kotka",
 "prov": "Kymenlaakso",
-"t": 1791805246
+"t": 1796989282
 },
 "3022": {
 "name": "Tie 5 Pertunmaa, Kuortti",
@@ -1775,7 +1775,7 @@
 "area_code": 341,
 "mun": "Pertunmaa",
 "prov": "Etelä-Savo",
-"t": 1791805246
+"t": 1796989282
 },
 "3031": {
 "name": "Tie 408 Taipalsaari, Saimaanharju",
@@ -1789,7 +1789,7 @@
 "area_code": 334,
 "mun": "Taipalsaari",
 "prov": "Etelä-Karjala",
-"t": 1791805246
+"t": 1796989282
 },
 "3032": {
 "name": "Tie 62 Mikkeli, Anttola",
@@ -1803,21 +1803,21 @@
 "area_code": 341,
 "mun": "Mikkeli",
 "prov": "Etelä-Savo",
-"t": 1791805246
+"t": 1796989282
 },
 "3034": {
 "name": "Tie 170 Virolahti, Kattilainen",
 "lon": 27.396584,
 "lat": 60.563741,
-"road": 1,
-"sec": 1,
-"dist": 1,
+"road": 170,
+"sec": 38,
+"dist": 155,
 "cw": "ONE_CARRIAGEWAY",
 "area": "Kotka",
 "area_code": 323,
 "mun": "Virolahti",
 "prov": "Kymenlaakso",
-"t": 1791805246
+"t": 1796989282
 },
 "3036": {
 "name": "Tie 6 Lappeenranta, Kärki",
@@ -1831,7 +1831,7 @@
 "area_code": 334,
 "mun": "Lappeenranta",
 "prov": "Etelä-Karjala",
-"t": 1791805246
+"t": 1796989282
 },
 "3043": {
 "name": "Tie 26 Hamina, Myllykylä",
@@ -1845,7 +1845,7 @@
 "area_code": 323,
 "mun": "Hamina",
 "prov": "Kymenlaakso",
-"t": 1791805246
+"t": 1796989282
 },
 "3049": {
 "name": "Tie 6 Kouvola, Utti_YPS",
@@ -1859,7 +1859,7 @@
 "area_code": 325,
 "mun": "Kouvola",
 "prov": "Kymenlaakso",
-"t": 1791805246
+"t": 1796989282
 },
 "3051": {
 "name": "Tie 7 Pyhtää, Siltakylä",
@@ -1873,7 +1873,7 @@
 "area_code": 321,
 "mun": "Pyhtää",
 "prov": "Kymenlaakso",
-"t": 1791805246
+"t": 1796989282
 },
 "3056": {
 "name": "Tie 7 Hamina Kolsila itä",
@@ -1887,7 +1887,7 @@
 "area_code": 323,
 "mun": "Hamina",
 "prov": "Kymenlaakso",
-"t": 1791805246
+"t": 1796989282
 },
 "3064": {
 "name": "Tie 7 Hamina_Husula",
@@ -1901,7 +1901,7 @@
 "area_code": 323,
 "mun": "Hamina",
 "prov": "Kymenlaakso",
-"t": 1791805246
+"t": 1796989282
 },
 "3072": {
 "name": "Venäjä, Saimaan kanavatie",
@@ -1911,11 +1911,11 @@
 "sec": 243,
 "dist": 4300,
 "cw": "ONE_CARRIAGEWAY",
-"area": "",
+"area": null,
 "area_code": null,
 "mun": "Imatra",
 "prov": "Etelä-Karjala",
-"t": 1791805246
+"t": 1796989282
 },
 "3074": {
 "name": "Tie 7 Virolahti, Ravijoki",
@@ -1929,7 +1929,7 @@
 "area_code": 284,
 "mun": "Virolahti",
 "prov": "Kymenlaakso",
-"t": 1791805246
+"t": 1796989282
 },
 "3075": {
 "name": "Tie 7 Virolahti, Mattila",
@@ -1943,7 +1943,7 @@
 "area_code": 284,
 "mun": "Virolahti",
 "prov": "Kymenlaakso",
-"t": 1791805246
+"t": 1796989282
 },
 "3089": {
 "name": "Tie 6 Rautjärvi, Simpele",
@@ -1957,7 +1957,7 @@
 "area_code": 296,
 "mun": "Rautjärvi",
 "prov": "Etelä-Karjala",
-"t": 1791805246
+"t": 1796989282
 },
 "3091": {
 "name": "Tie 6 Luumäki Pajari",
@@ -1967,11 +1967,11 @@
 "sec": 206,
 "dist": 2115,
 "cw": "ONE_CARRIAGEWAY",
-"area": "",
+"area": null,
 "area_code": null,
 "mun": "Luumäki",
 "prov": "Etelä-Karjala",
-"t": 1791805246
+"t": 1796989282
 },
 "4001": {
 "name": "Tie 4 Hollola, Miekkiö",
@@ -1985,7 +1985,7 @@
 "area_code": 332,
 "mun": "Hollola",
 "prov": "Päijät-Häme",
-"t": 1791805246
+"t": 1796989282
 },
 "4002": {
 "name": "Tie 24 Asikkala, Iso-Äiniö",
@@ -1999,7 +1999,7 @@
 "area_code": 332,
 "mun": "Asikkala",
 "prov": "Päijät-Häme",
-"t": 1791805246
+"t": 1796989282
 },
 "4003": {
 "name": "Tie 2 Humppila, Koenjoki",
@@ -2013,7 +2013,7 @@
 "area_code": 344,
 "mun": "Humppila",
 "prov": "Kanta-Häme",
-"t": 1791805246
+"t": 1796989282
 },
 "4004": {
 "name": "Tie 3 Hämeenlinna, Miemala",
@@ -2027,7 +2027,7 @@
 "area_code": 289,
 "mun": "Hämeenlinna",
 "prov": "Kanta-Häme",
-"t": 1791805246
+"t": 1796989282
 },
 "4005": {
 "name": "Tie 11 Nokia, Sorrinlammi",
@@ -2041,7 +2041,7 @@
 "area_code": 310,
 "mun": "Nokia",
 "prov": "Pirkanmaa",
-"t": 1791805246
+"t": 1796989282
 },
 "4006": {
 "name": "Tie 3 Lempäälä, Kulju",
@@ -2055,7 +2055,7 @@
 "area_code": 310,
 "mun": "Lempäälä",
 "prov": "Pirkanmaa",
-"t": 1791805246
+"t": 1796989282
 },
 "4007": {
 "name": "Tie 130 Valkeakoski, Jutikkala",
@@ -2069,7 +2069,7 @@
 "area_code": 310,
 "mun": "Valkeakoski",
 "prov": "Pirkanmaa",
-"t": 1791805246
+"t": 1796989282
 },
 "4008": {
 "name": "Tie 10 Tammela, Heinivaho",
@@ -2083,7 +2083,7 @@
 "area_code": 344,
 "mun": "Tammela",
 "prov": "Kanta-Häme",
-"t": 1791805246
+"t": 1796989282
 },
 "4009": {
 "name": "Tie 3 Riihimäki, Parmala",
@@ -2097,7 +2097,7 @@
 "area_code": 288,
 "mun": "Riihimäki",
 "prov": "Kanta-Häme",
-"t": 1791805246
+"t": 1796989282
 },
 "4010": {
 "name": "Tie 12 Hollola, Toivola",
