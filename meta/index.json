@@ -1,5 +1,5 @@
 {
- "rows": 1457903,
+ "rows": 1458422,
  "days": [
   "2026-10-12",
   "2026-10-13",
@@ -68,15 +68,15 @@
   "2026-12-15"
  ],
  "first": "2026-10-12T11:40:45Z",
- "updated": "2026-12-15T12:11:16Z",
+ "updated": "2026-12-15T12:41:18Z",
  "v": "ta5",
  "stations": 529,
  "meta": 530,
  "paired": 483,
  "last_rows": 519,
  "last_dup": 0,
- "last_stale": 66,
- "last_sec": 3.9,
+ "last_stale": 62,
+ "last_sec": 1.9,
  "cols": [
   "t",
   "st",
