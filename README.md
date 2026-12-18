@@ -75,6 +75,10 @@ muista, kitka-anturi liukas yli +3 °C:n tiellä. Kausi: `liukasYot`, `ehtiEnnen
   `km/testi.json`. Arkistoajo ennustaa Vantaan asemille ja tarkistaa → `km/verif.json`, `km/verif-YYYY-MM.csv`, `km/latest.json`.
   **Lopetettu 8.12.2026 (kierros 3b):** ei parantanut kuuraennustetta oman tienpintamallin kanssa. Ajot poistettu tienpintamalli.yml:stä
   ja arkisto.yml:stä; km_varjo.py ja km/ jäävät arkistoksi.
+- om2 (3.11.2026): oppiva liukkausmalli varjona (+3 h, koodi yksityisessä säilössä, malli välimuistissa `.tm_model/om.pkl`) →
+  `om/verif.json`, `om/verif/`. **Lopetettu 18.12.2026 (kierros 3b):** ei ennakoinut alkavaa liukkautta sivun indeksiä paremmin
+  (1.–17.12. alkavat asemayöt, ajoissa / ohi / turha: olosuhdemalli 21 / 5 / 25, kitkamalli 10 / 17 / 8, indeksi +6 h 23 / 5 / 21).
+  Ajot poistettu arkisto.yml:stä ja tienpintamalli.yml:stä; om/ jää arkistoksi. Päivystyskirjan kuittausten tallennus ei muutu.
 - rt7/su9 (7.11.2026): toimenpidetasoon mallien yhtäpitävyys (MEPS ja EC arkistosta, kuten kelikeskuksessa; MET puuttuu), päätöshetkeen
   tienpinta (`tr`). Illan tila: Arkiston ajastin käynnistää retro.yml:n (`ilta=true`) klo 18.23 ja 22.23 → `retro.mjs --ilta` ja
   `suomi.py --ilta` → `data/joukko-ilta.json` (joukon arvio kaikille urakoille samalla laskennalla kuin `data/joukko.json`).
