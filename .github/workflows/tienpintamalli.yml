@@ -56,8 +56,8 @@ jobs:
           path: .tm_model
           key: tm-model-uusin
           restore-keys: tm-model-
-      - name: Poista lopetetun kuurapistemallin tiedosto
-        run: rm -f .tm_model/km.pkl
+      - name: Poista lopetettujen mallien tiedostot (km 8.12., om 18.12.)
+        run: rm -f .tm_model/km.pkl .tm_model/om.pkl
       - name: Opeta malli (+2/+4/+6/+12 h)
         run: python3 tm_varjo.py train
       # ty1 (5.12.2026, Samuli: "aloita"): yön pitkä ennuste +15/+18 h varjona samaan välimuistiin (.tm_model/yo.pkl). Ei vaikuta kelisivuun.
@@ -66,18 +66,7 @@ jobs:
         run: python3 tm_yo.py train
       # km1 (kuurapistemalli) lopetettu 8.12.2026 (kierros 3b, Samuli: "Lopeta"): ei paranna kuuraennustetta tm:n kanssa.
       # km_varjo.py ja km/ jäävät arkistoksi. Palautus: opetusvaiheet takaisin git-historiasta.
-      # om2 (3.11.2026): oppiva liukkausmalli (+3 h) opetetaan samassa ajossa; koodi yksityisestä säilöstä, malli samaan välimuistiin.
-      - name: Hae oppivan mallin koodi (yksityinen säilö, CODE_TOKEN)
-        continue-on-error: true
-        uses: actions/checkout@v5
-        with:
-          repository: Sambbor/Vantaakeli-laskenta
-          token: ${{ secrets.CODE_TOKEN }}
-          path: .laskenta
-          sparse-checkout: om
-      - name: Opeta oppiva liukkausmalli (om2)
-        continue-on-error: true
-        run: python3 .laskenta/om/om_varjo.py train
+      # om2 (oppiva liukkausmalli) lopetettu 18.12.2026 (kierros 3b, Samuli). Palautus: opetusvaiheet takaisin git-historiasta.
       - name: Tallenna malli välimuistiin
         uses: actions/cache/save@v4
         with:
