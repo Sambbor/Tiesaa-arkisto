@@ -83,7 +83,8 @@ jobs:
         continue-on-error: true
         run: python3 tm_yo.py predict
       # om2 (oppiva liukkausmalli) lopetettu 18.12.2026 (kierros 3b, Samuli): ei ennakoinut alkavaa liukkautta sivun indeksiä paremmin
-      # (1.–17.12. alkavat asemayöt: om ajoissa 10 / ohi 17, indeksi +6 h 23 / 5). om/ jää arkistoksi, om/kuittaukset.json säilyy.
+      # (1.–17.12. alkavat asemayöt, ajoissa / ohi / turha: olosuhdemalli 21 / 5 / 25, kitkamalli 10 / 17 / 8, indeksi +6 h 23 / 5 / 21).
+      # om/ jää arkistoksi. Päivystyskirjan kuittausten tallennus ei muutu.
       # Palautus: om-vaiheet takaisin git-historiasta.
       - name: Tallenna säilöön
         run: |
