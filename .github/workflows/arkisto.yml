@@ -82,6 +82,12 @@ jobs:
       - name: Tienpintamallin yöennuste +15/+18 h (ty1, varjo)
         continue-on-error: true
         run: python3 tm_yo.py predict
+      # tk1 (19.12.2026, Samuli: "Joo molemmat"): tienpintamallin varjo Pirkkolan (1034) kaistalle 3 tm:n mallilla (tm/kaista/).
+      # Kelisivu ei lue tm/kaista/-kansiota eikä tm/latest.json muutu; virhe ei kaada arkistoa. Palautus: tämä vaihe, alla oleva
+      # tk1-rivi ja tm_kaista.py pois.
+      - name: Tienpintamallin varjo Pirkkolan kaistalle 3 (tk1)
+        continue-on-error: true
+        run: python3 tm_kaista.py predict
       # om2 (oppiva liukkausmalli) lopetettu 18.12.2026 (kierros 3b, Samuli): ei ennakoinut alkavaa liukkautta sivun indeksiä paremmin
       # (1.–17.12. alkavat asemayöt, ajoissa / ohi / turha: olosuhdemalli 21 / 5 / 25, kitkamalli 10 / 17 / 8, indeksi +6 h 23 / 5 / 21).
       # om/ jää arkistoksi. Päivystyskirjan kuittausten tallennus ei muutu.
@@ -109,5 +115,6 @@ jobs:
             python3 suomi.py || echo "Koko Suomen yökooste epäonnistui, jatketaan"
             python3 tm_varjo.py predict || echo "Tienpintamallin varjo epäonnistui, jatketaan"
             python3 tm_yo.py predict || echo "Yöennusteen varjo (ty1) epäonnistui, jatketaan"
+            python3 tm_kaista.py predict || echo "Pirkkolan kaistavarjo (tk1) epäonnistui, jatketaan"
           done
           exit 1
