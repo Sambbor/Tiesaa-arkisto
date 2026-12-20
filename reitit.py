@@ -275,6 +275,7 @@ def main():
     os.makedirs('data', exist_ok=True)
     for key, name in URAKAT.items():
         p = 'data/reitit-%s.json' % key
+        old = None
         try:
             old = json.load(open(p, encoding='utf-8'))
             if not force and time.time() - old.get('t', 0) < 6.5 * 86400:
@@ -287,6 +288,12 @@ def main():
         box = (min(c[0] for c in pts) - 0.02, min(c[1] for c in pts) - 0.01, max(c[0] for c in pts) + 0.02, max(c[1] for c in pts) + 0.01)
         now = datetime.now(timezone.utc).replace(minute=0, second=0, microsecond=0)
         feats = fetch(box, now - timedelta(days=DAYS), now)
+        # kl1 (21.12.2026): Digitraffic säilyttää ajoreitit enää noin vuorokauden (mitattu 27–30 h). Jos haku kattaa alle puolet
+        # jaksosta ja aiemmat reitit ovat tallessa, niitä ei korvata muutaman päivän aineistolla.
+        kattaa = (now.timestamp() - min(ts(f['properties']['endTime']) for f in feats)) / 86400 if feats else 0
+        if old and kattaa < DAYS / 2:
+            print('Reitit %s: Digitraffic antoi vain %.1f vrk toteumia (jakso %d vrk), aiemmat reitit (%s) säilytetään'
+                  % (name, kattaa, DAYS, old.get('laskettu'))); continue
         recs = prep(feats, net)
         out = {'v': VERSION, 't': int(time.time()), 'laskettu': datetime.now(TZ).strftime('%Y-%m-%d %H:%M'), 'urakka': d.get('urakka', name),
                'jakso': [(now - timedelta(days=DAYS)).astimezone(TZ).strftime('%Y-%m-%d'), now.astimezone(TZ).strftime('%Y-%m-%d')],
