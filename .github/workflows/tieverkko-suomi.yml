@@ -31,7 +31,7 @@ jobs:
           git diff --cached --quiet && exit 0
           git commit -q -m "Koko Suomen tieverkko $(date -u +%Y-%m-%dT%H:%MZ)"
           for i in 1 2 3 4; do
-            git pull -q --rebase && git push -q && exit 0
+            git pull -q --rebase origin main && git push -q && exit 0
             echo "Säilö muuttui – yritetään uudelleen ($i)"; sleep $((i*10))
           done
           exit 1
