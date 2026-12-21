@@ -330,6 +330,17 @@ def dew_from_rh(t, rh):
     return 243.12 * g / (17.62 - g)
 
 
+class FmiKatko(Exception):
+    """nk1: Ilmatieteen laitoksen palvelu ei vastaa (5xx, 429, verkkovirhe tai aikakatkaisu kolmen yrityksen jälkeen)."""
+
+
+def fmi_katko(e):
+    """True = palvelukatko, False = kyselyn oma virhe (esim. HTTP 400: pisteelle ei ole dataa)."""
+    if isinstance(e, urllib.error.HTTPError):
+        return e.code >= 500 or e.code == 429
+    return isinstance(e, (OSError, http.client.HTTPException))   # URLError ja aikakatkaisu ovat OSError-virheitä
+
+
 def collect_fmi_fc(coords, now, query='fmi::forecast::edited::weather::scandinavia::point::multipointcoverage', params=None):
     """Toimitettu ennuste (edited) tai säämalli (query, params) jokaiselle tiesääasemalle tunneittain 0–24 h. Pisteet 90 kpl erissä."""
     keys = {}
@@ -348,8 +359,11 @@ def collect_fmi_fc(coords, now, query='fmi::forecast::edited::weather::scandinav
             + '&parameters=' + (params or ','.join(p for p, _ in FC_PARAMS)) + '&timestep=60&starttime=' + iso(h0) + '&endtime=' + iso(h0 + 24 * 3600)
         try:
             _, rows = parse_mpc(fmi_get(q))
-        except Exception:
-            # yksikin piste, jolle ei ole dataa, kaataa koko kyselyn → puolitetaan ja pudotetaan ongelmapiste
+        except Exception as e:
+            # nk1 (22.12.2026): palvelukatkossa ei puoliteta (ennen: tuhansia pyyntöjä, ajo ylitti 15 min eikä mitään tallentunut)
+            if fmi_katko(e):
+                raise FmiKatko(str(e)) from e
+            # yksikin piste, jolle ei ole dataa, kaataa koko kyselyn (HTTP 400) → puolitetaan ja pudotetaan ongelmapiste
             if len(chunk) > 1:
                 time.sleep(1)
                 h = len(chunk) // 2
@@ -593,6 +607,7 @@ def main():
     fst = load('meta/fmi_state.json', {'fc_t': 0, 'obs_t': 0, 'last': {}})
     fmeta = load('meta/fmi_stations.json', {})
     fc_n = obs_n = None
+    katko = False   # nk1: palvelukatkon jälkeen muut Ilmatieteen laitoksen haut jätetään seuraavaan ajoon
     if now - fst.get('fc_t', 0) >= FMI_FC_EVERY_MIN * 60:
         try:
             fr, ferr = collect_fmi_fc(coords, now)
@@ -601,10 +616,11 @@ def main():
             if len(fr) >= 0.8 * len(coords):
                 fst['fc_t'] = round(now)
         except Exception as e:
+            katko = isinstance(e, FmiKatko)
             print('FMI-ennuste jäi hakematta:', e)
     model_n = {}
     for name, query, params in MODELS:   # bl1: MEPS ja ECMWF samalla rytmillä, omat tilat (virhe ei estä muuta keruuta)
-        if now - fst.get(name + '_t', 0) < FMI_FC_EVERY_MIN * 60:
+        if katko or now - fst.get(name + '_t', 0) < FMI_FC_EVERY_MIN * 60:
             continue
         try:
             mr, _ = collect_fmi_fc(coords, now, query, params)
@@ -613,8 +629,9 @@ def main():
             if len(mr) >= 0.8 * len(coords):
                 fst[name + '_t'] = round(now)
         except Exception as e:
+            katko = isinstance(e, FmiKatko)
             print('%s-ennuste jäi hakematta:' % name.upper(), e)
-    if now - fst.get('obs_t', 0) >= FMI_OBS_EVERY_MIN * 60:
+    if not katko and now - fst.get('obs_t', 0) >= FMI_OBS_EVERY_MIN * 60:
         try:
             orows = collect_fmi_obs(now, fst.setdefault('last', {}), fmeta)
             write_csv('data/current/fmi-obs-%s.csv' % today, FMI_OBS_COLS, orows)
