@@ -26,6 +26,21 @@ Tila ja yhteenveto: `meta/toteumat_state.json`. Asemien urakka-alue on tiedostos
 Käyttö: koko maan urakoiden suolaus- ja auraushetket suhteessa asemien keliin (ennakoiva vai jälkikäteinen toiminta)
 ja päivystäjän simulaattorin "mitä oikeasti tehtiin".
 
+## Oma tienpintamalli (tm) – kelisivun tuotantosyöte
+- `tm_varjo.py` (tv1): korjaa Digitrafficin tienpintaennustetta aseman mittauksilla ja Ilmatieteen laitoksen ennusteella, +2/+4/+6/+12 h
+  Vantaan asemille. Opetus kerran vuorokaudessa koko arkistolla (tienpintamalli.yml, malli Actionsin välimuistissa), ennuste jokaisessa
+  arkistoajossa → `tm/latest.json`, tarkistus `tm/verif-YYYY-MM.csv` ja `tm/verif.json`. 1.12.2026 alkaen kelisivun indeksin tienpinta;
+  jos `tm/latest.json` on yli 75 min vanha, kelisivu käyttää varaketjua.
+- `tm_yo.py` (ty1): yöennuste +15/+18 h → `tm/yo/`. 19.12.2026 alkaen kelisivun Tilanne käyttää sitä yli 12 h päässä oleviin tunteihin.
+- `tm_kaista.py` (tk1, varjo): Pirkkolan (1034) kaista 3 → `tm/kaista/`. Kelisivu ei lue.
+- `tm_viuhka.py` (vi1, 22.12.2026): kuinka paljon ennuste yleensä heittää, enintään 60 viimeistä yötä → `tm/viuhka.json` kerran
+  vuorokaudessa. `q[h]` = 50 yhtä todennäköistä virhettä (mitattu − ennuste, °C), pakkasen mahdollisuus = osuus arvoista, joilla
+  ennuste + arvo ≤ 0. Uutta Tilanne-näkymää varten; nykyinen kelisivu ei lue.
+
+## Pilvimaski (pilvi, varjo)
+`pilvi.py` (pi1, 12.11.2026): EUMETSATin satelliitin pilvisyys Etelä-Suomen päältä 15 min välein → `data/current/pilvi-YYYY-MM-DD/`,
+arkistossa `archive/YYYY-MM/pilvi-YYYY-MM-DD.csv.gz`. Sarakkeiden selitys tiedoston `pilvi.py` alussa. Kelisivu ei lue. © EUMETSAT.
+
 ## Talvihoitoreitit (reitit)
 `reitit.py` (hr1, 16.11.2026) päättelee urakan suolaus-, auraus- ja hiekoitusreitit Digitrafficin Harja-toteumista (60 vrk). Kirjaukset
 ketjutetaan koneajoiksi (previousId tai alle 6 min / 400 m jatkuvuus) ja kohdistetaan urakan tieverkon 500 m tieosiin. Reitti = tieosat,
@@ -93,7 +108,7 @@ muista, kitka-anturi liukas yli +3 °C:n tiellä. Kausi: `liukasYot`, `ehtiEnnen
 
 ## Sarakkeet
 - `t` tallennusaika, `st` asema, `mt` aseman uusin mittausaika (UTC). Rivi tallennetaan vain, kun asemalla on uusi mittaus.
-- Mittaukset: `ta` ilma, `td` kastepiste, `rh` kosteus, `fp` kuurapiste, `tr1/tr2` tienpinta, `tg1` maa, `safe1` turvallisuuslämpö,
+- Mittaukset: `ta` ilma, `td` kastepiste, `rh` kosteus, `fp` kuurapiste, `tr1/tr2` tienpinta (`tr3/tr4` kaistat 3–4, rivin lopussa 8.12.2026 alkaen), `tg1` maa, `safe1` turvallisuuslämpö,
   `keli1/keli2` keli (0 vika, 1 kuiva, 2 kostea, 3 märkä, 4 märkä ja suolattu, 5 kuura, 6 lumi, 7 jää, 8 tod. kostea ja suolainen, 9 sohjoinen),
   `okeli1` optisen anturin keli, `surf1` tienpinnan tila, `warn1/warn2` varoitus (0 OK, 1 Varo, 2 Häly, 3 Kuura, 4 Sade),
   `tf1/tf2` jäätymispiste, `salt1` suolan määrä, `saltc1` suolan väkevyys, `moist1` kosteuden määrä, `water1/snow1/ice1` vesi/lumi/jää (mm),

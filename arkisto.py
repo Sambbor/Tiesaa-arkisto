@@ -102,10 +102,14 @@ FMI_OBS_COLS = ['t', 'fmisid', 'ot'] + [c for _, c in OBS_W] + ['rt'] + [c for _
 # ur2 (3.11.2026): yksittäinen 5xx-, 429-, verkko- tai aikakatkaisuvirhe ei enää kaada koko ajoa
 # (3.11. klo 08.11 UTC yksi HTTP 503 = koko Suomen puolen tunnin arkisto, naapurit ja varjomalli jäivät väliin).
 RETRY_WAIT = (5, 15)
+# hu1 (24.12.2026, huolto): asemaluettelon ja asemien mittausten haku sinnittelee 5 yritystä (tauot yhteensä noin 2,5 min). Kolme yritystä
+# loppui alle minuutissa, ja lyhyt katko (16.12. klo 10.41 ja 16.11 UTC, HTTP 504) vei koko puolen tunnin arkiston. Muut haut
+# ennallaan (3 yritystä), koska niitä voi olla satoja. Palautus: wait=DT_WAIT pois main-funktiosta.
+DT_WAIT = (5, 15, 45, 90)
 
 
 def read_retry(req, timeout, wait=RETRY_WAIT, opener=None):
-    """Lukee pyynnön; uusii 5xx-, 429- ja verkkovirheet (3 yritystä). Palauttaa (data, otsakkeet)."""
+    """Lukee pyynnön; uusii 5xx-, 429- ja verkkovirheet (len(wait) + 1 yritystä). Palauttaa (data, otsakkeet)."""
     opener = opener or urllib.request.urlopen
     for i in range(len(wait) + 1):
         try:
@@ -123,9 +127,9 @@ def read_retry(req, timeout, wait=RETRY_WAIT, opener=None):
         time.sleep(wait[i])
 
 
-def get(path, timeout=90):
+def get(path, timeout=90, wait=RETRY_WAIT):
     req = urllib.request.Request(DT + path, headers=HDR)
-    b, h = read_retry(req, timeout)
+    b, h = read_retry(req, timeout, wait=wait)
     if h.get('Content-Encoding', '').lower() == 'gzip' or b[:2] == b'\x1f\x8b':
         b = gzip.decompress(b)
     return json.loads(b)
@@ -524,7 +528,7 @@ def main():
     state = load('meta/state.json', {})
     idx = load('meta/index.json', {'rows': 0, 'days': [], 'first': None})
 
-    lst = get('/api/weather/v1/stations')
+    lst = get('/api/weather/v1/stations', wait=DT_WAIT)
     coords = {str(f['id']): f['geometry']['coordinates'][:2] for f in lst.get('features', [])
               if (f.get('properties') or {}).get('collectionStatus') == 'GATHERING' and f.get('geometry')}
 
@@ -554,7 +558,7 @@ def main():
         except Exception as e:
             print('ennustekohtien yhdistäminen epäonnistui:', e)
 
-    data = get('/api/weather/v1/stations/data', timeout=120)
+    data = get('/api/weather/v1/stations/data', timeout=120, wait=DT_WAIT)
     fc = {}
     try:
         for s in get('/api/weather/v1/forecast-sections/forecasts', timeout=180).get('forecastSections', []):
