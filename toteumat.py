@@ -97,8 +97,9 @@ def near_stations(geom, grid):
                 best = min(best, math.hypot((l[0][0] - x) * mlon, (l[0][1] - y) * M_LAT))
                 continue
             for i in range(len(l) - 1):
-                # karsitaan kaukaiset osat ennen tarkkaa laskentaa
-                if min(abs(l[i][0] - x), abs(l[i + 1][0] - x)) * mlon > RADIUS + 5000:
+                # karsitaan kaukaiset osat ennen tarkkaa laskentaa. cx1 (26.12.2026): osan koko itä–länsiväli ratkaisee, ei päiden
+                # etäisyys, joten pitkä suora aseman ohi ei jää pois. Palautus: tämän commitin revert.
+                if (min(l[i][0], l[i + 1][0]) - x) * mlon > RADIUS or (x - max(l[i][0], l[i + 1][0])) * mlon > RADIUS:
                     continue
                 d = seg_dist((x, y), l[i], l[i + 1], mlon)
                 if d < best:
