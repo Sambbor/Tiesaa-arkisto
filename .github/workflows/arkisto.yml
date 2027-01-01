@@ -1,0 +1,126 @@
+name: Tiesää-arkisto
+on:
+  schedule:
+    - cron: '11,41 * * * *'   # varalla; varsinainen tahti Arkiston ajastimesta (ajastin.yml), ks. vahti-työ
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: arkisto
+jobs:
+  # ka3 (30.10.2026): Arkiston ajastin (ajastin.yml) käynnistää arkiston tasan :11/:41. Ajastettu (schedule) ajo on varalla:
+  # se ohitetaan, jos käsin/ajastimella käynnistetty arkistoajo on alkanut alle 35 min sitten.
+  vahti:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    permissions:
+      actions: read
+    outputs:
+      aja: ${{ steps.v.outputs.aja }}
+    steps:
+      - id: v
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          aja=true
+          if [ "${{ github.event_name }}" = "schedule" ]; then
+            # kt1 (8.12.2026): epäonnistunut tai peruttu ajastimen ajo ei estä varakeruuta. kt4 (8.12.): lasketaan vain käynnissä/jonossa
+            # olevat ja onnistuneet ajot (myös aikakatkaistu tai käynnistymättä jäänyt ajo päästää varakeruun).
+            n=$(gh run list --workflow arkisto.yml --event workflow_dispatch --limit 5 --json createdAt,status,conclusion --jq '[.[] | select(now - (.createdAt | fromdateiso8601) < 2100) | select(.status != "completed" or .conclusion == "success")] | length' || echo 0)
+            if [ "${n:-0}" -gt 0 ]; then aja=false; echo "Ajastin hoitaa arkiston – ajastettu varakeruu ohitetaan"; fi
+          fi
+          echo "aja=$aja" >> "$GITHUB_OUTPUT"
+  collect:
+    needs: vahti
+    if: needs.vahti.outputs.aja == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          # haetaan vain tämän päivän tiedostot ja tilatiedot, ei koko arkistoa
+          sparse-checkout: |
+            meta
+            data/current
+            tm
+            suomi
+            retro/yot
+      - name: Kerää asemat ja ennusteet
+        run: python3 arkisto.py
+      - name: Kerää talvihoidon toteumat asemien ympäriltä
+        # ei kaada arkistoa, jos toteumahaku epäonnistuu
+        run: python3 toteumat.py || echo "Toteumakeruu epäonnistui, jatketaan"
+      - name: Naapuriurakat samana yönä (kelisivu)
+        run: python3 naapurit.py || echo "Naapuriurakoiden koonti epäonnistui, jatketaan"
+      # su1 (6.11.2026, Samuli: "Koko Suomi, julkinen ilman nimiä"): kaikkien hoitourakoiden yö (riski ja toimenpiteet) → suomi/, data/suomi.json
+      - name: Koko Suomen yökooste (su1)
+        run: python3 suomi.py || echo "Koko Suomen yökooste epäonnistui, jatketaan"
+      - name: Urakoiden tieverkko (kelisivun kartta, 30 vrk välein)
+        run: python3 tieverkko.py || echo "Tieverkon haku epäonnistui, jatketaan"
+      # tv1 (2.11.2026): oma tienpintamalli Vantaan asemille. Malli opetetaan tienpintamalli.yml:ssä kerran vuorokaudessa ja
+      # haetaan Actionsin välimuistista. 1.12.2026 alkaen (v25) kelisivu käyttää tm/latest.json:ia indeksissä (varaketju, jos tm
+      # puuttuu tai on yli 75 min vanha). Virhe ei kaada arkistoa.
+      - name: Tienpintamalli välimuistista (tv1)
+        uses: actions/cache/restore@v4
+        continue-on-error: true
+        with:
+          path: .tm_model
+          key: tm-model-uusin
+          restore-keys: tm-model-
+      - uses: actions/setup-python@v5
+        continue-on-error: true
+        with:
+          python-version: '3.13'
+          cache: pip
+          cache-dependency-path: tm_requirements.txt
+      - name: Tienpintamallin varjoennuste ja tarkistus (tv1)
+        continue-on-error: true
+        run: pip install -q --disable-pip-version-check -r tm_requirements.txt && python3 tm_varjo.py predict
+      # km1 (kuurapistemalli) lopetettu 8.12.2026 (kierros 3b); km/ jää arkistoksi.
+      # ty1 (5.12.2026, Samuli: "aloita"): tienpintamallin yön pitkä ennuste +15/+18 h varjona (tm/yo/), tm:n historiasta.
+      # Kelisivu ei lue tm/yo/-kansiota; virhe ei kaada arkistoa.
+      - name: Tienpintamallin yöennuste +15/+18 h (ty1, varjo)
+        continue-on-error: true
+        run: python3 tm_yo.py predict
+      # tk1 (19.12.2026, Samuli: "Joo molemmat"): tienpintamallin varjo Pirkkolan (1034) kaistalle 3 tm:n mallilla (tm/kaista/).
+      # Kelisivu ei lue tm/kaista/-kansiota eikä tm/latest.json muutu; virhe ei kaada arkistoa. Palautus: tämä vaihe, alla oleva
+      # tk1-rivi ja tm_kaista.py pois.
+      - name: Tienpintamallin varjo Pirkkolan kaistalle 3 (tk1)
+        continue-on-error: true
+        run: python3 tm_kaista.py predict
+      # vi1 (22.12.2026, Samuli: "Tehdään nämä 3"): tm:n virhejakauma uutta Tilanne-näkymää varten (tm/viuhka.json, kerran vuorokaudessa
+      # klo 9 jälkeen). Ei vaikuta tm/latest.json:iin; virhe ei kaada arkistoa. Palautus: tämä vaihe, alla oleva vi1-rivi ja tm_viuhka.py pois.
+      - name: Tienpintamallin virhejakauma (vi1)
+        continue-on-error: true
+        run: python3 tm_viuhka.py
+      # om2 (oppiva liukkausmalli) lopetettu 18.12.2026 (kierros 3b, Samuli): ei ennakoinut alkavaa liukkautta sivun indeksiä paremmin
+      # (1.–17.12. alkavat asemayöt, ajoissa / ohi / turha: olosuhdemalli 21 / 5 / 25, kitkamalli 10 / 17 / 8, indeksi +6 h 23 / 5 / 21).
+      # om/ jää arkistoksi. Päivystyskirjan kuittausten tallennus ei muutu.
+      # Palautus: om-vaiheet takaisin git-historiasta.
+      - name: Tallenna säilöön
+        run: |
+          git config user.name "keli-bot"
+          git config user.email "keli-bot@users.noreply.github.com"
+          # Jos toinen ajo ehti tallentaa ensin (GitHub käynnistää joskus kaksi ajoa), ei yritetä yhdistää samoja
+          # tiedostoja: siirrytään uusimpaan versioon ja ajetaan keruu uudelleen sen päälle.
+          for i in 1 2 3; do
+            git add --sparse -A tm 2>/dev/null || true   # tv1: oma rivi (alla oleva ketju päätyy yleensä 'meta data' -muotoon, koska archive ja naapurit puuttuvat)
+            git add --sparse -A suomi 2>/dev/null || true   # su1
+            git add --sparse -A naapurit 2>/dev/null || true   # kt1 (8.12.2026): oma rivi; alla oleva ketju ohitti naapurit/-kansion, kun archive puuttui
+            git add --sparse -A meta data archive naapurit 2>/dev/null || git add --sparse -A meta data archive 2>/dev/null || git add --sparse -A meta data
+            git diff --cached --quiet && exit 0
+            git commit -q -m "Tiesää-arkisto $(date -u +%Y-%m-%dT%H:%MZ)"
+            git push -q && exit 0
+            echo "Säilö muuttui ajon aikana – haetaan uusin versio ja kerätään uudelleen ($i)"
+            sleep $((i*5))
+            git fetch -q origin main && git reset -q --hard origin/main
+            python3 arkisto.py || exit 1
+            python3 toteumat.py || echo "Toteumakeruu epäonnistui, jatketaan"
+            python3 naapurit.py || echo "Naapuriurakoiden koonti epäonnistui, jatketaan"
+            python3 suomi.py || echo "Koko Suomen yökooste epäonnistui, jatketaan"
+            python3 tm_varjo.py predict || echo "Tienpintamallin varjo epäonnistui, jatketaan"
+            python3 tm_yo.py predict || echo "Yöennusteen varjo (ty1) epäonnistui, jatketaan"
+            python3 tm_kaista.py predict || echo "Pirkkolan kaistavarjo (tk1) epäonnistui, jatketaan"
+            python3 tm_viuhka.py || echo "Virhejakauma (vi1) epäonnistui, jatketaan"
+          done
+          exit 1

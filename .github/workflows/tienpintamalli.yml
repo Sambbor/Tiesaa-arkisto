@@ -1,0 +1,74 @@
+name: Tienpintamallin opetus (varjo)
+# tv1 (2.11.2026, Samuli: "Aloitetaan varjoajo"): oma tienpintamalli opetetaan kerran vuorokaudessa koko arkistolla (tm_varjo.py train)
+# ja tallennetaan Actionsin välimuistiin (ei säilöön). Arkistoajo (arkisto.yml) hakee uusimman mallin ja ennustaa Vantaan asemille.
+on:
+  schedule:
+    - cron: '23 3 * * *'   # klo 05.23 Suomen aikaa (talviaika)
+  workflow_dispatch:
+permissions:
+  contents: read   # km1 lopetettu 8.12.2026; write tarvittiin vain km/testi.json:n tallennukseen
+concurrency: tienpintamalli
+jobs:
+  # kt4 (8.12.2026): ajastimen (ajastin.yml) klo 05.23 käynnistämän opetuksen jälkeen myöhästynyt oma cron opetti mallit toiseen kertaan
+  # samana päivänä (Actions #39–#63 kahdesti/vrk). Cron on varalla: se ohitetaan, jos käsin/ajastimella käynnistetty opetus on käynnissä,
+  # jonossa tai onnistunut alle 12 h sitten. Palautus: poista vahti-työ ja train-työn needs/if.
+  vahti:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    permissions:
+      actions: read
+    outputs:
+      aja: ${{ steps.v.outputs.aja }}
+    steps:
+      - id: v
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          aja=true
+          if [ "${{ github.event_name }}" = "schedule" ]; then
+            n=$(gh run list --workflow tienpintamalli.yml --event workflow_dispatch --limit 5 --json createdAt,status,conclusion --jq '[.[] | select(now - (.createdAt | fromdateiso8601) < 43200) | select(.status != "completed" or .conclusion == "success")] | length' || echo 0)
+            if [ "${n:-0}" -gt 0 ]; then aja=false; echo "Ajastin hoiti opetuksen – varacron ohitetaan"; fi
+          fi
+          echo "aja=$aja" >> "$GITHUB_OUTPUT"
+  train:
+    needs: vahti
+    if: needs.vahti.outputs.aja == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          fetch-depth: 1
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+          cache: pip
+          cache-dependency-path: tm_requirements.txt
+      - name: Asenna kirjastot
+        run: pip install -q --disable-pip-version-check -r tm_requirements.txt
+      # kt1 (8.12.2026, kooditarkastus): edellinen malli välimuistista pohjaksi. Tallennus vie koko .tm_model-kansion, joten ilman
+      # tätä epäonnistunut ty1- tai om-opetus hävitti niiden edellisen mallin seuraavaksi vuorokaudeksi. km.pkl pois (km1 lopetettu).
+      - name: Edellinen malli välimuistista
+        continue-on-error: true
+        uses: actions/cache/restore@v4
+        with:
+          path: .tm_model
+          key: tm-model-uusin
+          restore-keys: tm-model-
+      - name: Poista lopetettujen mallien tiedostot (km 8.12., om 18.12.)
+        run: rm -f .tm_model/km.pkl .tm_model/om.pkl
+      - name: Opeta malli (+2/+4/+6/+12 h)
+        run: python3 tm_varjo.py train
+      # ty1 (5.12.2026, Samuli: "aloita"): yön pitkä ennuste +15/+18 h varjona samaan välimuistiin (.tm_model/yo.pkl). Ei vaikuta kelisivuun.
+      - name: Opeta yön pitkä ennuste +15/+18 h (ty1, varjo)
+        continue-on-error: true
+        run: python3 tm_yo.py train
+      # km1 (kuurapistemalli) lopetettu 8.12.2026 (kierros 3b, Samuli: "Lopeta"): ei paranna kuuraennustetta tm:n kanssa.
+      # km_varjo.py ja km/ jäävät arkistoksi. Palautus: opetusvaiheet takaisin git-historiasta.
+      # om2 (oppiva liukkausmalli) lopetettu 18.12.2026 (kierros 3b, Samuli). Palautus: opetusvaiheet takaisin git-historiasta.
+      - name: Tallenna malli välimuistiin
+        uses: actions/cache/save@v4
+        with:
+          path: .tm_model
+          key: tm-model-${{ github.run_id }}
